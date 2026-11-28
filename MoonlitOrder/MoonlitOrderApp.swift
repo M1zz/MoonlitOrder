@@ -70,7 +70,14 @@ struct RootView: View {
     private var showOnboarding: Binding<Bool> {
         Binding(
             get: { !hasSeenOnboarding && !Self.isScriptedLaunch },
-            set: { if !$0 { hasSeenOnboarding = true } })
+            set: { if !$0 { finishOnboarding() } })
+    }
+
+    /// 첫 실행 안내를 마쳤다 — 허브 품질 탭의 온보딩 줄(새 설치 중 안내를 지나 들어온 몫)에 남긴다.
+    private func finishOnboarding() {
+        guard !hasSeenOnboarding else { return }
+        hasSeenOnboarding = true
+        LeeoAnalyticsCenter.track(.custom(name: "onboarding_completed", parameters: [:]))
     }
 
     /// 두 쪽으로 나눌 자리. 넓은 아이패드는 접히지 않지만 가로로 편 화면과 같은 짝을 세운다.
@@ -164,7 +171,7 @@ struct RootView: View {
             showGraduation = true
         }
         .fullScreenCover(isPresented: showOnboarding) {
-            MoonlitOrderOnboardingView { hasSeenOnboarding = true }
+            MoonlitOrderOnboardingView { finishOnboarding() }
                 .foldConfined()
         }
         .onReceive(shortcuts.$pending) { _ in runPendingShortcut() }
