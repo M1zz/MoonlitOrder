@@ -414,7 +414,7 @@ struct SketchDrawingView: View {
             .padding(.horizontal, 16)
             .scrollDismissesKeyboard(.immediately)
             .onTapGesture { guessFocused = false }
-            .onChange(of: state.chat.count) { _ in
+            .onChange(of: state.chat.count) { _, _ in
                 if let last = state.chat.last { withAnimation { proxy.scrollTo(last.id, anchor: .bottom) } }
             }
         }

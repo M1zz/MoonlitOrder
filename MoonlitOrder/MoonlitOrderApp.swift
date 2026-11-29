@@ -175,7 +175,7 @@ struct RootView: View {
                 .foldConfined()
         }
         .onReceive(shortcuts.$pending) { _ in runPendingShortcut() }
-        .onChange(of: hasSeenOnboarding) { _ in runPendingShortcut() }
+        .onChange(of: hasSeenOnboarding) { _, _ in runPendingShortcut() }
         .alert("알림", isPresented: Binding(
             get: { game.errorMessage != nil },
             set: { if !$0 { game.errorMessage = nil } }
@@ -184,7 +184,7 @@ struct RootView: View {
         } message: {
             Text(game.errorMessage ?? "")
         }
-        .onChange(of: scenePhase) { newPhase in
+        .onChange(of: scenePhase) { _, newPhase in
             game.handleScenePhase(newPhase)
         }
         .onAppear {
