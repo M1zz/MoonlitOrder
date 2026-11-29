@@ -677,8 +677,6 @@ struct SketchGameOverView: View {
                 .font(.largeTitle.weight(.heavy))
                 .foregroundColor(Theme.gold)
                 .multilineTextAlignment(.center)
-            Text("최고 점수 \(state.topScore)점")
-                .font(.subheadline).foregroundColor(.white.opacity(0.7))
 
             ScrollView {
                 VStack(spacing: 8) {
