@@ -47,9 +47,6 @@ struct MoonlitOrderOnboardingView: View {
         Page(icon: "antenna.radiowaves.left.and.right", color: Theme.mint,
              title: String(localized: "가까이 모여 연결을 허용해 주세요"),
              body: String(localized: "같은 Wi-Fi나 블루투스 거리 안에서 서로를 찾아요.\n처음에 뜨는 '로컬 네트워크' 접근 요청은 꼭 허용해 주세요.")),
-        Page(icon: "person.2.wave.2", color: Theme.shadow,
-             title: String(localized: "규칙이 낯설다면 연습부터"),
-             body: String(localized: "게임마다 '게임방법 (봇과 연습)'이 있어요.\n혼자서 봇들과 한 판을 해 보며 규칙을 익힐 수 있어요.")),
     ]
 
     private var isLastPage: Bool { page == pages.count - 1 }

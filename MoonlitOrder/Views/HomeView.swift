@@ -110,13 +110,6 @@ struct HomeView: View {
             .padding(.horizontal, 28)
 
             VStack(spacing: 10) {
-                HStack {
-                    Text("게임을 골라보세요")
-                        .font(.caption)
-                        .foregroundColor(.white.opacity(0.6))
-                    Spacer()
-                }
-
                 gameCard(kind: .moonlit, icon: "moon.stars.fill", color: Theme.gold,
                          title: String(localized: "달빛 결사"),
                          desc: String(localized: "5~15인 · 숨어든 그림자를 찾는 정체 추리"))
@@ -141,12 +134,7 @@ struct HomeView: View {
                 .padding(.top, 8)
             }
             .padding(.horizontal, 28)
-
-            Text("같은 Wi-Fi 또는 근거리의 아이폰끼리 자동으로 연결됩니다.\n인터넷 없이도 플레이할 수 있어요.")
-                .font(.caption)
-                .multilineTextAlignment(.center)
-                .foregroundColor(.white.opacity(0.6))
-                .padding(.bottom, 24)
+            .padding(.bottom, 24)
             }
         }
         .scrollDismissesKeyboard(.interactively)

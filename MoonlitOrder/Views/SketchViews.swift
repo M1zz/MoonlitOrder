@@ -627,11 +627,6 @@ struct SketchRoundResultView: View {
             Text(state.revealedWord ?? "-")
                 .font(.largeTitle.weight(.heavy)).foregroundColor(Theme.gold)
                 .accessibilityAddTraits(.isHeader)
-            if let drawer = state.drawer {
-                Text("화가: \(drawer.name)")
-                    .font(.caption).foregroundColor(Theme.mint)
-            }
-
             ScrollView {
                 VStack(spacing: 8) {
                     ForEach(state.players) { p in

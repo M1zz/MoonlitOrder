@@ -232,13 +232,6 @@ struct WolfNightView: View {
         VStack(spacing: 14) {
             if !revealed {
                 Spacer()
-                Text("🌙")
-                    .font(.system(size: 56))
-                    .accessibilityHidden(true)
-                Text("밤이 되었습니다")
-                    .font(.title2.bold())
-                    .accessibilityAddTraits(.isHeader)
-                    .foregroundColor(.white)
                 Text("다른 사람에게 화면이 보이지 않게 역할을 확인하세요")
                     .font(.footnote)
                     .foregroundColor(.white.opacity(0.6))
@@ -430,13 +423,6 @@ struct WolfDayView: View {
 
     var body: some View {
         VStack(spacing: 16) {
-            Text("☀️")
-                .font(.system(size: 48))
-                .accessibilityHidden(true)
-            Text("아침이 밝았습니다")
-                .font(.title2.bold())
-                .accessibilityAddTraits(.isHeader)
-                .foregroundColor(.white)
             Text("밤사이 카드가 바뀌었을 수도 있습니다!\n토론으로 도깨비(현재 카드 기준)를 찾아내세요.")
                 .font(.subheadline)
                 .multilineTextAlignment(.center)

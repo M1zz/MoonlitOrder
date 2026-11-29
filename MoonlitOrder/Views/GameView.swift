@@ -132,7 +132,9 @@ struct GameView: View {
     private var footer: some View {
         if state.phase != .gameOver {
             HStack(spacing: 12) {
-                if game.privateInfo != nil {
+                // 역할 확인 단계에서 아직 확인 전이면 본문에 같은 카드를 여는 단추가 있다.
+                if game.privateInfo != nil,
+                   state.phase != .roleReveal || state.player(game.playerID)?.hasActed == true {
                     Button {
                         showRoleSheet = true
                     } label: {

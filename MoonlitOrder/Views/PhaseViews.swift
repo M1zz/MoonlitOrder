@@ -374,11 +374,6 @@ struct MissionView: View {
 
     var body: some View {
         VStack(spacing: 16) {
-            Text("\(state.round)번째 원정 진행 중")
-                .font(.title3.bold())
-                .foregroundColor(.white)
-                .accessibilityAddTraits(.isHeader)
-
             Text("원정대: \(teamMembers.map { $0.name }.joined(separator: " · "))")
                 .font(.subheadline)
                 .foregroundColor(Theme.gold)
