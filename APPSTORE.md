@@ -12,7 +12,7 @@
 
 ### 키워드
 
-수련회,근거리,술게임,모임게임,엠티게임,워크샵,아이스브레이킹,레크레이션,명절게임,캠핑게임,대면게임,그림퀴즈,마피아게임,팀게임,친구게임
+수련회,근거리,술게임,모임게임,엠티게임,워크샵,아이스브레이킹,레크레이션,명절게임,캠핑게임,대면게임,그림퀴즈,마피아게임,팀게임,친구게임,늑대인간,그림맞추기,단체게임,홈파티,회식
 
 ### 프로모션 텍스트
 
@@ -327,7 +327,7 @@ https://m1zz.github.io/MoonlitOrder/zh-Hans/
 
 ### 키워드
 
-說謊者,狼人殺,桌遊,推理,你畫我猜,聚會,團康,聚餐,藍牙,無網路,多人,連線,家庭,破冰,身分推理,誰是臥底,近距離,同樂,多人遊戲,室友,週末,宿營,聯誼
+說謊者,狼人殺,桌遊,推理,你畫我猜,聚會,團康,聚餐,藍牙,無網路,多人,連線,家庭,破冰,身分推理,誰是臥底,近距離,同樂,多人遊戲,室友,週末,宿營,聯誼,猜詞,畫畫,露營,社團,迎新,尾牙
 
 ### 프로모션 텍스트
 
@@ -516,7 +516,7 @@ Offline spielen mit Freunden
 
 ### 키워드
 
-lügner,mafia,werwolf,brettspiel,rätsel,zeichnen,raten,bluff,bluetooth,wlan,multiplayer,familie
+lügner,mafia,werwolf,brettspiel,rätsel,zeichnen,raten,bluff,bluetooth,wlan,multiplayer,familie,team
 
 ### 프로모션 텍스트
 
@@ -831,7 +831,7 @@ Chơi offline cùng bạn bè
 
 ### 키워드
 
-kẻ nói dối,ma sói,mafia,board game,suy luận,vẽ tranh,đoán chữ,bluetooth,wifi,gia đình,cắm trại
+kẻ nói dối,ma sói,mafia,suy luận,vẽ tranh,đoán chữ,bluetooth,wifi,gia đình,cắm trại,tiệc,nhóm,cờ bàn
 
 ### 프로모션 텍스트
 
@@ -1146,7 +1146,7 @@ Seru offline bareng teman
 
 ### 키워드
 
-pembohong,mafia,werewolf,boardgame,deduksi,gambar,tebak,blufing,bluetooth,wifi,keluarga,kemah
+pembohong,mafia,werewolf,boardgame,deduksi,gambar,tebak,blufing,bluetooth,wifi,keluarga,kemah,grup
 
 ### 프로모션 텍스트
 
@@ -1209,7 +1209,7 @@ Offline-moro med venner
 
 ### 키워드
 
-løgner,mafia,varulv,brettspill,deduksjon,tegne,gjette,bløff,bluetooth,wifi,familie,leir
+løgner,mafia,varulv,brettspill,deduksjon,tegne,gjette,bløff,bluetooth,wifi,familie,leir,gruppe,hytte
 
 ### 프로모션 텍스트
 
@@ -1272,7 +1272,7 @@ Offline spelen met vrienden
 
 ### 키워드
 
-leugenaar,mafia,weerwolf,bordspel,deductie,tekenen,raden,bluf,bluetooth,wifi,gezin,kamp
+leugenaar,mafia,weerwolf,bordspel,deductie,tekenen,raden,bluf,bluetooth,wifi,gezin,kamp,groep,party
 
 ### 프로모션 텍스트
 
@@ -1398,7 +1398,7 @@ Offline-skoj med vänner nära
 
 ### 키워드
 
-lögnare,mafia,varulv,brädspel,deduktion,rita,gissa,bluff,bluetooth,wifi,familj,läger
+lögnare,mafia,varulv,brädspel,deduktion,rita,gissa,bluff,bluetooth,wifi,familj,läger,grupp,kalas,lek
 
 ### 프로모션 텍스트
 
@@ -1461,7 +1461,7 @@ Yakındaki dostlarla çevrimdışı
 
 ### 키워드
 
-yalancı,mafya,vampir,masaoyunu,çıkarım,çizim,tahmin,blöf,bluetooth,wifi,aile,kamp,grup
+yalancı,mafya,vampir,masaoyunu,çıkarım,çizim,tahmin,blöf,bluetooth,wifi,aile,kamp,grup,eğlence,ekip
 
 ### 프로모션 텍스트
 
