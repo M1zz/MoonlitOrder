@@ -310,6 +310,7 @@ struct ProLockBadge: View {
 
 struct BrowseView: View {
     @EnvironmentObject var game: GameViewModel
+    @State private var code = ""
 
     var body: some View {
         VStack(spacing: 20) {
@@ -336,6 +337,7 @@ struct BrowseView: View {
                     .foregroundColor(.white)
                 Spacer()
             } else if game.hosts.isEmpty {
+                codeEntry
                 Spacer()
                 ProgressView()
                     .tint(.white)
@@ -345,6 +347,7 @@ struct BrowseView: View {
                     .foregroundColor(.white.opacity(0.6))
                 Spacer()
             } else {
+                codeEntry
                 ScrollView {
                     VStack(spacing: 10) {
                         ForEach(game.hosts) { host in
@@ -379,5 +382,33 @@ struct BrowseView: View {
                 Spacer()
             }
         }
+    }
+
+    /// 멀리 있어도 방장이 불러 준 코드로 들어간다.
+    private var codeEntry: some View {
+        HStack(spacing: 10) {
+            TextField("", text: $code, prompt: Text("방 코드 6자리").foregroundColor(.white.opacity(0.45)))
+                .keyboardType(.numberPad)
+                .textContentType(.oneTimeCode)
+                .font(.title3.monospacedDigit())
+                .foregroundColor(.white)
+                .padding(.horizontal, 14)
+                .padding(.vertical, 10)
+                .cardStyle()
+                .accessibilityLabel(Text("방 코드"))
+            Button {
+                game.join(code: code)
+            } label: {
+                Text("코드로 참가")
+                    .font(.headline)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 10)
+            }
+            .buttonStyle(.borderedProminent)
+            .tint(Theme.gold)
+            .foregroundColor(.black)
+            .disabled(RoomCode.normalize(code) == nil)
+        }
+        .padding(.horizontal, 20)
     }
 }

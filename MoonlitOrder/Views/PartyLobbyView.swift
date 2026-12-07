@@ -43,6 +43,10 @@ struct PartyLobbyView: View {
                     .foregroundColor(countOK ? Theme.moonlit : .white.opacity(0.6))
             }
 
+            if game.isHost, let code = game.roomCode {
+                RoomCodeBadge(code: code)
+            }
+
             ScrollView {
                 VStack(spacing: 8) {
                     ForEach(players) { p in
@@ -84,5 +88,27 @@ struct PartyLobbyView: View {
             Button("내보내기", role: .destructive) { game.kickPlayer(target.id) }
             Button("취소", role: .cancel) {}
         }
+    }
+}
+
+/// 방장 대기실에 서는 방 코드. 멀리 있는 사람에게 불러 주면 그 사람이 코드로 들어온다.
+struct RoomCodeBadge: View {
+    let code: String
+
+    var body: some View {
+        VStack(spacing: 2) {
+            Text(RoomCode.spaced(code))
+                .font(.title2.weight(.bold).monospacedDigit())
+                .foregroundColor(Theme.gold)
+                .textSelection(.enabled)
+            Text("멀리 있는 친구는 이 방 코드로 들어와요")
+                .font(.caption)
+                .foregroundColor(.white.opacity(0.65))
+        }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 8)
+        .cardStyle()
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel(Text("방 코드 \(code.map(String.init).joined(separator: " "))"))
     }
 }

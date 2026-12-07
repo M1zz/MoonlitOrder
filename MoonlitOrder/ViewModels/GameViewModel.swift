@@ -56,6 +56,8 @@ final class GameViewModel: ObservableObject {
     @Published var sketchPrivate: SketchPrivateInfo?
     @Published var hosts: [MultipeerService.DiscoveredHost] = []
     @Published var connectionLost = false      // 클라이언트: 재접속 시도 중
+    /// 방장: 멀리서도 들어올 수 있는 방 코드. Game Center 에 로그인돼 있을 때만 선다.
+    @Published var roomCode: String?
     @Published var errorMessage: String?
     @Published var showDemoIntro = false       // 게임방법: 목적·승리조건 안내 화면
     /// 방을 열려다 Pro 에 막힌 게임 (단축어 · Siri 로 연 때). RootView 가 페이월을 띄운다.
@@ -120,6 +122,8 @@ final class GameViewModel: ObservableObject {
     let playerID: UUID
 
     private var service: MultipeerService?
+    /// 방 코드로 묶인 Game Center 연결. 방장은 근거리와 함께 열고, 코드로 들어온 참가자는 이것만 쓴다.
+    private var remote: GameCenterRoom?
     private var engine: GameEngine?
     private var liarEngine: LiarEngine?
     private var wolfEngine: WolfEngine?
@@ -140,8 +144,9 @@ final class GameViewModel: ObservableObject {
 
     /// 플레이어가 어느 직결 피어를 통해 들어왔는지. 릴레이 뒤의 플레이어는
     /// 릴레이 피어로 매핑되므로 피어 하나에 여러 플레이어가 붙을 수 있다.
-    private var peerForPlayer: [UUID: MCPeerID] = [:]
-    private var playersForPeer: [MCPeerID: Set<UUID>] = [:]
+    /// 근거리 피어(`MCPeerID`)이거나 Game Center 플레이어 ID(`String`).
+    private var peerForPlayer: [UUID: AnyHashable] = [:]
+    private var playersForPeer: [AnyHashable: Set<UUID>] = [:]
     private var lastPrivateInfoRequest: Date = .distantPast
 
     /// 호스트: 상태 브로드캐스트 유실 대비 주기적 재전송.
@@ -205,6 +210,7 @@ final class GameViewModel: ObservableObject {
         self.service = service
         wireHostCallbacks(service)
         service.startHosting(hostName: trimmedName, gameName: kind.displayName)
+        openRemoteRoom()
 
         switch kind {
         case .moonlit: engine?.join(playerID: playerID, name: trimmedName, isHost: true)
@@ -225,7 +231,7 @@ final class GameViewModel: ObservableObject {
             Task { @MainActor in
                 self.publicState = state
                 self.prunePeerMappings(keeping: state.players.map(\.id))
-                self.service?.broadcast(.state(state))
+                self.broadcast(.state(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
                                        playerCount: state.players.count,
                                        maxPlayers: GameRules.playerRange.upperBound,
@@ -253,7 +259,7 @@ final class GameViewModel: ObservableObject {
             Task { @MainActor in
                 self.liarState = state
                 self.prunePeerMappings(keeping: state.players.map(\.id))
-                self.service?.broadcast(.liarState(state))
+                self.broadcast(.liarState(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
                                        playerCount: state.players.count,
                                        maxPlayers: LiarRules.playerRange.upperBound,
@@ -281,7 +287,7 @@ final class GameViewModel: ObservableObject {
             Task { @MainActor in
                 self.wolfState = state
                 self.prunePeerMappings(keeping: state.players.map(\.id))
-                self.service?.broadcast(.wolfState(state))
+                self.broadcast(.wolfState(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
                                        playerCount: state.players.count,
                                        maxPlayers: WolfRules.playerRange.upperBound,
@@ -309,7 +315,7 @@ final class GameViewModel: ObservableObject {
             Task { @MainActor in
                 self.sketchState = state
                 self.prunePeerMappings(keeping: state.players.map(\.id))
-                self.service?.broadcast(.sketchState(state))
+                self.broadcast(.sketchState(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
                                        playerCount: state.players.count,
                                        maxPlayers: SketchRules.playerRange.upperBound,
@@ -335,10 +341,10 @@ final class GameViewModel: ObservableObject {
         resyncTimer = Timer.scheduledTimer(withTimeInterval: Self.resyncInterval,
                                            repeats: true) { [weak self] _ in
             Task { @MainActor in
-                guard let self, let service = self.service,
-                      !service.connectedPeers.isEmpty,
+                guard let self,
+                      self.service?.connectedPeers.isEmpty == false || self.remote?.hasPlayers == true,
                       let message = self.activeStateMessage else { return }
-                service.broadcast(message)
+                self.broadcast(message)
             }
         }
     }
@@ -356,7 +362,9 @@ final class GameViewModel: ObservableObject {
     /// 게임 중 전원이 접속해 있거나 로비가 가득 찼으면 광고 라디오를 꺼서 배터리를 아낀다.
     private func updateAdvertising(lobby: Bool, playerCount: Int,
                                    maxPlayers: Int, anyDisconnected: Bool) {
-        service?.setAdvertisingEnabled((lobby && playerCount < maxPlayers) || anyDisconnected)
+        let open = (lobby && playerCount < maxPlayers) || anyDisconnected
+        service?.setAdvertisingEnabled(open)
+        remote?.setOpen(open)
     }
 
     /// 엔진에서 제거된 플레이어의 피어 매핑을 정리한다.
@@ -373,7 +381,7 @@ final class GameViewModel: ObservableObject {
 
     /// 참가가 확정된 플레이어의 유입 경로를 기록한다.
     /// (릴레이를 통해 온 플레이어는 릴레이 피어로 매핑된다)
-    private func recordRoute(playerID pid: UUID, via peer: MCPeerID) {
+    private func recordRoute(playerID pid: UUID, via peer: AnyHashable) {
         if let old = peerForPlayer[pid], old != peer {
             playersForPeer[old]?.remove(pid)
             if playersForPeer[old]?.isEmpty == true {
@@ -387,7 +395,58 @@ final class GameViewModel: ObservableObject {
     /// 호스트 → 특정 플레이어 전송. 릴레이 뒤에 있어도 봉투가 트리를 따라 전달된다.
     private func sendToPlayer(_ pid: UUID, _ message: NetMessage) {
         guard let peer = peerForPlayer[pid] else { return }
-        service?.send(.toPlayer(playerID: pid, message: message), to: peer)
+        send(message, to: pid, via: peer)
+    }
+
+    /// 그 사람이 들어온 길로 보낸다. 근거리는 봉투에 담아 트리를 따라, Game Center 는 바로.
+    private func send(_ message: NetMessage, to pid: UUID, via peer: AnyHashable) {
+        if let nearby = peer.base as? MCPeerID {
+            service?.send(.toPlayer(playerID: pid, message: message), to: nearby)
+        } else if let gameCenterID = peer.base as? String {
+            remote?.send(message, to: gameCenterID)
+        }
+    }
+
+    /// 방장 → 모두. 근거리와 Game Center 양쪽에.
+    private func broadcast(_ message: NetMessage) {
+        service?.broadcast(message)
+        remote?.broadcast(message)
+    }
+
+    /// 참가자 → 방장. 참가자는 두 길 중 하나만 열려 있다.
+    private func sendUp(_ message: NetMessage) {
+        service?.sendToHost(message)
+        remote?.sendToHost(message)
+    }
+
+    /// 방장: Game Center 에 로그인돼 있으면 방 코드를 만들어 멀리서도 들어오게 한다.
+    /// 로그인 창은 띄우지 않는다. 안 돼 있으면 지금처럼 가까운 사람만 받는다.
+    private func openRemoteRoom() {
+        Task { @MainActor in
+            guard await GameCenterAuth.signIn(presenting: false),
+                  isHost, service != nil, remote == nil else { return }
+            let room = GameCenterRoom(role: .host, code: RoomCode.make())
+            room.onMessage = { [weak self] message, sender in
+                Task { @MainActor in self?.hostReceived(message, from: sender) }
+            }
+            room.onPlayerLeft = { [weak self] sender in
+                Task { @MainActor in self?.markDisconnected(peer: sender) }
+            }
+            remote = room
+            roomCode = room.code
+            room.start()
+        }
+    }
+
+    /// 그 길로 들어온 사람들을 끊긴 것으로 표시한다(릴레이가 끊기면 그 뒤의 사람들도 함께).
+    private func markDisconnected(peer: AnyHashable) {
+        for pid in playersForPeer[peer] ?? [] {
+            // 활성 엔진은 하나뿐이므로 모두 호출해도 안전하다
+            engine?.setConnected(pid, false)
+            liarEngine?.setConnected(pid, false)
+            wolfEngine?.setConnected(pid, false)
+            sketchEngine?.setConnected(pid, false)
+        }
     }
 
     private func wireHostCallbacks(_ service: MultipeerService) {
@@ -397,20 +456,11 @@ final class GameViewModel: ObservableObject {
         }
         service.onPeerDisconnected = { [weak self] peer in
             guard let self else { return }
-            Task { @MainActor in
-                // 릴레이 피어가 끊기면 그 뒤의 플레이어들도 함께 끊긴 것으로 처리
-                for pid in self.playersForPeer[peer] ?? [] {
-                    // 활성 엔진은 하나뿐이므로 모두 호출해도 안전하다
-                    self.engine?.setConnected(pid, false)
-                    self.liarEngine?.setConnected(pid, false)
-                    self.wolfEngine?.setConnected(pid, false)
-                    self.sketchEngine?.setConnected(pid, false)
-                }
-            }
+            Task { @MainActor in self.markDisconnected(peer: peer) }
         }
     }
 
-    private func hostReceived(_ message: NetMessage, from peer: MCPeerID) {
+    private func hostReceived(_ message: NetMessage, from peer: AnyHashable) {
         switch message {
         case .join(let pid, let name):
             let result: GameEngine.JoinResult
@@ -433,14 +483,11 @@ final class GameViewModel: ObservableObject {
                 // 참가가 확정된 피어만 매핑에 기록 (거절된 피어가 맵을 오염시키지 않도록)
                 recordRoute(playerID: pid, via: peer)
             case .rejectedFull:
-                service?.send(.toPlayer(playerID: pid,
-                                        message: .rejected(reason: String(localized: "정원이 가득 찼습니다. (최대 \(activeMaxPlayers)명)", locale: .app))),
-                              to: peer)
+                send(.rejected(reason: String(localized: "정원이 가득 찼습니다. (최대 \(activeMaxPlayers)명)", locale: .app)),
+                     to: pid, via: peer)
                 disconnectIfDirect(pid, peer: peer)
             case .rejectedInProgress:
-                service?.send(.toPlayer(playerID: pid,
-                                        message: .rejected(reason: String(localized: "이미 게임이 진행 중인 방입니다."))),
-                              to: peer)
+                send(.rejected(reason: String(localized: "이미 게임이 진행 중인 방입니다.")), to: pid, via: peer)
                 disconnectIfDirect(pid, peer: peer)
             }
         case .playerGone(let pid):
@@ -474,10 +521,12 @@ final class GameViewModel: ObservableObject {
 
     /// 피어가 그 플레이어 하나만 나르는 직결 연결일 때만 물리 연결을 끊는다.
     /// (릴레이 피어를 끊으면 뒤에 붙은 다른 플레이어까지 같이 끊기므로)
-    private func disconnectIfDirect(_ pid: UUID, peer: MCPeerID) {
+    /// (Game Center 는 한 사람만 끊을 길이 없다. 거절 메시지를 받은 쪽이 스스로 나간다.)
+    private func disconnectIfDirect(_ pid: UUID, peer: AnyHashable) {
+        guard let nearby = peer.base as? MCPeerID else { return }
         let carried = playersForPeer[peer] ?? []
         if carried.isEmpty || carried == [pid] {
-            service?.disconnectPeer(peer)
+            service?.disconnectPeer(nearby)
         }
     }
 
@@ -682,7 +731,7 @@ final class GameViewModel: ObservableObject {
             guard let self else { return }
             Task { @MainActor in
                 // 연결(또는 재연결)되면 같은 playerID로 참가 요청 → 상태 복원
-                self.service?.sendToHost(.join(playerID: self.playerID, name: self.trimmedName))
+                self.sendUp(.join(playerID: self.playerID, name: self.trimmedName))
                 self.connectionLost = false
                 self.cancelReconnectDeadline()
                 if self.mode == .connecting { self.mode = .playing }
@@ -704,6 +753,51 @@ final class GameViewModel: ObservableObject {
 
         service.startBrowsing()
         mode = .browsing
+    }
+
+    /// 방 코드로 참가한다. 거리와 상관없이 Game Center 로 이어진다.
+    func join(code text: String) {
+        guard let code = RoomCode.normalize(text) else {
+            errorMessage = String(localized: "방 코드는 숫자 여섯 자리예요.")
+            return
+        }
+        Task { @MainActor in
+            guard await GameCenterAuth.signIn(presenting: true) else {
+                errorMessage = String(localized: "코드로 참가하려면 Game Center 에 로그인해야 해요. 설정 앱의 Game Center 에서 켤 수 있어요.")
+                return
+            }
+            cleanup()
+            isHost = false
+            mode = .connecting
+            UIApplication.shared.isIdleTimerDisabled = true
+
+            let room = GameCenterRoom(role: .client, code: code)
+            room.onLinkUp = { [weak self] in
+                Task { @MainActor in
+                    guard let self else { return }
+                    self.sendUp(.join(playerID: self.playerID, name: self.trimmedName))
+                }
+            }
+            room.onMessage = { [weak self] message, _ in
+                Task { @MainActor in
+                    guard let self else { return }
+                    // 방장의 첫 답이 와야 방에 들어간 것이다(매치에 묶인 것만으로는 방장이 있는지 모른다).
+                    self.connectionLost = false
+                    self.cancelReconnectDeadline()
+                    if self.mode == .connecting { self.mode = .playing }
+                    self.clientReceived(message)
+                }
+            }
+            room.onConnectionLost = { [weak self] in
+                Task { @MainActor in
+                    guard let self, self.mode == .playing else { return }
+                    self.connectionLost = true
+                    self.startReconnectDeadline()
+                }
+            }
+            remote = room
+            room.start()
+        }
     }
 
     func join(host: MultipeerService.DiscoveredHost) {
@@ -738,7 +832,7 @@ final class GameViewModel: ObservableObject {
             if state.phase != .lobby, privateInfo == nil,
                Date().timeIntervalSince(lastPrivateInfoRequest) > 3 {
                 lastPrivateInfoRequest = Date()
-                service?.sendToHost(.join(playerID: playerID, name: trimmedName))
+                sendUp(.join(playerID: playerID, name: trimmedName))
             }
             updateRelayAvailability(lobby: state.phase == .lobby,
                                     playerCount: state.players.count,
@@ -755,7 +849,7 @@ final class GameViewModel: ObservableObject {
             if state.phase != .lobby, liarPrivate == nil,
                Date().timeIntervalSince(lastPrivateInfoRequest) > 3 {
                 lastPrivateInfoRequest = Date()
-                service?.sendToHost(.join(playerID: playerID, name: trimmedName))
+                sendUp(.join(playerID: playerID, name: trimmedName))
             }
             updateRelayAvailability(lobby: state.phase == .lobby,
                                     playerCount: state.players.count,
@@ -772,7 +866,7 @@ final class GameViewModel: ObservableObject {
             if state.phase != .lobby, wolfPrivate == nil,
                Date().timeIntervalSince(lastPrivateInfoRequest) > 3 {
                 lastPrivateInfoRequest = Date()
-                service?.sendToHost(.join(playerID: playerID, name: trimmedName))
+                sendUp(.join(playerID: playerID, name: trimmedName))
             }
             updateRelayAvailability(lobby: state.phase == .lobby,
                                     playerCount: state.players.count,
@@ -789,7 +883,7 @@ final class GameViewModel: ObservableObject {
             if state.phase != .lobby, sketchPrivate == nil,
                Date().timeIntervalSince(lastPrivateInfoRequest) > 3 {
                 lastPrivateInfoRequest = Date()
-                service?.sendToHost(.join(playerID: playerID, name: trimmedName))
+                sendUp(.join(playerID: playerID, name: trimmedName))
             }
             updateRelayAvailability(lobby: state.phase == .lobby,
                                     playerCount: state.players.count,
@@ -817,7 +911,7 @@ final class GameViewModel: ObservableObject {
         if isHost {
             engine?.handle(message)
         } else {
-            service?.sendToHost(message)
+            sendUp(message)
         }
     }
 
@@ -826,7 +920,7 @@ final class GameViewModel: ObservableObject {
         if isHost {
             liarEngine?.handle(playerID, action)
         } else {
-            service?.sendToHost(.liarAction(playerID: playerID, action: action))
+            sendUp(.liarAction(playerID: playerID, action: action))
         }
     }
 
@@ -835,7 +929,7 @@ final class GameViewModel: ObservableObject {
         if isHost {
             wolfEngine?.handle(playerID, action)
         } else {
-            service?.sendToHost(.wolfAction(playerID: playerID, action: action))
+            sendUp(.wolfAction(playerID: playerID, action: action))
         }
     }
 
@@ -844,7 +938,7 @@ final class GameViewModel: ObservableObject {
         if isHost {
             sketchEngine?.handle(playerID, action)
         } else {
-            service?.sendToHost(.sketchAction(playerID: playerID, action: action))
+            sendUp(.sketchAction(playerID: playerID, action: action))
         }
     }
 
@@ -950,10 +1044,13 @@ final class GameViewModel: ObservableObject {
             // hostEnded가 전송될 시간을 준 뒤 세션을 닫는다.
             // (즉시 disconnect하면 마지막 메시지가 유실되어 클라이언트가
             //  '재접속 시도 중' 배너에 갇힌다)
-            service.broadcast(.hostEnded)
+            broadcast(.hostEnded)
+            let remote = self.remote
             self.service = nil   // cleanup()이 즉시 stop하지 않도록 분리
+            self.remote = nil
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
                 service.stop()
+                remote?.stop()
             }
         }
         cleanup()
@@ -977,6 +1074,9 @@ final class GameViewModel: ObservableObject {
         showDemoIntro = false
         service?.stop()
         service = nil
+        remote?.stop()
+        remote = nil
+        roomCode = nil
         engine?.onStateChange = nil
         engine?.onPrivateInfo = nil
         engine = nil

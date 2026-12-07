@@ -45,6 +45,10 @@ struct LobbyView: View {
                     .foregroundColor(countOK ? Theme.moonlit : .white.opacity(0.6))
             }
 
+            if game.isHost, let code = game.roomCode {
+                RoomCodeBadge(code: code)
+            }
+
             ScrollView {
                 VStack(spacing: 8) {
                     ForEach(state.players) { p in
