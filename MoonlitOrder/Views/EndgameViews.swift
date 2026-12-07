@@ -77,7 +77,7 @@ struct AssassinationView: View {
                 } label: {
                     Text("암살 실행")
                 }
-                .buttonStyle(BigButtonStyle(color: Theme.shadow, textColor: .white))
+                .buttonStyle(BigButtonStyle(color: Theme.shadow, textColor: .black))
                 .disabled(target == nil)
                 .opacity(target == nil ? 0.5 : 1)
                 .padding(.horizontal, 24)

@@ -129,7 +129,7 @@ struct HomeView: View {
                 } label: {
                     Label("주변의 모든 방 찾기", systemImage: "antenna.radiowaves.left.and.right")
                         .font(.footnote)
-                        .foregroundColor(.white.opacity(0.7))
+                        .foregroundColor(Theme.moonlit)
                 }
                 .padding(.top, 8)
             }
@@ -258,9 +258,8 @@ struct GameMenuView: View {
                         Label("방 만들기 (호스트)", systemImage: pro.canHost(kind) ? "house.fill" : "lock.fill")
                     }
                     .accessibilityHint(pro.canHost(kind) ? Text(verbatim: "") : Text("Pro 방장이 열 수 있어요"))
-                    // 밝은 하늘색(라이어) 위의 흰 글씨는 대비가 모자라 검은 글씨로 쓴다
-                    .buttonStyle(BigButtonStyle(color: color,
-                                                textColor: kind == .wolf ? .white : .black))
+                    // 게임 색은 모두 밝아서 검은 글씨로 쓴다
+                    .buttonStyle(BigButtonStyle(color: color, textColor: .black))
 
                     Button {
                         dismiss()

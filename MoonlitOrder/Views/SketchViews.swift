@@ -188,7 +188,7 @@ struct SketchGameView: View {
                     Label("다음", systemImage: TextDirection.nextSymbol)
                         .font(.subheadline.bold())
                         .padding(.vertical, 10).padding(.horizontal, 18)
-                        .background(Capsule().fill(Theme.gold.opacity(0.25)))
+                        .background(Capsule().fill(Theme.gold.opacity(0.12)))
                         .foregroundColor(Theme.gold)
                 }
             }
@@ -364,7 +364,7 @@ struct SketchDrawingView: View {
                 HStack(spacing: 6) {
                     Text(state.category).font(.caption.bold())
                         .padding(.horizontal, 8).padding(.vertical, 3)
-                        .background(Capsule().fill(Theme.mint.opacity(0.2)))
+                        .background(Capsule().fill(Theme.mint.opacity(0.12)))
                         .foregroundColor(Theme.mint)
                     Text(String(repeating: "○ ", count: max(state.wordLength, 0)))
                         .font(.headline).foregroundColor(.white.opacity(0.85))
@@ -376,7 +376,7 @@ struct SketchDrawingView: View {
             Spacer()
             Label("\(solvedCount)/\(state.guesserCount) 정답",
                   systemImage: "checkmark.seal.fill")
-                .font(.caption).foregroundColor(.green)
+                .font(.caption).foregroundColor(Theme.right)
         }
         .padding(.horizontal, 18)
     }
@@ -391,10 +391,10 @@ struct SketchDrawingView: View {
                         HStack(spacing: 6) {
                             Text(line.name)
                                 .font(.caption.bold())
-                                .foregroundColor(line.correct ? .green : Theme.mint)
+                                .foregroundColor(line.correct ? Theme.right : Theme.mint)
                             Text(line.text)
                                 .font(.caption)
-                                .foregroundColor(line.correct ? .green : .white.opacity(0.85))
+                                .foregroundColor(line.correct ? Theme.right : .white.opacity(0.85))
                             Spacer(minLength: 0)
                         }
                         .accessibilityElement(children: .combine)
@@ -495,7 +495,7 @@ struct SketchDrawingView: View {
     private var guessBar: some View {
         if iSolved {
             Label("정답! 다른 사람을 기다리는 중…", systemImage: "checkmark.seal.fill")
-                .font(.subheadline).foregroundColor(.green)
+                .font(.subheadline).foregroundColor(Theme.right)
                 .padding(.bottom, 4)
         } else {
             HStack(spacing: 10) {

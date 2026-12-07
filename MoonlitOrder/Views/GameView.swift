@@ -155,7 +155,7 @@ struct GameView: View {
                             .font(.subheadline.bold())
                             .padding(.vertical, 10)
                             .padding(.horizontal, 18)
-                            .background(Capsule().fill(Theme.gold.opacity(0.25)))
+                            .background(Capsule().fill(Theme.gold.opacity(0.12)))
                             .foregroundColor(Theme.gold)
                     }
                 }
@@ -302,7 +302,7 @@ struct RoleCard: View {
             Text("\(info.role.team.displayName) 진영")
                 .font(.subheadline.bold())
                 .padding(.horizontal, 12).padding(.vertical, 4)
-                .background(Capsule().fill(Theme.teamColor(info.role.team).opacity(0.2)))
+                .background(Capsule().fill(Theme.teamColor(info.role.team).opacity(0.12)))
                 .foregroundColor(Theme.teamColor(info.role.team))
 
             Text(info.role.summary)

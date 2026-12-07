@@ -49,7 +49,7 @@ struct LiarGameView: View {
                         .font(.subheadline.bold())
                         .padding(.vertical, 10)
                         .padding(.horizontal, 18)
-                        .background(Capsule().fill(Theme.gold.opacity(0.25)))
+                        .background(Capsule().fill(Theme.gold.opacity(0.12)))
                         .foregroundColor(Theme.gold)
                 }
             }
@@ -241,7 +241,7 @@ struct LiarWordRevealView: View {
                 if iConfirmed {
                     Label("확인 완료! 다른 플레이어를 기다리는 중…", systemImage: "checkmark.seal.fill")
                         .font(.subheadline)
-                        .foregroundColor(.green)
+                        .foregroundColor(Theme.right)
                 } else {
                     Button {
                         game.performLiar(.confirmWord)
@@ -310,13 +310,13 @@ struct LiarDescribingView: View {
                                     Text("나")
                                         .font(.caption2).bold()
                                         .padding(.horizontal, 6).padding(.vertical, 2)
-                                        .background(Capsule().fill(Theme.gold.opacity(0.25)))
+                                        .background(Capsule().fill(Theme.gold.opacity(0.12)))
                                         .foregroundColor(Theme.gold)
                                 }
                                 Spacer()
                                 if i < state.speakerIndex {
                                     Image(systemName: "checkmark.circle.fill")
-                                        .foregroundColor(.green)
+                                        .foregroundColor(Theme.right)
                                         .accessibilityLabel("발언 완료")
                                 } else if i == state.speakerIndex {
                                     Text("발언 중")
@@ -389,7 +389,7 @@ struct LiarVotingView: View {
             if iVoted {
                 Label("투표 완료! 개표를 기다리는 중…", systemImage: "checkmark.seal.fill")
                     .font(.subheadline)
-                    .foregroundColor(.green)
+                    .foregroundColor(Theme.right)
             }
             Text("투표 \(votedCount)/\(state.players.count)")
                 .font(.caption)

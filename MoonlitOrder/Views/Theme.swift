@@ -10,10 +10,13 @@ enum Theme {
     static let card = Color.white.opacity(0.07)
     static let cardStroke = Color.white.opacity(0.12)
 
-    static let moonlit = Color(red: 0.45, green: 0.75, blue: 1.0)   // 달빛(선) — 청색
-    static let shadow  = Color(red: 0.95, green: 0.35, blue: 0.42)  // 그림자(악) — 적색
-    static let gold    = Color(red: 0.95, green: 0.78, blue: 0.35)
-    static let mint    = Color(red: 0.35, green: 0.82, blue: 0.72)   // 달빛 화실 — 민트
+    // 색은 Assets 의 colorset — 고대비에서 더 밝아진다. 앱은 늘 다크라 기본 칸도 다크 값과 같다.
+    static let moonlit = Color("MoonBlue")       // 달빛(선) — 청색
+    static let shadow  = Color("ShadowRed")      // 그림자(악) — 적색
+    static let gold    = Color("MoonGold")
+    static let mint    = Color("StudioMint")     // 달빛 화실 — 민트
+    static let right   = Color("RightGreen")     // 정답 · 생존 · 연결됨
+    static let lantern = Color("LanternOrange")  // 기다림 띠 (검은 글자)
 
     static func teamColor(_ team: Team) -> Color {
         team == .moonlit ? moonlit : shadow
@@ -70,7 +73,7 @@ struct PlayerRow: View {
     var body: some View {
         HStack(spacing: 10) {
             Circle()
-                .fill(player.isConnected ? Color.green : Color.red)
+                .fill(player.isConnected ? Theme.right : Theme.shadow)
                 .frame(width: 9, height: 9)
                 .accessibilityHidden(true)   // 끊기면 '연결 끊김' 글자가 함께 뜬다
 
@@ -94,7 +97,7 @@ struct PlayerRow: View {
                 Text("나")
                     .font(.caption2).bold()
                     .padding(.horizontal, 6).padding(.vertical, 2)
-                    .background(Capsule().fill(Theme.gold.opacity(0.25)))
+                    .background(Capsule().fill(Theme.gold.opacity(0.12)))
                     .foregroundColor(Theme.gold)
             }
 
@@ -106,23 +109,23 @@ struct PlayerRow: View {
                     .foregroundColor(.white.opacity(0.9))
             } else if showActed {
                 Image(systemName: player.hasActed ? "checkmark.circle.fill" : "hourglass")
-                    .foregroundColor(player.hasActed ? .green : .white.opacity(0.6))
+                    .foregroundColor(player.hasActed ? Theme.right : .white.opacity(0.6))
                     .accessibilityLabel(player.hasActed ? String(localized: "완료") : String(localized: "기다리는 중"))
             }
 
             if !player.isConnected {
                 Text("연결 끊김")
                     .font(.caption2)
-                    .foregroundColor(.red.opacity(0.9))
+                    .foregroundColor(Theme.shadow)
             }
 
             if let onKick {
                 Button(action: onKick) {
                     Image(systemName: "person.fill.xmark")
                         .font(.caption)
-                        .foregroundColor(.red.opacity(0.9))
+                        .foregroundColor(Theme.shadow)
                         .padding(6)
-                        .background(Circle().fill(Color.red.opacity(0.15)))
+                        .background(Circle().fill(Theme.shadow.opacity(0.15)))
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(String(localized: "\(player.name) 내보내기"))
@@ -171,7 +174,7 @@ struct ReconnectWaitBanner: View {
         }
         .padding(.vertical, 10)
         .padding(.horizontal, 16)
-        .background(RoundedRectangle(cornerRadius: 16).fill(Color.orange.opacity(0.9)))
+        .background(RoundedRectangle(cornerRadius: 16).fill(Theme.lantern))
         .padding(.top, 4)
         .padding(.horizontal, 16)
         .confirmationDialog(kickTarget.map { String(localized: "\($0.name) 님을 내보낼까요?") } ?? "",

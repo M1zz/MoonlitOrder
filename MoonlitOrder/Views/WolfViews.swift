@@ -47,7 +47,7 @@ struct WolfGameView: View {
                         .font(.subheadline.bold())
                         .padding(.vertical, 10)
                         .padding(.horizontal, 18)
-                        .background(Capsule().fill(Theme.gold.opacity(0.25)))
+                        .background(Capsule().fill(Theme.gold.opacity(0.12)))
                         .foregroundColor(Theme.gold)
                 }
             }
@@ -253,7 +253,7 @@ struct WolfNightView: View {
                             Label("행동 완료! 다른 플레이어를 기다리는 중… \(actedCount)/\(state.players.count)",
                                   systemImage: "checkmark.seal.fill")
                                 .font(.subheadline)
-                                .foregroundColor(.green)
+                                .foregroundColor(Theme.right)
                         } else {
                             nightActionArea(info: info)
                         }
@@ -518,7 +518,7 @@ struct WolfVotingView: View {
             if iVoted {
                 Label("투표 완료! 개표를 기다리는 중…", systemImage: "checkmark.seal.fill")
                     .font(.subheadline)
-                    .foregroundColor(.green)
+                    .foregroundColor(Theme.right)
             }
             Text("투표 \(votedCount)/\(state.players.count)")
                 .font(.caption)
@@ -636,7 +636,7 @@ struct WolfGameOverView: View {
                 Text("나")
                     .font(.caption2).bold()
                     .padding(.horizontal, 6).padding(.vertical, 2)
-                    .background(Capsule().fill(Theme.gold.opacity(0.25)))
+                    .background(Capsule().fill(Theme.gold.opacity(0.12)))
                     .foregroundColor(Theme.gold)
             }
             Spacer()
