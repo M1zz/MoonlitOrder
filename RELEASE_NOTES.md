@@ -1,5 +1,157 @@
 # 릴리즈 노트
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+멀리 있는 친구도 방 코드로 들어올 수 있어요
+방을 열면 대기실에 여섯 자리 코드가 보여요
+색이 더 또렷해져 글씨가 잘 보여요
+
+### 앱스토어 (English)
+
+Friends far away can join with a code
+Open a room to see its six-digit code
+Clearer colors make text easier to read
+
+### 앱스토어 (en-GB)
+
+Friends far away can join with a code
+Open a room to see its six-digit code
+Clearer colours make text easier to read
+
+### 앱스토어 (日本語)
+
+離れた友だちもルームコードで参加できます
+ルームを開くと6桁のコードが表示されます
+色を見直し、文字が読みやすくなりました
+
+### 앱스토어 (简体中文)
+
+不在身边的朋友也能用房间码加入
+开房后等候室会显示六位房间码
+调整了颜色，文字更清晰易读
+
+### 앱스토어 (繁體中文)
+
+不在身邊的朋友也能用房間碼加入
+開房後等候室會顯示六位房間碼
+調整了顏色，文字更清楚易讀
+
+### 앱스토어 (Русский)
+
+Друзья издалека входят по коду комнаты
+В лобби виден код из шести цифр
+Цвета стали чётче, текст читать легче
+
+### 앱스토어 (Español)
+
+Los amigos lejanos entran con un código
+La sala muestra un código de seis cifras
+Colores más claros para leer mejor
+
+### 앱스토어 (Deutsch)
+
+Freunde in der Ferne kommen per Raumcode
+Der Warteraum zeigt den 6-stelligen Code
+Klarere Farben, besser lesbarer Text
+
+### 앱스토어 (Français)
+
+Vos amis éloignés entrent avec un code
+Le code à six chiffres apparaît au salon
+Des couleurs plus nettes, plus lisibles
+
+### 앱스토어 (Italiano)
+
+Gli amici lontani entrano con un codice
+Il codice a sei cifre appare nella sala
+Colori più nitidi e testo più leggibile
+
+### 앱스토어 (pt-BR)
+
+Amigos distantes entram com um código
+O código de seis dígitos aparece na sala
+Cores mais nítidas e texto mais legível
+
+### 앱스토어 (ไทย)
+
+เพื่อนที่อยู่ไกลเข้าร่วมด้วยรหัสห้องได้
+เปิดห้องแล้วจะเห็นรหัสหกหลัก
+สีชัดขึ้น อ่านตัวหนังสือง่ายขึ้น
+
+### 앱스토어 (Tiếng Việt)
+
+Bạn ở xa có thể vào bằng mã phòng
+Mở phòng là thấy mã sáu chữ số
+Màu rõ hơn, chữ dễ đọc hơn
+
+### 앱스토어 (Čeština)
+
+Přátelé na dálku se připojí kódem
+V čekárně uvidíte šestimístný kód
+Zřetelnější barvy, čitelnější text
+
+### 앱스토어 (Dansk)
+
+Venner langt væk kan deltage med en kode
+Åbn et rum og se den sekscifrede kode
+Tydeligere farver gør teksten lettere
+
+### 앱스토어 (Ελληνικά)
+
+Οι μακρινοί φίλοι μπαίνουν με κωδικό
+Ο εξαψήφιος κωδικός φαίνεται στο δωμάτιο
+Πιο καθαρά χρώματα, πιο ευανάγνωστα
+
+### 앱스토어 (Suomi)
+
+Kaukaiset ystävät liittyvät koodilla
+Huoneessa näkyy kuusinumeroinen koodi
+Selkeämmät värit, helpompi lukea
+
+### 앱스토어 (Indonesia)
+
+Teman yang jauh bisa gabung dengan kode
+Buka ruangan untuk melihat kode 6 angka
+Warna lebih jelas, teks mudah dibaca
+
+### 앱스토어 (Norsk bokmål)
+
+Venner langt unna kan bli med med kode
+Åpne et rom og se den sekssifrede koden
+Tydeligere farger, lettere å lese
+
+### 앱스토어 (Nederlands)
+
+Vrienden ver weg doen mee met een code
+De kamer toont een code van zes cijfers
+Duidelijkere kleuren, beter leesbaar
+
+### 앱스토어 (Polski)
+
+Znajomi z daleka dołączą kodem pokoju
+W poczekalni widać sześciocyfrowy kod
+Wyraźniejsze kolory, czytelniejszy tekst
+
+### 앱스토어 (Svenska)
+
+Vänner långt bort kan gå med via kod
+Rummet visar en kod med sex siffror
+Tydligare färger, lättare att läsa
+
+### 앱스토어 (Türkçe)
+
+Uzaktaki arkadaşlar kodla katılabilir
+Oda açınca altı haneli kodu görürsünüz
+Daha net renkler, daha kolay okunan yazı
+
+### 앱스토어 (아랍어)
+
+يمكن للأصدقاء البعيدين الانضمام برمز
+افتح غرفة لترى رمزها من ستة أرقام
+ألوان أوضح ونص أسهل قراءة
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
