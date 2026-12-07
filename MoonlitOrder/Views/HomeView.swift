@@ -192,14 +192,7 @@ struct GameMenuView: View {
     @State private var showsPaywall = false
     let kind: GameViewModel.GameKind
 
-    private var icon: String {
-        switch kind {
-        case .moonlit: return "moon.stars.fill"
-        case .liar:    return "theatermasks.fill"
-        case .wolf:    return "flame.fill"
-        case .sketch:  return "paintbrush.pointed.fill"
-        }
-    }
+    private var icon: String { kind.symbol }
 
     private var color: Color {
         switch kind {
@@ -210,18 +203,7 @@ struct GameMenuView: View {
         }
     }
 
-    private var summary: String {
-        switch kind {
-        case .moonlit:
-            return String(localized: "원정대에 숨어든 그림자 진영을 찾아내는 5~15인 정체 추리 게임. 미션 3회를 먼저 성공(또는 실패)시키는 진영이 승리합니다.")
-        case .liar:
-            return String(localized: "라이어만 빼고 모두 같은 제시어를 받는 3~15인 눈치 게임. 한 마디씩 설명한 뒤 라이어를 찾아내세요. 라이어는 잡혀도 제시어를 맞히면 역전승!")
-        case .wolf:
-            return String(localized: "도깨비가 숨어든 하룻밤의 3~15인 추리 게임. 밤사이 카드가 뒤바뀌고, 단 한 번의 투표로 승패가 갈립니다.")
-        case .sketch:
-            return String(localized: "매 라운드 한 명이 제시어를 그림으로 그리고, 나머지는 채팅으로 맞히는 3~15인 그림 놀이. 빨리 맞힐수록 높은 점수! 모두 한 번씩 그리면 최고 점수자가 승리합니다.")
-        }
-    }
+    private var summary: String { kind.summary }
 
     var body: some View {
         ZStack {

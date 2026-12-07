@@ -10,6 +10,7 @@ struct PartyLobbyView: View {
     let range: ClosedRange<Int>
     let onStart: () -> Void
     @State private var kickTarget: PlayerPublic?
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     private var countOK: Bool { range.contains(players.count) }
 
@@ -18,6 +19,14 @@ struct PartyLobbyView: View {
     }
 
     var body: some View {
+        if newDesign {
+            NewLobbyView(title: title, players: players, range: range, onStart: onStart)
+        } else {
+            legacyBody
+        }
+    }
+
+    private var legacyBody: some View {
         VStack(spacing: 16) {
             HStack {
                 Button {

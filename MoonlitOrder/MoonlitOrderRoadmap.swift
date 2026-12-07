@@ -17,6 +17,8 @@ import LeeoKit
 
 extension MoonlitOrderSpec {
     static var roadmap: [LeeoRoadmapItem] {[
+        // 새 디자인 미리 써 보기 (기본 꺼짐). 모두에게 낼 때 이 줄과 옛 화면을 지운다 (→ Views/NewLayout.swift).
+        .newDesign(),
         // MARK: 만들고 있어요
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: VoiceOver"),

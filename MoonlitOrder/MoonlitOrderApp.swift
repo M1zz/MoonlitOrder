@@ -58,6 +58,8 @@ struct RootView: View {
     @State private var foldMenuKind: GameViewModel.GameKind = .moonlit
     @AppStorage(MoonlitOrderOnboarding.hasSeenOnboardingKey) private var hasSeenOnboarding = false
     @ObservedObject private var shortcuts = ShortcutRouter.shared
+    /// 새 짜임 미리 써 보기 (기본 꺼짐 → Views/NewLayout.swift)
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     /// 시연·스크린샷용 실행 인자로 켠 실행인가. 이때는 첫 실행 안내·팁을 띄우지 않는다.
     static var isScriptedLaunch: Bool {
@@ -95,9 +97,17 @@ struct RootView: View {
             ZStack {
                 switch game.mode {
                 case .idle:
-                    HomeView(foldMenuKind: $foldMenuKind)
+                    if newDesign {
+                        NewHomeView(foldMenuKind: $foldMenuKind, showSupport: $showSupport)
+                    } else {
+                        HomeView(foldMenuKind: $foldMenuKind)
+                    }
                 case .browsing, .connecting:
-                    BrowseView()
+                    if newDesign {
+                        NewBrowseView()
+                    } else {
+                        BrowseView()
+                    }
                 case .hosting, .playing:
                     if game.showDemoIntro {
                         DemoIntroView()
@@ -119,8 +129,8 @@ struct RootView: View {
                     }
                 }
 
-                // 홈 화면에서만 노출되는 설정(지원) 진입점
-                if game.mode == .idle {
+                // 홈 화면에서만 노출되는 설정(지원) 진입점 (새 짜임은 내비게이션 막대에 있다)
+                if game.mode == .idle, !newDesign {
                     VStack {
                         HStack {
                             Spacer()

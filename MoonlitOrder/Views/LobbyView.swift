@@ -4,6 +4,7 @@ struct LobbyView: View {
     @EnvironmentObject var game: GameViewModel
     let state: PublicGameState
     @State private var kickTarget: PlayerPublic?
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     private var countOK: Bool {
         GameRules.playerRange.contains(state.players.count)
@@ -14,6 +15,19 @@ struct LobbyView: View {
     }
 
     var body: some View {
+        if newDesign {
+            NewLobbyView(title: String(localized: "달빛 결사"),
+                         players: state.players,
+                         range: GameRules.playerRange,
+                         note: state.players.count >= GameRules.playerRange.lowerBound ? shadowCountText : nil) {
+                game.startGame()
+            }
+        } else {
+            legacyBody
+        }
+    }
+
+    private var legacyBody: some View {
         VStack(spacing: 18) {
             HStack {
                 Button {
@@ -104,5 +118,11 @@ struct LobbyView: View {
         return Text("이 인원이면 그림자 진영 \(shadows)명 · 달빛 결사 \(n - shadows)명")
             .font(.caption)
             .foregroundColor(.white.opacity(0.55))
+    }
+
+    private var shadowCountText: String {
+        let n = state.players.count
+        let shadows = GameRules.shadowCount(for: n)
+        return String(localized: "이 인원이면 그림자 진영 \(shadows)명 · 달빛 결사 \(n - shadows)명")
     }
 }
