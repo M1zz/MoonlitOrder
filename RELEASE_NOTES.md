@@ -1,5 +1,157 @@
 # 릴리즈 노트
 
+## 2026.50.2
+
+### 앱스토어 (한국어, ko)
+
+Siri와 단축어를 스물다섯 개 언어로 부를 수 있어요
+Siri에게 뭐라고 말하면 되는지 앱이 알려 줘요
+설정에서 새 화면 디자인을 미리 써 볼 수 있어요
+
+### App Store (English, en)
+
+Siri and Shortcuts speak your language
+See what to say to Siri in the app
+Try the new design early from Settings
+
+### App Store (en-GB)
+
+Siri and Shortcuts speak your language
+See what to say to Siri in the app
+Try the new design early from Settings
+
+### App Store (Japanese, ja)
+
+Siriとショートカットが日本語に対応しました
+Siriへの話しかけ方をアプリでご案内します
+設定から新しいデザインを先に試せます
+
+### App Store (Chinese Simplified, zh-Hans)
+
+Siri 和快捷指令现已支持中文
+App 内会提示可以对 Siri 说什么
+可在设置中抢先体验新设计
+
+### App Store (Chinese Traditional, zh-Hant)
+
+Siri 和捷徑現已支援中文
+App 內會提示可以對 Siri 說什麼
+可在設定中搶先體驗新設計
+
+### App Store (Russian, ru)
+
+Siri и Команды теперь на русском
+Приложение подскажет, что сказать Siri
+Новый дизайн можно включить в настройках
+
+### App Store (Spanish, es)
+
+Siri y Atajos ya funcionan en español
+La app te indica qué decirle a Siri
+Prueba el nuevo diseño desde Ajustes
+
+### App Store (German, de)
+
+Siri und Kurzbefehle jetzt auf Deutsch
+Die App zeigt, was du Siri sagen kannst
+Neues Design vorab in den Einstellungen
+
+### App Store (French, fr)
+
+Siri et Raccourcis parlent français
+L’app vous dit quoi demander à Siri
+Essayez le nouveau design dans Réglages
+
+### App Store (Italian, it)
+
+Siri e Comandi rapidi ora in italiano
+L’app ti suggerisce cosa dire a Siri
+Prova il nuovo design da Impostazioni
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Siri e Atalhos agora em português
+O app mostra o que dizer à Siri
+Teste o novo visual nos Ajustes
+
+### App Store (Thai, th)
+
+Siri และคำสั่งลัดรองรับภาษาไทยแล้ว
+แอปจะแนะนำว่าพูดกับ Siri ได้อย่างไร
+ลองดีไซน์ใหม่ก่อนใครได้ในการตั้งค่า
+
+### App Store (Vietnamese, vi)
+
+Siri và Phím tắt đã hỗ trợ tiếng Việt
+Ứng dụng gợi ý câu để nói với Siri
+Dùng thử thiết kế mới trong Cài đặt
+
+### App Store (Czech, cs)
+
+Siri a Zkratky nově i v češtině
+Aplikace poradí, co říct Siri
+Nový vzhled si vyzkoušíte v Nastavení
+
+### App Store (Danish, da)
+
+Siri og Genveje virker nu på dansk
+Appen viser, hvad du kan sige til Siri
+Prøv det nye design under Indstillinger
+
+### App Store (Greek, el)
+
+Siri και Συντομεύσεις τώρα στα ελληνικά
+Η εφαρμογή δείχνει τι να πείτε στο Siri
+Νέα σχεδίαση για δοκιμή στις Ρυθμίσεις
+
+### App Store (Finnish, fi)
+
+Siri ja Pikakomennot toimivat suomeksi
+Appi kertoo, mitä Sirille voi sanoa
+Kokeile uutta ulkoasua asetuksista
+
+### App Store (Indonesian, id)
+
+Siri dan Pintasan kini bahasa Indonesia
+App memberi tahu cara berbicara ke Siri
+Coba desain baru lewat Pengaturan
+
+### App Store (Norwegian Bokmål, nb)
+
+Siri og Snarveier fungerer nå på norsk
+Appen viser hva du kan si til Siri
+Prøv det nye designet i Innstillinger
+
+### App Store (Dutch, nl)
+
+Siri en Opdrachten nu in het Nederlands
+De app toont wat je Siri kunt vragen
+Nieuw ontwerp proberen via Instellingen
+
+### App Store (Polish, pl)
+
+Siri i Skróty działają już po polsku
+Aplikacja podpowie, co powiedzieć Siri
+Wypróbuj nowy wygląd w Ustawieniach
+
+### App Store (Swedish, sv)
+
+Siri och Genvägar fungerar nu på svenska
+Appen visar vad du kan säga till Siri
+Testa den nya designen i Inställningar
+
+### App Store (Turkish, tr)
+
+Siri ve Kestirmeler artık Türkçe
+Uygulama Siri’ye ne diyeceğini gösterir
+Yeni tasarımı Ayarlar’dan erkenden dene
+
+### App Store (Arabic, ar)
+
+Siri والاختصارات متاحة الآن بالعربية
+يوضّح التطبيق ما يمكنك قوله لـ Siri
+جرّب التصميم الجديد مبكرًا من الإعدادات
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
