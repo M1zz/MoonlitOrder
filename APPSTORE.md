@@ -75,7 +75,7 @@ Offline fun for nearby friends
 
 ### 키워드
 
-pass and play,icebreaker,liar,road trip,game night,charades,imposter,bluffing,werewolf,deduction
+social,deduction,spy,werewolf,imposter,liar,hidden,role,draw,guess,sleepover,mafia,word,icebreaker
 
 ### 프로모션 텍스트
 
@@ -201,7 +201,7 @@ https://m1zz.github.io/MoonlitOrder/en-GB/
 
 ### 키워드
 
-ライアーゲーム,正体隠匿,ゲーム会,騙し合い,みんなで遊べる,対面,友達と遊べる,協力ゲーム,ワードウルフ,アイスブレイク,レクリエーション,集まり,合宿,宴会,推理,二次会,Bluetooth,家族
+ライアーゲーム,みんなで遊べるゲーム,対面ゲーム,ワンナイト人狼,人狼,飲み会ゲーム,推理ゲーム,お絵描きクイズ,正体隠匿,ワードウルフ,騙し合い,アイスブレイク,宴会,合宿,集まり,二次会,家族
 
 ### 프로모션 텍스트
 
@@ -264,7 +264,7 @@ https://m1zz.github.io/MoonlitOrder/ja/
 
 ### 키워드
 
-说谎者,身份推理,近距离,线下聚会,同乐,团建游戏,局域网,面对面,猜词,聚会小游戏,单机多人,卧底,聚餐,破冰,团建,蓝牙,周末,推理,家庭,室友,朋友聚会,宿舍,聚会,谁是卧底,多人游戏,你画我猜
+说谎者,身份推理,近距离,线下聚会,同乐,团建游戏,团建小游戏,一夜狼人,面杀,线下桌游,狼人杀,谁是卧底,你画我猜,卧底,局域网,面对面,破冰,宿舍,聚餐,团建,聚会,室友,朋友聚会,猜词,推理
 
 ### 프로모션 텍스트
 
