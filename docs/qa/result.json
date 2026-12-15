@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-15",
+  "commit": "39baf8b",
+  "verdict": "needs-human",
+  "passed": 15,
+  "failed": 0,
+  "bugs": [
+    {"id": "en-rules-text-under-button", "title": "게임방법(규칙) 화면 맨 아래 안내 글 마지막 줄이 '연습 시작' 버튼 밑에 가려진다", "severity": "low", "locale": "en-US", "test": "QALocaleTests/test_enUS (스크린샷 관찰, 밀면 보여 시험은 통과)"}
+  ],
+  "notChecked": [
+    "여러 폰으로 방 참가 · 네 게임 한 판 끝까지 (폰 한 대)",
+    "실제 여러 명 게임 도중 끊김 뒤 이어서 하기",
+    "방장 도구: 참가자 내보내기 · 진행자 모드",
+    "방장 대기실의 나가기 (게임 센터 환영 화면이 덮고 그 자리에 Sign Out 이 있어 누르지 않음)",
+    "결제: Pro 구독 · 평생 · 응원 · 선물 · 구매 복원",
+    "Siri · 단축어 실제 실행, iCloud 백업 · 파일 내보내기 · 가져오기, 피드백 전송, 바깥 링크",
+    "en-GB ja zh-Hans zh-Hant ru es de fr it pt-BR th vi cs da el fi id nb nl pl sv tr ar (이번 범위 밖)"
+  ],
+  "suspects": [
+    {"id": "no-resume-after-kill", "title": "방장 대기실 · 봇 연습 도중 강제 종료 뒤 홈에 이어서 하기가 없다", "severity": "medium", "locale": "ko", "test": "QASuspectTests/test12_ResumeAfterKillInRoom, QASuspectTests/test13_ResumeAfterKillInPractice"},
+    {"id": "roadmap-english-planned", "title": "로드맵 '다음에 만들어요'에 영어 지원이 있는데 이미 영어가 된다", "severity": "low", "locale": "ko", "test": "QACoreTests/test11_NewDesignToggleSurvivesKill (스크린샷)"},
+    {"id": "gamecenter-welcome-over-room", "title": "방을 만들면 게임 센터 환영 화면(시스템)이 방을 덮고 닫기가 없다", "severity": "medium", "locale": "ko", "test": "QACoreTests/test05_FreeHostLiar"},
+    {"id": "tip-covers-sheet-buttons", "title": "게임 시트 첫 열기 때 팁 말풍선이 방 만들기 · 게임 참가 버튼을 덮는다", "severity": "low", "locale": "ko", "test": "QACoreTests (dismissNoise 로 닫음)"},
+    {"id": "home-card-second-line-centered", "title": "홈 게임 카드 설명 둘째 줄이 가운데 정렬된다", "severity": "low", "locale": "ko, en-US", "test": "QALocaleTests (스크린샷)"},
+    {"id": "en-join-button-wraps", "title": "참가 화면 Join with code 버튼이 두 줄로 꺾인다", "severity": "low", "locale": "en-US", "test": "QALocaleTests/test_enUS (스크린샷)"}
+  ],
+  "device": "POS-KJ29XWKT6H (iPhone 16 Plus, iOS 27.2.1, 실기기)",
+  "locales": ["ko", "en-US"],
+  "failures": []
+}
