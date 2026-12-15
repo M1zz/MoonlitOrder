@@ -22,6 +22,17 @@ enum MoonlitOrderSpec: LeeoAppSpec {
             gate: LeeoGatePolicy(proOnly: [GameViewModel.GameKind.moonlit.hostGateKey,
                                            GameViewModel.GameKind.wolf.hostGateKey]),
             // 개발자 응원 팁. 아무것도 열지 않는다 — LeeoStore 가 상품 · 결제 리스너를 함께 맡는다.
+            // 선물하기 — Pro 1개월 · 1년 구독 선물. 보내는 사람이 소모성 선물 상품을 사면 허브 공개 DB 의
+            // 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            // ⚠️ 선물 상품은 productIDs 에 넣지 않는다. 넣으면 선물을 산 사람이 Pro 가 된다.
+            moreGifts: [
+                (MoonlitProduct.giftMonthly, MoonlitProduct.monthly, LeeoGiftTerm.month),
+                (MoonlitProduct.giftYearly, MoonlitProduct.yearly, .year),
+            ].map { gift, grants, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, term: term)
+            },
             tipJar: LeeoTipJarConfig(productIDs: MoonlitProduct.tips)))
     // 익명 사용 통계 → FeedbackHub. 없으면 bootstrap 이 스냅샷·app_open 을 건너뛴다.
     static let analytics: any LeeoAnalytics = LeeoUsageAnalytics(spec: MoonlitOrderSpec.self)

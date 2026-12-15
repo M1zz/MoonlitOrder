@@ -35,6 +35,10 @@ enum MoonlitProduct {
     static let lifetime = prefix + ".pro"
     /// 구독 졸업 Pro 평생 (비소모성) — 구독 중인 사람에게만 보인다.
     static let graduate = prefix + ".pro.graduate"
+    /// 구독 선물(소모성). 사면 받는 사람에게 그 구독의 무료 기간(1개월 · 1년)이 App Store 오퍼 코드로 간다.
+    /// 값은 같은 구독보다 20% 싸다(2026-12-15 결정). 산 사람에게는 아무것도 열지 않는다 — `all` 에 넣지 않는다.
+    static let giftMonthly = prefix + ".gift.pro.monthly"
+    static let giftYearly  = prefix + ".gift.pro.yearly"
 
     /// 개발자 응원 팁. **아무것도 열지 않는다** — `all` 에 넣지 않는다.
     static let tips = [prefix + ".tip.small", prefix + ".tip.medium", prefix + ".tip.large"]
