@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		06C99259EC8895C5A12DEB45 /* MoonlitOrderSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A588CD5A78965A59BE215F1 /* MoonlitOrderSpec.swift */; };
+		0BCB8D7E214BD3C09A61F17E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C7254025CB746C7D848DD039 /* Foundation.framework */; };
 		F1614D6FAFBD9A525C3CB58B /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = E4B35F4CBC38F45CD9FC111E /* LeeoKit */; };
 /* End PBXBuildFile section */
 
@@ -19,10 +20,19 @@
 			remoteGlobalIDString = D0B000000000000000000A71;
 			remoteInfo = MoonlitOrder;
 		};
+		E569B5F277A4C37659507407 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0B000000000000000000A91 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D0B000000000000000000A71;
+			remoteInfo = MoonlitOrder;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		8A588CD5A78965A59BE215F1 /* MoonlitOrderSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MoonlitOrderSpec.swift; path = MoonlitOrder/MoonlitOrderSpec.swift; sourceTree = "<group>"; };
+		AA229CBBC65EC355B5486706 /* MoonlitOrderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoonlitOrderUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7254025CB746C7D848DD039 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		D0B000000000000000000F01 /* MoonlitOrder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoonlitOrder.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0B000000000000000000F02 /* MoonlitOrderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoonlitOrderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -39,6 +49,13 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		6B208D39E6A8092533C9444E /* MoonlitOrderUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = MoonlitOrderUITests;
+			sourceTree = "<group>";
+		};
 		D0B000000000000000000A63 /* MoonlitOrder */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -53,12 +70,22 @@
 		};
 		D0B000000000000000000A64 /* MoonlitOrderTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = MoonlitOrderTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		569A3E1F4BB40A0416A0CAD4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BCB8D7E214BD3C09A61F17E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D0B000000000000000000B02 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -77,6 +104,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		55A4243412F148A399CA04E0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E485EC9EDFAEA57634FA24E1 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		D0B000000000000000000A61 = {
 			isa = PBXGroup;
 			children = (
@@ -84,6 +119,8 @@
 				D0B000000000000000000A62 /* Products */,
 				D0B000000000000000000A64 /* MoonlitOrderTests */,
 				8A588CD5A78965A59BE215F1 /* MoonlitOrderSpec.swift */,
+				55A4243412F148A399CA04E0 /* Frameworks */,
+				6B208D39E6A8092533C9444E /* MoonlitOrderUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -92,13 +129,43 @@
 			children = (
 				D0B000000000000000000F01 /* MoonlitOrder.app */,
 				D0B000000000000000000F02 /* MoonlitOrderTests.xctest */,
+				AA229CBBC65EC355B5486706 /* MoonlitOrderUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E485EC9EDFAEA57634FA24E1 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				C7254025CB746C7D848DD039 /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		BA21A5E5CED2C036E0EA7698 /* MoonlitOrderUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B9E4742C3D12528ADA43AB60 /* Build configuration list for PBXNativeTarget "MoonlitOrderUITests" */;
+			buildPhases = (
+				1C963F0527F110918F7F89F6 /* Sources */,
+				569A3E1F4BB40A0416A0CAD4 /* Frameworks */,
+				FD48169833FEA913232908E2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A8888B28EAC7953EDE197354 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6B208D39E6A8092533C9444E /* MoonlitOrderUITests */,
+			);
+			name = MoonlitOrderUITests;
+			productName = MoonlitOrderUITests;
+			productReference = AA229CBBC65EC355B5486706 /* MoonlitOrderUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		D0B000000000000000000A71 /* MoonlitOrder */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D0B000000000000000000C02 /* Build configuration list for PBXNativeTarget "MoonlitOrder" */;
@@ -205,6 +272,7 @@
 			targets = (
 				D0B000000000000000000A71 /* MoonlitOrder */,
 				D0B000000000000000000A72 /* MoonlitOrderTests */,
+				BA21A5E5CED2C036E0EA7698 /* MoonlitOrderUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -224,9 +292,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FD48169833FEA913232908E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		1C963F0527F110918F7F89F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D0B000000000000000000B01 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -245,6 +327,12 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		A8888B28EAC7953EDE197354 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MoonlitOrder;
+			target = D0B000000000000000000A71 /* MoonlitOrder */;
+			targetProxy = E569B5F277A4C37659507407 /* PBXContainerItemProxy */;
+		};
 		D0B000000000000000000D12 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = D0B000000000000000000A71 /* MoonlitOrder */;
@@ -253,6 +341,43 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		91B548858546C79B2B02933F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MoonlitOrder.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MoonlitOrder;
+			};
+			name = Debug;
+		};
+		B0CC1CB9024B0E6337A0E83E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MoonlitOrder.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MoonlitOrder;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		D0B000000000000000000AD1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -481,6 +606,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		B9E4742C3D12528ADA43AB60 /* Build configuration list for PBXNativeTarget "MoonlitOrderUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0CC1CB9024B0E6337A0E83E /* Release */,
+				91B548858546C79B2B02933F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		D0B000000000000000000C01 /* Build configuration list for PBXProject "MoonlitOrder" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
