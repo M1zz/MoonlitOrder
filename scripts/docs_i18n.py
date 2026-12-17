@@ -3,8 +3,9 @@
 
 사용법: python3 scripts/docs_i18n.py
 
-페이지  docs/index.html · docs/privacy.html            한국어(기본)
-        docs/<로케일>/index.html · privacy.html          그 언어로 쓴 페이지
+페이지  docs/privacy.html              한국어
+        docs/<로케일>/privacy.html      그 언어로 쓴 페이지
+        (소개 페이지 index.html 은 공용 생성기가 언어 링크까지 만든다 → scripts/build_site.sh)
 각 페이지의 <!--HREFLANG-->…<!--/HREFLANG--> 와 <!--LANGNAV-->…<!--/LANGNAV--> 자리를 채운다.
 """
 import pathlib, re
@@ -43,7 +44,7 @@ def fill(path, code, page):
 
 if __name__ == "__main__":
     for code, _ in LANGS:
-        for page in ("index.html", "privacy.html"):
+        for page in ("privacy.html",):
             p = ROOT / folder(code) / page
             if not p.exists():
                 print("없음", p.relative_to(ROOT)); continue
