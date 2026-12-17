@@ -469,7 +469,9 @@ struct ProNudgeCard: View {
 
 // MARK: - 설정 ▸ 구독 관리
 
-struct ProSettingsSection: View {
+/// 설정 맨 위 '요금제와 응원'. Pro 줄(팔기 시작한 뒤에만) · `support`(응원 · 선물) · 구매 복원 순서.
+struct ProSettingsSection<Support: View>: View {
+    @ViewBuilder var support: Support
     @ObservedObject private var pro = MoonlitPro.shared
     @State private var showsPaywall = false
     @State private var showsLifetimePaywall = false
@@ -478,8 +480,8 @@ struct ProSettingsSection: View {
     @State private var restoreFailed = false
 
     var body: some View {
-        if pro.isSelling || pro.hasPro {
-            Section {
+        Section {
+            if pro.isSelling || pro.hasPro {
                 Button { showsPaywall = true } label: {
                     HStack {
                         Label("달빛 오락실 Pro", systemImage: "moon.stars.fill")
@@ -502,6 +504,9 @@ struct ProSettingsSection: View {
                         }
                     }
                 }
+            }
+            support
+            if pro.isSelling || pro.hasPro {
                 Button("구매 복원") {
                     Task {
                         await pro.store.restore()
@@ -510,16 +515,16 @@ struct ProSettingsSection: View {
                     }
                 }
                 .disabled(pro.store.isRestoring)
-            } header: {
-                Text("구독 관리")
             }
-            .sheet(isPresented: $showsPaywall) { ProPaywallView() }
-            .sheet(isPresented: $showsLifetimePaywall) { ProPaywallView(startsWithLifetime: true) }
-            .sheet(isPresented: $showsGraduation) { ProGraduationSheet() }
-            .manageSubscriptionsSheet(isPresented: $showsManage)
-            .alert("이 Apple 계정에서 구매한 기록을 찾지 못했어요.", isPresented: $restoreFailed) {
-                Button("확인", role: .cancel) {}
-            }
+        } header: {
+            Text(LeeoTipText.planSection)
+        }
+        .sheet(isPresented: $showsPaywall) { ProPaywallView() }
+        .sheet(isPresented: $showsLifetimePaywall) { ProPaywallView(startsWithLifetime: true) }
+        .sheet(isPresented: $showsGraduation) { ProGraduationSheet() }
+        .manageSubscriptionsSheet(isPresented: $showsManage)
+        .alert("이 Apple 계정에서 구매한 기록을 찾지 못했어요.", isPresented: $restoreFailed) {
+            Button("확인", role: .cancel) {}
         }
     }
 }
