@@ -122,17 +122,19 @@ struct DemoIntroView: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .cardStyle()
                     .padding(.horizontal, 20)
-
-                    Text("이제 봇들과 함께 한 단계씩 직접 해보며 익혀볼 거예요.\n각 단계마다 안내가 표시되고, '다음' 버튼으로 진행합니다.")
-                        .font(.footnote)
-                        .multilineTextAlignment(.center)
-                        .foregroundColor(.white.opacity(0.6))
-                        .padding(.horizontal, 24)
                 }
                 .padding(.bottom, 16)
             }
+            .scrollIndicatorsFlash(onAppear: true)
 
             VStack(spacing: 10) {
+                // 스크롤 밖에 둔다 — 글이 긴 언어에서도 버튼 밑에 깔리지 않게
+                Text("이제 봇들과 함께 한 단계씩 직접 해보며 익혀볼 거예요.\n각 단계마다 안내가 표시되고, '다음' 버튼으로 진행합니다.")
+                    .font(.footnote)
+                    .multilineTextAlignment(.center)
+                    .foregroundColor(.white.opacity(0.6))
+                    .fixedSize(horizontal: false, vertical: true)
+
                 Button {
                     game.showDemoIntro = false
                 } label: {
@@ -149,6 +151,7 @@ struct DemoIntroView: View {
                 }
             }
             .padding(.horizontal, 24)
+            .padding(.top, 10)
             .padding(.bottom, 16)
         }
     }

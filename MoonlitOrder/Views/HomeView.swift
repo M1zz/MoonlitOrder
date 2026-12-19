@@ -47,6 +47,7 @@ struct HomeView: View {
                     }
                     Text(enabled ? desc : String(localized: "잠시 점검 중이에요. 곧 다시 열게요."))
                         .font(.caption)
+                        .multilineTextAlignment(.leading)
                         .foregroundColor(.white.opacity(0.6))
                 }
                 Spacer()
@@ -383,6 +384,8 @@ struct BrowseView: View {
             } label: {
                 Text("코드로 참가")
                     .font(.headline)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
                     .padding(.horizontal, 14)
                     .padding(.vertical, 10)
             }
@@ -390,6 +393,7 @@ struct BrowseView: View {
             .tint(Theme.gold)
             .foregroundColor(.black)
             .disabled(RoomCode.normalize(code) == nil)
+            .layoutPriority(1)
         }
         .padding(.horizontal, 20)
     }

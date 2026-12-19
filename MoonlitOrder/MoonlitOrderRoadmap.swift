@@ -33,10 +33,10 @@ extension MoonlitOrderSpec {
               title: NSLocalizedString("움직임 줄이기", comment: "Roadmap item: reduce motion"),
               detail: NSLocalizedString("움직임 줄이기를 켜면 화면 효과가 차분해져요.", comment: "Roadmap item detail: reduce motion")),
         // MARK: 다음에 만들어요
-        .init(id: "lang.english", status: .planned,
+        .init(id: "lang.english", status: .shipped("1.0.2"),
               title: NSLocalizedString("영어 지원", comment: "Roadmap item: English"),
               detail: NSLocalizedString("외국인 친구와도 함께 하도록 앱을 영어로도 쓸 수 있어요.", comment: "Roadmap item detail: English")),
-        .init(id: "lang.more", status: .planned,
+        .init(id: "lang.more", status: .shipped("1.0.2"),
               title: NSLocalizedString("더 많은 언어", comment: "Roadmap item: more languages"),
               detail: NSLocalizedString("더 많은 나라 말로 앱을 쓸 수 있게 해요.", comment: "Roadmap item detail: more languages")),
         .init(id: "whatsnew", status: .planned,
