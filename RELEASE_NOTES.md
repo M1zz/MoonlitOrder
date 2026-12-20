@@ -38,31 +38,31 @@ Smoother and more reliable overall
 沒有月亮的夜晚會起霧，也會有星星
 整體更穩定、更流暢
 
-### App Store (ru)
+### App Store (Russian)
 
 Ведущий может выйти и вернуться в ту же игру
 В безлунные ночи теперь туман и звёзды
 Приложение стало стабильнее и плавнее
 
-### App Store (es)
+### App Store (Spanish)
 
 El anfitrión puede salir y volver a la partida
 Las noches sin luna traen niebla y estrellas
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Auch der Gastgeber kann ins Spiel zurückkehren
 In mondlosen Nächten ziehen Nebel und Sterne auf
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 L'hôte peut quitter puis reprendre la partie
 Les nuits sans lune se voilent de brume
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Chi ospita può uscire e tornare in partita
 Le notti senza luna hanno nebbia e stelle
@@ -74,79 +74,79 @@ O anfitrião pode sair e voltar à partida
 Noites sem lua agora têm névoa e estrelas
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 เจ้าของห้องออกแล้วกลับมาเล่นเกมเดิมต่อได้
 คืนไร้จันทร์มีหมอกและดวงดาว
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Chủ phòng có thể rời đi rồi quay lại ván cũ
 Đêm không trăng nay có sương mù và sao
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Hostitel může odejít a vrátit se do stejné hry
 Bezměsíčné noci teď mají mlhu a hvězdy
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Værten kan gå ud og vende tilbage til spillet
 Måneløse nætter får tåge og stjerner
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Ο οικοδεσπότης μπορεί να φύγει και να επιστρέψει
 Οι νύχτες χωρίς φεγγάρι έχουν ομίχλη και αστέρια
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Isäntä voi poistua ja palata samaan peliin
 Kuuttomina öinä näkyy usvaa ja tähtiä
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Tuan rumah bisa keluar lalu kembali ke permainan
 Malam tanpa bulan kini berkabut dan berbintang
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Verten kan gå ut og komme tilbake til spillet
 Måneløse netter får tåke og stjerner
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 De host kan weggaan en terugkeren in het spel
 Maanloze nachten brengen mist en sterren
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Gospodarz może wyjść i wrócić do tej samej gry
 Bezksiężycowe noce mają teraz mgłę i gwiazdy
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Värden kan lämna och komma tillbaka till spelet
 Månlösa nätter får dimma och stjärnor
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Kurucu çıkıp aynı oyuna geri dönebilir
 Aysız gecelerde sis ve yıldızlar var
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 يمكن للمضيف الخروج والعودة إلى اللعبة نفسها
 ليالي بلا قمر يغمرها الضباب والنجوم
