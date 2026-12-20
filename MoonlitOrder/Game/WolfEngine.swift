@@ -17,7 +17,7 @@ import Foundation
 ///   없을 때는 아무도 추방되지 않아야 마을이 승리한다.
 final class WolfEngine {
 
-    struct PlayerInternal {
+    struct PlayerInternal: Codable {
         let id: UUID
         var name: String
         var isHost: Bool
@@ -451,5 +451,49 @@ final class WolfEngine {
 
     private func pushState() {
         onStateChange?(publicState())
+    }
+}
+
+// MARK: - 이어서 하기 (방장이 앱을 다시 켰을 때)
+
+extension WolfEngine {
+
+    /// 판을 그대로 되살리는 데 필요한 모든 것. 비밀(역할 · 제시어)이 들어 있어 방장 기기에만 둔다.
+    struct Snapshot: Codable {
+        var players: [PlayerInternal]
+        var center: [WolfRole]
+        var phase: WolfPhase
+        var lastVotes: [String: String]
+        var executedIDs: [UUID]
+        var villageWins: Bool?
+        var winReason: String?
+        var nightResults: [UUID: String]
+    }
+
+    func snapshot() -> Snapshot {
+        Snapshot(players: players,
+                 center: center,
+                 phase: phase,
+                 lastVotes: lastVotes,
+                 executedIDs: executedIDs,
+                 villageWins: villageWins,
+                 winReason: winReason,
+                 nightResults: nightResults)
+    }
+
+    /// 저장해 둔 판으로 되돌린다. 나머지 사람은 아직 안 돌아왔으니 끊긴 것으로 두고,
+    /// 대기실이었다면 자리를 비워 다시 들어오게 한다. 남은 시간은 새로 센다.
+    func restore(_ saved: Snapshot) {
+        players = saved.players
+        center = saved.center
+        phase = saved.phase
+        lastVotes = saved.lastVotes
+        executedIDs = saved.executedIDs
+        villageWins = saved.villageWins
+        winReason = saved.winReason
+        nightResults = saved.nightResults
+        if phase == .lobby { players.removeAll { !$0.isHost } }
+        for i in players.indices { players[i].connected = players[i].isHost }
+        phaseStartedAt = Date()
     }
 }

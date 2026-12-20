@@ -5,7 +5,7 @@ import Foundation
 /// 클라이언트는 언제 재접속하더라도 최신 전체 상태 + 본인 비공개 정보만 받으면 복귀할 수 있다.
 final class GameEngine {
 
-    struct PlayerInternal {
+    struct PlayerInternal: Codable {
         let id: UUID
         var name: String
         var isHost: Bool
@@ -494,5 +494,64 @@ final class GameEngine {
 
     private func pushState() {
         onStateChange?(publicState())
+    }
+}
+
+// MARK: - 이어서 하기 (방장이 앱을 다시 켰을 때)
+
+extension GameEngine {
+
+    /// 판을 그대로 되살리는 데 필요한 모든 것. 비밀(역할 · 제시어)이 들어 있어 방장 기기에만 둔다.
+    struct Snapshot: Codable {
+        var players: [PlayerInternal]
+        var phase: GamePhase
+        var round: Int
+        var leaderIndex: Int
+        var proposedTeam: [UUID]
+        var voteTrack: Int
+        var missionHistory: [MissionRecord]
+        var lastVotes: [String: Bool]
+        var lastVoteApproved: Bool
+        var winner: Team?
+        var winReason: String?
+        var assassinTargetName: String?
+        var revealedRoles: [String: Role]?
+    }
+
+    func snapshot() -> Snapshot {
+        Snapshot(players: players,
+                 phase: phase,
+                 round: round,
+                 leaderIndex: leaderIndex,
+                 proposedTeam: proposedTeam,
+                 voteTrack: voteTrack,
+                 missionHistory: missionHistory,
+                 lastVotes: lastVotes,
+                 lastVoteApproved: lastVoteApproved,
+                 winner: winner,
+                 winReason: winReason,
+                 assassinTargetName: assassinTargetName,
+                 revealedRoles: revealedRoles)
+    }
+
+    /// 저장해 둔 판으로 되돌린다. 나머지 사람은 아직 안 돌아왔으니 끊긴 것으로 두고,
+    /// 대기실이었다면 자리를 비워 다시 들어오게 한다. 남은 시간은 새로 센다.
+    func restore(_ saved: Snapshot) {
+        players = saved.players
+        phase = saved.phase
+        round = saved.round
+        leaderIndex = saved.leaderIndex
+        proposedTeam = saved.proposedTeam
+        voteTrack = saved.voteTrack
+        missionHistory = saved.missionHistory
+        lastVotes = saved.lastVotes
+        lastVoteApproved = saved.lastVoteApproved
+        winner = saved.winner
+        winReason = saved.winReason
+        assassinTargetName = saved.assassinTargetName
+        revealedRoles = saved.revealedRoles
+        if phase == .lobby { players.removeAll { !$0.isHost } }
+        for i in players.indices { players[i].connected = players[i].isHost }
+        phaseStartedAt = Date()
     }
 }

@@ -145,7 +145,7 @@ struct HomeView: View {
         }
     }
 
-    /// 마지막으로 참가했던 방 이어서 하기 카드
+    /// 마지막으로 참가했거나 열었던 방 이어서 하기 카드
     private func rejoinCard(_ room: GameViewModel.LastRoom) -> some View {
         HStack(spacing: 12) {
             Button {

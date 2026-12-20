@@ -80,9 +80,11 @@ final class GameViewModel: ObservableObject {
         let roomID: String
         let hostName: String
         let gameName: String
+        /// 내가 연 방인가. 그러면 찾아 들어가지 않고 하던 판을 다시 연다.
+        var isMine = false
     }
 
-    /// 마지막으로 참가했던 방. 앱을 껐다 켜도 홈 화면에서 바로 재참가할 수 있다.
+    /// 마지막으로 참가했거나 열었던 방. 앱을 껐다 켜도 홈 화면에서 바로 돌아갈 수 있다.
     @Published private(set) var lastRoom: LastRoom?
     /// 재참가 대상 방 — 목록에서 발견되는 즉시 자동 참가한다
     private var pendingRejoinRoomID: String?
@@ -92,28 +94,41 @@ final class GameViewModel: ObservableObject {
         guard let id = d.string(forKey: "moonorder.lastRoom.id"),
               let host = d.string(forKey: "moonorder.lastRoom.host") else { return }
         lastRoom = LastRoom(roomID: id, hostName: host,
-                            gameName: d.string(forKey: "moonorder.lastRoom.game") ?? "")
+                            gameName: d.string(forKey: "moonorder.lastRoom.game") ?? "",
+                            isMine: d.bool(forKey: "moonorder.lastRoom.mine"))
     }
 
     private func saveLastRoom(_ room: LastRoom) {
+        if !room.isMine { HostedRoom.forget() }
         lastRoom = room
         let d = UserDefaults.standard
         d.set(room.roomID, forKey: "moonorder.lastRoom.id")
         d.set(room.hostName, forKey: "moonorder.lastRoom.host")
         d.set(room.gameName, forKey: "moonorder.lastRoom.game")
+        d.set(room.isMine, forKey: "moonorder.lastRoom.mine")
     }
 
     func forgetLastRoom() {
+        HostedRoom.forget()
         lastRoom = nil
         let d = UserDefaults.standard
         d.removeObject(forKey: "moonorder.lastRoom.id")
         d.removeObject(forKey: "moonorder.lastRoom.host")
         d.removeObject(forKey: "moonorder.lastRoom.game")
+        d.removeObject(forKey: "moonorder.lastRoom.mine")
     }
 
-    /// 홈 화면의 '이어서 하기': 기억해 둔 방을 찾아 자동으로 다시 참가한다.
+    /// 홈 화면의 '이어서 하기': 내가 연 방이면 하던 판을 다시 열고, 아니면 그 방을 찾아 다시 참가한다.
     func rejoinLastRoom() {
         guard let room = lastRoom else { return }
+        guard !room.isMine else {
+            if let saved = HostedRoom.load() {
+                openRoom(kind: saved.game.kind, resuming: saved)
+            } else {
+                forgetLastRoom()
+            }
+            return
+        }
         startBrowsing()
         pendingRejoinRoomID = room.roomID
     }
@@ -133,6 +148,8 @@ final class GameViewModel: ObservableObject {
     private var wolfDemoDriver: WolfDemoDriver?
     private var sketchDemoDriver: SketchDemoDriver?
     private(set) var isHost = false
+    /// 내가 연 방의 이름(연 때의 닉네임)
+    private var hostedName = ""
     private(set) var gameKind: GameKind = .moonlit
     private(set) var browseFilter: GameKind?
 
@@ -192,6 +209,12 @@ final class GameViewModel: ObservableObject {
             lockedHostKind = kind
             return
         }
+        openRoom(kind: kind)
+    }
+
+    /// 방을 연다. `saved` 가 있으면 앱이 꺼지기 전의 판을 같은 이름 · 같은 코드로 되살린다.
+    /// (이미 열었던 방이므로 Pro 는 다시 묻지 않는다)
+    private func openRoom(kind: GameKind, resuming saved: HostedRoom? = nil) {
         cleanup()
         isHost = true
         gameKind = kind
@@ -203,13 +226,26 @@ final class GameViewModel: ObservableObject {
         case .wolf:    setupWolfEngine()
         case .sketch:  setupSketchEngine()
         }
+        switch saved?.game {
+        case .moonlit(let game): engine?.restore(game)
+        case .liar(let game):    liarEngine?.restore(game)
+        case .wolf(let game):    wolfEngine?.restore(game)
+        case .sketch(let game):  sketchEngine?.restore(game)
+        case nil: break
+        }
 
-        let service = MultipeerService(role: .host,
-                                       displayName: "\(trimmedName)#\(shortID)")
+        // 참가자는 방 이름으로 하던 방을 알아본다. 그사이 닉네임을 바꿨어도 방 이름은 그대로 둔다.
+        let hostName = saved?.hostName ?? trimmedName
+        let roomID = "\(hostName)#\(shortID)"
+        hostedName = hostName
+        let service = MultipeerService(role: .host, displayName: roomID)
         service.myPlayerID = playerID
         self.service = service
         wireHostCallbacks(service)
-        service.startHosting(hostName: trimmedName, gameName: kind.displayName)
+        service.startHosting(hostName: hostName, gameName: kind.displayName)
+        roomCode = saved?.code
+        saveLastRoom(LastRoom(roomID: roomID, hostName: hostName,
+                              gameName: kind.displayName, isMine: true))
         openRemoteRoom()
 
         switch kind {
@@ -230,6 +266,7 @@ final class GameViewModel: ObservableObject {
             guard let self else { return }
             Task { @MainActor in
                 self.publicState = state
+                self.rememberHosting()
                 self.prunePeerMappings(keeping: state.players.map(\.id))
                 self.broadcast(.state(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
@@ -258,6 +295,7 @@ final class GameViewModel: ObservableObject {
             guard let self else { return }
             Task { @MainActor in
                 self.liarState = state
+                self.rememberHosting()
                 self.prunePeerMappings(keeping: state.players.map(\.id))
                 self.broadcast(.liarState(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
@@ -286,6 +324,7 @@ final class GameViewModel: ObservableObject {
             guard let self else { return }
             Task { @MainActor in
                 self.wolfState = state
+                self.rememberHosting()
                 self.prunePeerMappings(keeping: state.players.map(\.id))
                 self.broadcast(.wolfState(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
@@ -314,6 +353,7 @@ final class GameViewModel: ObservableObject {
             guard let self else { return }
             Task { @MainActor in
                 self.sketchState = state
+                self.rememberHosting()
                 self.prunePeerMappings(keeping: state.players.map(\.id))
                 self.broadcast(.sketchState(state))
                 self.updateAdvertising(lobby: state.phase == .lobby,
@@ -332,6 +372,25 @@ final class GameViewModel: ObservableObject {
                 }
             }
         }
+    }
+
+    /// 방장: 판이 바뀔 때마다 적어 둔다. 앱이 갑자기 꺼져도 '이어서 하기' 로 돌아온다.
+    /// 연습 판은 방이 아니므로(서비스가 없다) 적지 않는다.
+    private func rememberHosting() {
+        guard isHost, service != nil else { return }
+        let game: HostedRoom.Game
+        if let engine {
+            game = .moonlit(engine.snapshot())
+        } else if let liarEngine {
+            game = .liar(liarEngine.snapshot())
+        } else if let wolfEngine {
+            game = .wolf(wolfEngine.snapshot())
+        } else if let sketchEngine {
+            game = .sketch(sketchEngine.snapshot())
+        } else {
+            return
+        }
+        HostedRoom(hostName: hostedName, code: roomCode, game: game).save()
     }
 
     /// 상태 브로드캐스트가 전송 실패로 유실돼도 복구되도록 주기적으로 최신 전체
@@ -425,7 +484,8 @@ final class GameViewModel: ObservableObject {
         Task { @MainActor in
             guard await GameCenterAuth.signIn(presenting: false),
                   isHost, service != nil, remote == nil else { return }
-            let room = GameCenterRoom(role: .host, code: RoomCode.make())
+            // 되살린 방이면 쓰던 코드 그대로
+            let room = GameCenterRoom(role: .host, code: roomCode ?? RoomCode.make())
             room.onMessage = { [weak self] message, sender in
                 Task { @MainActor in self?.hostReceived(message, from: sender) }
             }
@@ -434,6 +494,7 @@ final class GameViewModel: ObservableObject {
             }
             remote = room
             roomCode = room.code
+            rememberHosting()
             room.start()
         }
     }
@@ -1039,7 +1100,7 @@ final class GameViewModel: ObservableObject {
     /// 게임에서 나간다. 재접속 제한시간 초과처럼 '의도치 않은' 퇴장은
     /// forgetRoom=false로 방 기억을 남겨 홈에서 이어서 참가할 수 있게 한다.
     func leaveGame(forgetRoom: Bool = true) {
-        if forgetRoom, !isHost { forgetLastRoom() }
+        if forgetRoom, !isDemo { forgetLastRoom() }
         if isHost, let service {
             // hostEnded가 전송될 시간을 준 뒤 세션을 닫는다.
             // (즉시 disconnect하면 마지막 메시지가 유실되어 클라이언트가

@@ -6,7 +6,7 @@ import Foundation
 /// 모든 참가자가 한 번씩 화가를 맡으면 게임이 끝나고 최고 점수자가 승리한다.
 final class SketchEngine {
 
-    struct PlayerInternal {
+    struct PlayerInternal: Codable {
         let id: UUID
         var name: String
         var isHost: Bool
@@ -409,5 +409,67 @@ final class SketchEngine {
 
     private func pushState() {
         onStateChange?(publicState())
+    }
+}
+
+// MARK: - 이어서 하기 (방장이 앱을 다시 켰을 때)
+
+extension SketchEngine {
+
+    /// 판을 그대로 되살리는 데 필요한 모든 것. 비밀(역할 · 제시어)이 들어 있어 방장 기기에만 둔다.
+    struct Snapshot: Codable {
+        var players: [PlayerInternal]
+        var phase: SketchPhase
+        var round: Int
+        var totalRounds: Int
+        var drawOrder: [UUID]
+        var drawerIndex: Int
+        var secretWord: String
+        var category: String
+        var wordChoices: [String]
+        var strokes: [SketchStroke]
+        var chat: [SketchChat]
+        var solvedOrder: [UUID]
+        var scores: [UUID: Int]
+        var lastRoundGains: [UUID: Int]
+    }
+
+    func snapshot() -> Snapshot {
+        Snapshot(players: players,
+                 phase: phase,
+                 round: round,
+                 totalRounds: totalRounds,
+                 drawOrder: drawOrder,
+                 drawerIndex: drawerIndex,
+                 secretWord: secretWord,
+                 category: category,
+                 wordChoices: wordChoices,
+                 strokes: strokes,
+                 chat: chat,
+                 solvedOrder: solvedOrder,
+                 scores: scores,
+                 lastRoundGains: lastRoundGains)
+    }
+
+    /// 저장해 둔 판으로 되돌린다. 나머지 사람은 아직 안 돌아왔으니 끊긴 것으로 두고,
+    /// 대기실이었다면 자리를 비워 다시 들어오게 한다. 남은 시간은 새로 센다.
+    func restore(_ saved: Snapshot) {
+        players = saved.players
+        phase = saved.phase
+        round = saved.round
+        totalRounds = saved.totalRounds
+        drawOrder = saved.drawOrder
+        drawerIndex = saved.drawerIndex
+        secretWord = saved.secretWord
+        category = saved.category
+        wordChoices = saved.wordChoices
+        strokes = saved.strokes
+        chat = saved.chat
+        solvedOrder = saved.solvedOrder
+        scores = saved.scores
+        lastRoundGains = saved.lastRoundGains
+        if phase == .lobby { players.removeAll { !$0.isHost } }
+        for i in players.indices { players[i].connected = players[i].isHost }
+        phaseStartedAt = Date()
     }
 }

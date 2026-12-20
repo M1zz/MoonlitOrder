@@ -6,7 +6,7 @@ import Foundation
 /// 추측할 마지막 기회가 주어지고, 맞히면 라이어가 역전승한다.
 final class LiarEngine {
 
-    struct PlayerInternal {
+    struct PlayerInternal: Codable {
         let id: UUID
         var name: String
         var isHost: Bool
@@ -367,5 +367,61 @@ final class LiarEngine {
 
     private func pushState() {
         onStateChange?(publicState())
+    }
+}
+
+// MARK: - 이어서 하기 (방장이 앱을 다시 켰을 때)
+
+extension LiarEngine {
+
+    /// 판을 그대로 되살리는 데 필요한 모든 것. 비밀(역할 · 제시어)이 들어 있어 방장 기기에만 둔다.
+    struct Snapshot: Codable {
+        var players: [PlayerInternal]
+        var phase: LiarPhase
+        var category: String
+        var secretWord: String
+        var liarID: UUID?
+        var speakingOrder: [UUID]
+        var speakerIndex: Int
+        var lastVotes: [String: String]
+        var accusedID: UUID?
+        var liarGuess: String?
+        var liarWins: Bool?
+        var winReason: String?
+    }
+
+    func snapshot() -> Snapshot {
+        Snapshot(players: players,
+                 phase: phase,
+                 category: category,
+                 secretWord: secretWord,
+                 liarID: liarID,
+                 speakingOrder: speakingOrder,
+                 speakerIndex: speakerIndex,
+                 lastVotes: lastVotes,
+                 accusedID: accusedID,
+                 liarGuess: liarGuess,
+                 liarWins: liarWins,
+                 winReason: winReason)
+    }
+
+    /// 저장해 둔 판으로 되돌린다. 나머지 사람은 아직 안 돌아왔으니 끊긴 것으로 두고,
+    /// 대기실이었다면 자리를 비워 다시 들어오게 한다. 남은 시간은 새로 센다.
+    func restore(_ saved: Snapshot) {
+        players = saved.players
+        phase = saved.phase
+        category = saved.category
+        secretWord = saved.secretWord
+        liarID = saved.liarID
+        speakingOrder = saved.speakingOrder
+        speakerIndex = saved.speakerIndex
+        lastVotes = saved.lastVotes
+        accusedID = saved.accusedID
+        liarGuess = saved.liarGuess
+        liarWins = saved.liarWins
+        winReason = saved.winReason
+        if phase == .lobby { players.removeAll { !$0.isHost } }
+        for i in players.indices { players[i].connected = players[i].isHost }
+        phaseStartedAt = Date()
     }
 }
