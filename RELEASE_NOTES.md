@@ -1,5 +1,157 @@
 # 릴리즈 노트
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+방장도 나갔다 돌아와 같은 판을 이어 해요
+달 없는 밤에는 안개가 끼고 별이 떠요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+Hosts can leave and come back to the same game
+Moonless nights now bring mist and stars
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Hosts can leave and come back to the same game
+Moonless nights now bring mist and stars
+Smoother and more reliable overall
+
+### App Store (ja)
+
+ホストも抜けて戻って同じゲームを続けられます
+月のない夜は霧がかかり星が出ます
+全体の安定性と動きを改善しました
+
+### App Store (zh-Hans)
+
+房主离开后也能回来继续同一局
+没有月亮的夜晚会起雾，也会有星星
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+房主離開後也能回來繼續同一局
+沒有月亮的夜晚會起霧，也會有星星
+整體更穩定、更流暢
+
+### App Store (ru)
+
+Ведущий может выйти и вернуться в ту же игру
+В безлунные ночи теперь туман и звёзды
+Приложение стало стабильнее и плавнее
+
+### App Store (es)
+
+El anfitrión puede salir y volver a la partida
+Las noches sin luna traen niebla y estrellas
+Más estable y fluida en general
+
+### App Store (de)
+
+Auch der Gastgeber kann ins Spiel zurückkehren
+In mondlosen Nächten ziehen Nebel und Sterne auf
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+L'hôte peut quitter puis reprendre la partie
+Les nuits sans lune se voilent de brume
+Plus stable et plus fluide
+
+### App Store (it)
+
+Chi ospita può uscire e tornare in partita
+Le notti senza luna hanno nebbia e stelle
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+O anfitrião pode sair e voltar à partida
+Noites sem lua agora têm névoa e estrelas
+Mais estável e fluido no geral
+
+### App Store (th)
+
+เจ้าของห้องออกแล้วกลับมาเล่นเกมเดิมต่อได้
+คืนไร้จันทร์มีหมอกและดวงดาว
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Chủ phòng có thể rời đi rồi quay lại ván cũ
+Đêm không trăng nay có sương mù và sao
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Hostitel může odejít a vrátit se do stejné hry
+Bezměsíčné noci teď mají mlhu a hvězdy
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Værten kan gå ud og vende tilbage til spillet
+Måneløse nætter får tåge og stjerner
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Ο οικοδεσπότης μπορεί να φύγει και να επιστρέψει
+Οι νύχτες χωρίς φεγγάρι έχουν ομίχλη και αστέρια
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Isäntä voi poistua ja palata samaan peliin
+Kuuttomina öinä näkyy usvaa ja tähtiä
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Tuan rumah bisa keluar lalu kembali ke permainan
+Malam tanpa bulan kini berkabut dan berbintang
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Verten kan gå ut og komme tilbake til spillet
+Måneløse netter får tåke og stjerner
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+De host kan weggaan en terugkeren in het spel
+Maanloze nachten brengen mist en sterren
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Gospodarz może wyjść i wrócić do tej samej gry
+Bezksiężycowe noce mają teraz mgłę i gwiazdy
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+Värden kan lämna och komma tillbaka till spelet
+Månlösa nätter får dimma och stjärnor
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Kurucu çıkıp aynı oyuna geri dönebilir
+Aysız gecelerde sis ve yıldızlar var
+Daha kararlı ve akıcı çalışma
+
+### App Store (ar)
+
+يمكن للمضيف الخروج والعودة إلى اللعبة نفسها
+ليالي بلا قمر يغمرها الضباب والنجوم
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어, ko)
