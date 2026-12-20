@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 // MARK: - 라이어 게임 루트
 
@@ -27,6 +28,7 @@ struct LiarGameView: View {
     let state: LiarGameState
     @State private var showLeaveConfirm = false
     @State private var showGMPanel = false
+    @State private var revealFlash = false
 
     private var me: PlayerPublic? { state.player(game.playerID) }
 
@@ -55,6 +57,16 @@ struct LiarGameView: View {
             }
         }
         .padding(.bottom, 10)
+        // 정체가 드러나는 순간 번개가 한 번 친다. 동작 줄이기를 켠 사람에게는 치지 않는다.
+        .overlay { Color.clear.leeoLightning(revealFlash, level: .strong).ignoresSafeArea().allowsHitTesting(false) }
+        .onChange(of: state.phase) { _, phase in
+            guard phase == .gameOver else { return }
+            revealFlash = true
+            Task {
+                try? await Task.sleep(for: .seconds(1.4))
+                revealFlash = false
+            }
+        }
         .overlay(alignment: .top) {
             if game.connectionLost {
                 HStack(spacing: 8) {

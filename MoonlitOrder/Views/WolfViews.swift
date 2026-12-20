@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 // MARK: - '달 없는 밤' 루트
 
@@ -27,6 +28,7 @@ struct WolfGameView: View {
     let state: WolfGameState
     @State private var showLeaveConfirm = false
     @State private var showGMPanel = false
+    @State private var revealFlash = false
 
     var body: some View {
         VStack(spacing: 14) {
@@ -53,6 +55,25 @@ struct WolfGameView: View {
             }
         }
         .padding(.bottom, 10)
+        // 밤에는 안개와 별, 날이 밝으면 햇살 (LeeoKit 효과). 글자와 카드 뒤에만 깔린다.
+        .background {
+            Color.clear
+                .leeoFog(state.phase == .night, level: .subtle)
+                .leeoStars(state.phase == .night, level: .subtle)
+                .leeoSunbeams(state.phase == .day, level: .subtle)
+                .ignoresSafeArea()
+                .animation(.easeInOut(duration: 0.8), value: state.phase)
+        }
+        // 정체가 드러나는 순간 번개가 한 번 친다. 동작 줄이기를 켠 사람에게는 치지 않는다.
+        .overlay { Color.clear.leeoLightning(revealFlash, level: .strong).ignoresSafeArea().allowsHitTesting(false) }
+        .onChange(of: state.phase) { _, phase in
+            guard phase == .gameOver else { return }
+            revealFlash = true
+            Task {
+                try? await Task.sleep(for: .seconds(1.4))
+                revealFlash = false
+            }
+        }
         .overlay(alignment: .top) {
             if game.connectionLost {
                 HStack(spacing: 8) {
