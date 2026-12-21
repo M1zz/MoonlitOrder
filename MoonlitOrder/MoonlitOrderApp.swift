@@ -54,6 +54,8 @@ struct RootView: View {
     @State private var showSupport = false
     @State private var showGraduation = false
     @State private var showSalePaywall = false
+    /// 친구가 보낸 '링크로 한 판' — 앱이 깔려 있으면 링크가 여기로, 앱 클립에서 왔으면 처음 열 때 (→ ClipRound.swift)
+    @State private var linkRound: ClipRound?
     /// 아이폰 듀오를 폈을 때 첫 화면 오른쪽(위)에 소개가 서는 게임 (→ FoldPanes.swift)
     @State private var foldMenuKind: GameViewModel.GameKind = .moonlit
     @AppStorage(MoonlitOrderOnboarding.hasSeenOnboardingKey) private var hasSeenOnboarding = false
@@ -172,6 +174,11 @@ struct RootView: View {
         .sheet(isPresented: $showGraduation) {
             ProGraduationSheet()
         }
+        .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
+            if let round = ClipRound(url: activity.webpageURL) { linkRound = round }
+        }
+        .sheet(item: $linkRound) { LinkRoundSheet(round: $0) }
+        .task { if let round = ClipRound.takeFromClip() { linkRound = round } }
         .task {
             // Pro 영수증 · 상품 · 구독을 읽는다. 팁도 같은 LeeoStore 가 맡는다(계약의 tipJar).
             await MoonlitPro.shared.refresh()

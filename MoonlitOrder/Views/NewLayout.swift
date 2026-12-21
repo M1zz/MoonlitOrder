@@ -202,6 +202,7 @@ struct NewGameMenuView: View {
     @EnvironmentObject var game: GameViewModel
     @ObservedObject private var pro = MoonlitPro.shared
     @State private var showsPaywall = false
+    @State private var showsLinkRound = false
     let kind: GameViewModel.GameKind
 
     var body: some View {
@@ -225,6 +226,13 @@ struct NewGameMenuView: View {
                     Label("게임방법 (봇과 연습)", systemImage: "questionmark.circle")
                 }
                 .popoverTip(PracticeTip(), arrowEdge: .top)
+
+                // 라이어 게임은 링크 하나로도 한 판 — 앱이 없는 친구도 카드를 받는다 (→ LinkRoundSheet.swift)
+                if kind == .liar {
+                    Button { showsLinkRound = true } label: {
+                        Label("링크로 한 판", systemImage: "link")
+                    }
+                }
             } footer: {
                 Text(kind.summary)
             }
@@ -235,6 +243,7 @@ struct NewGameMenuView: View {
         .sheet(isPresented: $showsPaywall) {
             ProPaywallView(lockedKind: kind)
         }
+        .sheet(isPresented: $showsLinkRound) { LinkRoundSheet() }
     }
 }
 

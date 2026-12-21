@@ -10,6 +10,7 @@
 		06C99259EC8895C5A12DEB45 /* MoonlitOrderSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A588CD5A78965A59BE215F1 /* MoonlitOrderSpec.swift */; };
 		0BCB8D7E214BD3C09A61F17E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C7254025CB746C7D848DD039 /* Foundation.framework */; };
 		F1614D6FAFBD9A525C3CB58B /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = E4B35F4CBC38F45CD9FC111E /* LeeoKit */; };
+		B6C750334BDB9CA6303123D8 /* MoonlitOrderClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = D7E32BBF781D048D0CA1DC5D /* MoonlitOrderClip.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -27,7 +28,28 @@
 			remoteGlobalIDString = D0B000000000000000000A71;
 			remoteInfo = MoonlitOrder;
 		};
+		1A5D729849A14AC556EE1E56 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0B000000000000000000A91 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 688337695924DE051BD0D653;
+			remoteInfo = MoonlitOrderClip;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B632D1876DDABFD7A260E755 /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				B6C750334BDB9CA6303123D8 /* MoonlitOrderClip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		8A588CD5A78965A59BE215F1 /* MoonlitOrderSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MoonlitOrderSpec.swift; path = MoonlitOrder/MoonlitOrderSpec.swift; sourceTree = "<group>"; };
@@ -35,6 +57,7 @@
 		C7254025CB746C7D848DD039 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		D0B000000000000000000F01 /* MoonlitOrder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoonlitOrder.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0B000000000000000000F02 /* MoonlitOrderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoonlitOrderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7E32BBF781D048D0CA1DC5D /* MoonlitOrderClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoonlitOrderClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +68,24 @@
 				Products.storekit,
 			);
 			target = D0B000000000000000000A71 /* MoonlitOrder */;
+		};
+		44E147F0324F449430313D21 /* Exceptions for "MoonlitOrderClip" folder in "MoonlitOrderClip" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 688337695924DE051BD0D653 /* MoonlitOrderClip */;
+		};
+		E2CBBAF5B61950945388A542 /* Exceptions for "MoonlitOrder" folder in "MoonlitOrderClip" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/ClipRound.swift,
+				Models/LiarWords.swift,
+				Views/ClipRoundView.swift,
+				Assets.xcassets,
+				AppIcon.icon,
+			);
+			target = 688337695924DE051BD0D653 /* MoonlitOrderClip */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -59,6 +100,7 @@
 		D0B000000000000000000A63 /* MoonlitOrder */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
+				E2CBBAF5B61950945388A542 /* Exceptions for "MoonlitOrder" folder in "MoonlitOrderClip" target */,
 				D0B000000000000000000E01 /* Exceptions for "MoonlitOrder" folder in "MoonlitOrder" target */,
 			);
 			explicitFileTypes = {
@@ -73,6 +115,14 @@
 			exceptions = (
 			);
 			path = MoonlitOrderTests;
+			sourceTree = "<group>";
+		};
+		D24EDEB88183FFC757F017F0 /* MoonlitOrderClip */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				44E147F0324F449430313D21 /* Exceptions for "MoonlitOrderClip" folder in "MoonlitOrderClip" target */,
+			);
+			path = MoonlitOrderClip;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -101,6 +151,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		818CFA154A23B6F08040E0D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -115,6 +172,7 @@
 		D0B000000000000000000A61 = {
 			isa = PBXGroup;
 			children = (
+				D24EDEB88183FFC757F017F0 /* MoonlitOrderClip */,
 				D0B000000000000000000A63 /* MoonlitOrder */,
 				D0B000000000000000000A62 /* Products */,
 				D0B000000000000000000A64 /* MoonlitOrderTests */,
@@ -127,6 +185,7 @@
 		D0B000000000000000000A62 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				D7E32BBF781D048D0CA1DC5D /* MoonlitOrderClip.app */,
 				D0B000000000000000000F01 /* MoonlitOrder.app */,
 				D0B000000000000000000F02 /* MoonlitOrderTests.xctest */,
 				AA229CBBC65EC355B5486706 /* MoonlitOrderUITests.xctest */,
@@ -173,10 +232,12 @@
 				D0B000000000000000000B01 /* Sources */,
 				D0B000000000000000000B02 /* Frameworks */,
 				D0B000000000000000000B03 /* Resources */,
+				B632D1876DDABFD7A260E755 /* Embed App Clips */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				3C39BB9027B501DB011E94EC /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				D0B000000000000000000A63 /* MoonlitOrder */,
@@ -209,6 +270,26 @@
 			productName = MoonlitOrderTests;
 			productReference = D0B000000000000000000F02 /* MoonlitOrderTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		688337695924DE051BD0D653 /* MoonlitOrderClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A28498276A9D3CD3626D675 /* Build configuration list for PBXNativeTarget "MoonlitOrderClip" */;
+			buildPhases = (
+				9FAEA47923A6179390D416C4 /* Sources */,
+				818CFA154A23B6F08040E0D7 /* Frameworks */,
+				5D28B242BF7CAB02E436DCE3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D24EDEB88183FFC757F017F0 /* MoonlitOrderClip */,
+			);
+			name = MoonlitOrderClip;
+			productName = MoonlitOrderClip;
+			productReference = D7E32BBF781D048D0CA1DC5D /* MoonlitOrderClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
 		};
 /* End PBXNativeTarget section */
 
@@ -273,6 +354,7 @@
 				D0B000000000000000000A71 /* MoonlitOrder */,
 				D0B000000000000000000A72 /* MoonlitOrderTests */,
 				BA21A5E5CED2C036E0EA7698 /* MoonlitOrderUITests */,
+				688337695924DE051BD0D653 /* MoonlitOrderClip */,
 			);
 		};
 /* End PBXProject section */
@@ -293,6 +375,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		FD48169833FEA913232908E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D28B242BF7CAB02E436DCE3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -324,6 +413,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		9FAEA47923A6179390D416C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -337,6 +433,12 @@
 			isa = PBXTargetDependency;
 			target = D0B000000000000000000A71 /* MoonlitOrder */;
 			targetProxy = D0B000000000000000000D11 /* PBXContainerItemProxy */;
+		};
+		3C39BB9027B501DB011E94EC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = 688337695924DE051BD0D653 /* MoonlitOrderClip */;
+			targetProxy = 1A5D729849A14AC556EE1E56 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -603,6 +705,73 @@
 			};
 			name = Release;
 		};
+		E5397F05C47476151554FE7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoonlitOrderClip/MoonlitOrderClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 14;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoonlitOrderClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "달빛 오락실";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2026.52.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MoonlitOrder.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		2515618467BE4E91877C4DBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MoonlitOrderClip/MoonlitOrderClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 14;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoonlitOrderClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "달빛 오락실";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2026.52.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MoonlitOrder.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -642,6 +811,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		0A28498276A9D3CD3626D675 /* Build configuration list for PBXNativeTarget "MoonlitOrderClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5397F05C47476151554FE7C /* Debug */,
+				2515618467BE4E91877C4DBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -650,7 +828,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.93.0;
+				minimumVersion = 3.95.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
