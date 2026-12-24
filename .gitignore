@@ -16,3 +16,6 @@ DerivedData/
 .sprintcommander/
 
 build/
+__pycache__/
+*.xcresult
+*.whl
