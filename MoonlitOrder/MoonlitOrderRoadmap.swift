@@ -20,7 +20,7 @@ extension MoonlitOrderSpec {
         // 새 디자인 미리 써 보기 (기본 꺼짐). 모두에게 낼 때 이 줄과 옛 화면을 지운다 (→ Views/NewLayout.swift).
         .newDesign(),
         // MARK: 만들고 있어요
-        .init(id: "invite.clip", status: .building,
+        .init(id: "invite.clip", status: .shipped("2026.52.2"),
               title: NSLocalizedString("친구에게 링크로 라이어 게임 카드 보내기", comment: "Roadmap item: play a Liar round by link (App Clip)"),
               detail: NSLocalizedString("앱이 없는 친구도 링크를 열면 바로 자기 카드를 받아 한 판 할 수 있어요.", comment: "Roadmap item detail: play a Liar round by link (App Clip)")),
         .init(id: "a11y.voiceover", status: .building,

@@ -1,5 +1,132 @@
 # 릴리즈 노트
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+앱이 없는 친구와도 링크로 라이어 게임을 해요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+
+### App Store (en)
+
+Play the liar game by link, even without the app
+Plus and Pro members get a card in Settings
+
+### App Store (en-GB)
+
+Play the liar game by link, even without the app
+Plus and Pro members get a card in Settings
+
+### App Store (ja)
+
+アプリがない友だちともリンクでライアーゲーム
+PlusとProの方は設定で会員カードを見られます
+
+### App Store (zh-Hans)
+
+没装应用的朋友也能通过链接玩谁是卧底
+Plus 和 Pro 用户可在设置中查看会员卡
+
+### App Store (zh-Hant)
+
+沒裝 App 的朋友也能用連結一起玩騙子遊戲
+Plus 和 Pro 用戶可在設定中查看會員卡
+
+### App Store (Russian)
+
+Играйте в «Лжеца» по ссылке даже без приложения
+У владельцев Plus и Pro есть карта в настройках
+
+### App Store (Spanish)
+
+Juega al mentiroso por enlace, incluso sin la app
+Con Plus o Pro tienes tu tarjeta en Ajustes
+
+### App Store (German)
+
+Das Lügnerspiel per Link, auch ohne die App
+Mit Plus oder Pro gibt es eine Mitgliedskarte
+
+### App Store (French)
+
+Jouez au menteur par lien, même sans l’app
+Avec Plus ou Pro, votre carte est dans Réglages
+
+### App Store (Italian)
+
+Gioca al bugiardo con un link, anche senza app
+Con Plus o Pro hai la tua tessera in Impostazioni
+
+### App Store (pt-BR)
+
+Jogue o jogo do mentiroso por link, até sem o app
+Quem tem Plus ou Pro vê seu cartão nos Ajustes
+
+### App Store (Thai)
+
+เล่นเกมจับคนโกหกผ่านลิงก์ได้ แม้ไม่มีแอป
+ผู้ใช้ Plus และ Pro ดูบัตรสมาชิกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Chơi trò kẻ nói dối qua liên kết, không cần app
+Người dùng Plus và Pro có thẻ hội viên ở Cài đặt
+
+### App Store (Czech)
+
+Zahrajte si lháře přes odkaz i bez aplikace
+S Plus nebo Pro máte v Nastavení členskou kartu
+
+### App Store (Danish)
+
+Spil løgnerspillet via link, også uden appen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Greek)
+
+Παίξε τον ψεύτη με σύνδεσμο, και χωρίς την εφαρμογή
+Με Plus ή Pro έχεις κάρτα μέλους στις Ρυθμίσεις
+
+### App Store (Finnish)
+
+Pelaa valehtelijapeliä linkillä ilman appiakin
+Plus- ja Pro-käyttäjillä on jäsenkortti
+
+### App Store (Indonesian)
+
+Main tebak pembohong lewat tautan, bahkan tanpa app
+Pengguna Plus dan Pro punya kartu di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Spill løgnerspillet via lenke, også uten appen
+Med Plus eller Pro får du et medlemskort
+
+### App Store (Dutch)
+
+Speel het leugenaarsspel via een link, ook zonder app
+Met Plus of Pro heb je een ledenkaart
+
+### App Store (Polish)
+
+Zagraj w kłamcę przez link, nawet bez aplikacji
+Masz Plus lub Pro? Karta czeka w Ustawieniach
+
+### App Store (Swedish)
+
+Spela lögnarspelet via länk, även utan appen
+Med Plus eller Pro får du ett medlemskort
+
+### App Store (Turkish)
+
+Yalancı oyununu uygulamasız, bağlantıyla oynayın
+Plus ve Pro kullanıcılarının kartı Ayarlar'da
+
+### App Store (Arabic)
+
+العبوا لعبة الكاذب عبر رابط حتى دون التطبيق
+لمشتركي Plus وPro بطاقة عضوية في الإعدادات
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
