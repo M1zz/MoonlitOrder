@@ -482,14 +482,11 @@ struct ProSettingsSection<Support: View>: View {
     var body: some View {
         Section {
             if pro.isSelling || pro.hasPro {
-                Button { showsPaywall = true } label: {
-                    HStack {
-                        Label("달빛 오락실 Pro", systemImage: "moon.stars.fill")
-                            .foregroundStyle(.primary)
-                        Spacer()
-                        Text(pro.hasPro ? String(localized: "쓰는 중") : String(localized: "알아보기"))
-                            .foregroundStyle(.secondary)
-                    }
+                if pro.hasPro {
+                    // 산 사람은 눌러서 내 회원 카드로 들어간다
+                    LeeoPlanLink<MoonlitOrderSpec>(.moonlitPro) { proRow } plans: { ProPaywallView() }
+                } else {
+                    Button { showsPaywall = true } label: { proRow }
                 }
                 if pro.subscription != nil {
                     Button(LeeoLadderText.manageSubscription) { showsManage = true }
@@ -527,6 +524,16 @@ struct ProSettingsSection<Support: View>: View {
             Button("확인", role: .cancel) {}
         }
     }
+
+    private var proRow: some View {
+        HStack {
+            Label("달빛 오락실 Pro", systemImage: "moon.stars.fill")
+                .foregroundStyle(.primary)
+            Spacer()
+            Text(pro.hasPro ? String(localized: "쓰는 중") : String(localized: "알아보기"))
+                .foregroundStyle(.secondary)
+        }
+    }
 }
 
 // MARK: - 구독 졸업
@@ -542,5 +549,17 @@ struct ProGraduationSheet: View {
         }
         .leeoStyle(LeeoStyle(accent: Theme.gold))
         .preferredColorScheme(.dark)
+    }
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+private extension LeeoPlan {
+    /// 비교표에서 무료와 갈리는 줄.
+    static var moonlitPro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features: [
+            .init(icon: "moon.stars.fill", title: String(localized: "달빛 결사 · 달 없는 밤 방 만들기")),
+            .init(icon: "sparkles", title: String(localized: "새로 더해지는 게임")),
+        ])
     }
 }
