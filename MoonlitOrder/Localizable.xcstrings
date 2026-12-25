@@ -90270,7 +90270,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기"
+            "value" : "동작 줄이기"
           }
         },
         "en-GB" : {
@@ -90425,7 +90425,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기를 켜면 화면 효과가 차분해져요."
+            "value" : "동작 줄이기를 켜면 화면 효과가 차분해져요."
           }
         },
         "en-GB" : {
