@@ -90384,7 +90384,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beweging beperken"
+            "value" : "Verminder beweging"
           }
         },
         "pl" : {
@@ -90539,7 +90539,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Met ‘Beweging beperken’ aan worden schermeffecten rustiger."
+            "value" : "Met ‘Verminder beweging’ aan worden schermeffecten rustiger."
           }
         },
         "pl" : {
