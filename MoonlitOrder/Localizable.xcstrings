@@ -91165,7 +91165,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżety na ekranie początkowym"
+            "value" : "Widżety na ekranie głównym"
           }
         },
         "sv" : {
@@ -91320,7 +91320,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Otwórz pokój gry prosto z ekranu początkowego."
+            "value" : "Otwórz pokój gry prosto z ekranu głównego."
           }
         },
         "sv" : {
