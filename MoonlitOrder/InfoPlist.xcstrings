@@ -220,7 +220,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Akses jaringan lokal diperlukan untuk terhubung langsung dengan iPhone teman di dekatmu dan bermain game pesta bersama."
+            "value" : "Akses jaringan lokal diperlukan untuk terhubung langsung dengan iPhone teman di dekatmu dan bermain permainan pesta bersama."
           }
         },
         "it" : {
@@ -238,7 +238,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilgang til lokalt nettverk trengs for å koble direkte til vennenes iPhoner i nærheten og spille festspill sammen."
+            "value" : "Tilgang til lokalt nettverk trengs for å koble direkte til vennenes iPhoner i nærheten og spille selskapsspill sammen."
           }
         },
         "nl" : {
@@ -268,7 +268,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åtkomst till lokalt nätverk behövs för att ansluta direkt till vännernas iPhones i närheten och spela festspel tillsammans."
+            "value" : "Åtkomst till lokalt nätverk behövs för att ansluta direkt till vännernas iPhones i närheten och spela partyspel tillsammans."
           }
         },
         "th" : {
@@ -298,7 +298,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要訪問本地網路,才能直接連線附近朋友的iPhone,一起玩派對遊戲。"
+            "value" : "需要取用區域網路，才能直接與附近朋友的iPhone連線，一起玩派對遊戲。"
           }
         },
         "ar" : {

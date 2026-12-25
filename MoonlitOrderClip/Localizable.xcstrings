@@ -13,13 +13,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "One Round of Liar"
+            "value": "A Round of Liar Game"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "One Round of Liar"
+            "value": "One Round of Liar Game"
           }
         },
         "ja": {
@@ -43,37 +43,37 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Один раунд «Лжеца»"
+            "value": "Одна партия в «Лжеца»"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una ronda de El Mentiroso"
+            "value": "Una partida del Juego del Mentiroso"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eine Runde Lügner"
+            "value": "Eine Runde Lügner-Spiel"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Une partie de Menteur"
+            "value": "Une partie du Jeu du Menteur"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una partita a Bugiardo"
+            "value": "Una partita al Gioco del Bugiardo"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uma rodada de Mentiroso"
+            "value": "Uma partida do Jogo do Mentiroso"
           }
         },
         "th": {
@@ -85,31 +85,31 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Một ván Kẻ nói dối"
+            "value": "Một ván Trò Kẻ Nói Dối"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jedno kolo hry Lhář"
+            "value": "Jedno kolo Hry na lháře"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Et spil Løgner"
+            "value": "En runde Løgnerspillet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ένας γύρος Ψεύτη"
+            "value": "Ένας γύρος στο Παιχνίδι του Ψεύτη"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Yksi kierros Valehtelijaa"
+            "value": "Yksi kierros Valehtelijapeliä"
           }
         },
         "id": {
@@ -121,13 +121,13 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Én runde Løgner"
+            "value": "Én runde av Løgnerspillet"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eén ronde Leugenaar"
+            "value": "Een potje Leugenaarsspel"
           }
         },
         "pl": {
@@ -139,13 +139,13 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "En omgång Lögnare"
+            "value": "En omgång av Lögnarspelet"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bir el Yalancı"
+            "value": "Bir el Yalancı Oyunu"
           }
         },
         "ar": {
@@ -306,7 +306,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld لاعبين"
+            "value": "عدد اللاعبين: %lld"
           }
         }
       }
@@ -401,7 +401,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vyberte číslo svého místa"
+            "value": "Vyber číslo svého místa"
           }
         },
         "da": {
@@ -544,7 +544,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ที่ %lld"
+            "value": "เบอร์ %lld"
           }
         },
         "vi": {
@@ -711,7 +711,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podržte prst a uvidíte svou kartu"
+            "value": "Podrž prst a uvidíš svou kartu"
           }
         },
         "da": {
@@ -729,7 +729,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Näet korttisi painamalla pitkään"
+            "value": "Kortti näkyy niin kauan kuin pidät painettuna"
           }
         },
         "id": {
@@ -824,7 +824,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eres el mentiroso"
+            "value": "Eres el Mentiroso"
           }
         },
         "de": {
@@ -836,19 +836,19 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vous êtes le menteur"
+            "value": "Vous êtes le Menteur"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sei il bugiardo"
+            "value": "Sei il Bugiardo"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Você é o mentiroso"
+            "value": "Você é o Mentiroso"
           }
         },
         "th": {
@@ -860,49 +860,49 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bạn là kẻ nói dối"
+            "value": "Bạn là Kẻ Nói Dối"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jste lhář"
+            "value": "Jsi Lhář"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du er løgneren"
+            "value": "Du er Løgneren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Εσύ είσαι ο ψεύτης"
+            "value": "Εσύ είσαι ο Ψεύτης"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sinä olet valehtelija"
+            "value": "Sinä olet Valehtelija"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kamu si pembohong"
+            "value": "Kamu Si Pembohong"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du er løgneren"
+            "value": "Du er Løgneren"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jij bent de leugenaar"
+            "value": "Jij bent de Leugenaar"
           }
         },
         "pl": {
@@ -914,7 +914,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du är lögnaren"
+            "value": "Du är Lögnaren"
           }
         },
         "tr": {
@@ -1253,13 +1253,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Take turns describing the word in a few words, then point out the liar together."
+            "value": "Take turns describing the word in a few words, then point out the Liar together."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Take turns describing the word in a few words, then point out the liar together."
+            "value": "Take turns describing the word in a few words, then point out the Liar together."
           }
         },
         "ja": {
@@ -1277,7 +1277,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "輪流用一句話描述詞語，然後一起指出說謊者。"
+            "value": "輪流用一句話描述題目，然後一起指出說謊者。"
           }
         },
         "ru": {
@@ -1289,7 +1289,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Por turnos, describid la palabra con pocas palabras y luego señalad juntos al mentiroso."
+            "value": "Por turnos, describan la palabra con pocas palabras y luego señalen juntos al Mentiroso."
           }
         },
         "de": {
@@ -1301,91 +1301,91 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "À tour de rôle, décrivez le mot en quelques mots, puis désignez ensemble le menteur."
+            "value": "À tour de rôle, décrivez le mot en quelques mots, puis désignez ensemble le Menteur."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "A turno descrivete la parola con poche parole, poi indicate insieme il bugiardo."
+            "value": "A turno descrivete la parola con poche parole, poi indicate insieme il Bugiardo."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na sua vez, descreva a palavra em poucas palavras e, depois, apontem juntos o mentiroso."
+            "value": "Em turnos, descrevam a palavra com poucas palavras e, depois, apontem juntos o Mentiroso."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ผลัดกันอธิบายคำลับคนละประโยค แล้วช่วยกันชี้ตัวไลเออร์"
+            "value": "ผลัดกันอธิบายคำด้วยถ้อยคำสั้น ๆ แล้วช่วยกันชี้ตัวไลเออร์"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lần lượt mô tả từ khóa bằng một câu, rồi cùng nhau chỉ ra kẻ nói dối."
+            "value": "Lần lượt mô tả từ khóa bằng vài lời, rồi cùng nhau chỉ ra Kẻ Nói Dối."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Popište postupně slovo pár slovy a pak společně ukažte na lháře."
+            "value": "Střídavě slovo stručně popisujte a pak společně ukažte na Lháře."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beskriv på skift ordet med få ord, og udpeg så løgneren sammen."
+            "value": "Beskriv på skift ordet med få ord, og udpeg så Løgneren sammen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Με τη σειρά περιγράψτε τη λέξη με λίγα λόγια και μετά δείξτε μαζί τον ψεύτη."
+            "value": "Με τη σειρά περιγράψτε τη λέξη με λίγα λόγια και μετά υποδείξτε όλοι μαζί τον Ψεύτη."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kuvailkaa vuorotellen sanaa muutamalla sanalla ja osoittakaa sitten yhdessä valehtelija."
+            "value": "Kuvailkaa vuorotellen sanaa muutamalla sanalla ja osoittakaa sitten yhdessä Valehtelija."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bergiliran jelaskan kata itu dengan singkat, lalu tunjuk si pembohong bersama-sama."
+            "value": "Bergiliran jelaskan kata itu dengan singkat, lalu tunjuk Si Pembohong bersama-sama."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beskriv ordet etter tur med noen få ord, og pek ut løgneren sammen."
+            "value": "Beskriv ordet etter tur med noen få ord, og pek ut Løgneren sammen."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beschrijf om de beurt het woord in een paar woorden en wijs daarna samen de leugenaar aan."
+            "value": "Beschrijf om de beurt het woord met een paar woorden en wijs daarna samen de Leugenaar aan."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Po kolei opiszcie słowo kilkoma słowami, a potem wspólnie wskażcie kłamcę."
+            "value": "Po kolei opiszcie hasło kilkoma słowami, a potem wspólnie wskażcie Kłamcę."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beskriv ordet i tur och ordning med några få ord och peka sedan ut lögnaren tillsammans."
+            "value": "Beskriv ordet i tur och ordning med några få ord och peka sedan ut Lögnaren tillsammans."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sırayla kelimeyi birkaç sözle anlatın, sonra yalancıyı birlikte gösterin."
+            "value": "Sırayla kelimeyi birkaç sözcükle anlatın, sonra Yalancı’yı birlikte işaret edin."
           }
         },
         "ar": {
@@ -1438,13 +1438,13 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скачать приложение для следующего раунда"
+            "value": "Скачать приложение для следующей партии"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consigue la app para la próxima ronda"
+            "value": "Consigue la app para la próxima partida"
           }
         },
         "de": {
@@ -1468,7 +1468,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baixe o app para a próxima rodada"
+            "value": "Baixe o app para a próxima partida"
           }
         },
         "th": {
@@ -1641,7 +1641,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otevřete odkaz, který jste dostali, a uvidíte svou kartu"
+            "value": "Otevři odkaz, který ti přišel, a uvidíš svou kartu"
           }
         },
         "da": {
@@ -2142,7 +2142,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gegrilde buikspek"
+            "value": "Gegrild buikspek"
           }
         },
         "pl": {
@@ -2154,7 +2154,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grillat fläsksida"
+            "value": "Grillat sidfläsk"
           }
         },
         "tr": {
@@ -2464,7 +2464,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stekt kyckling"
+            "value": "Friterad kyckling"
           }
         },
         "tr": {
@@ -3364,7 +3364,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Häränruokaluukeitto"
+            "value": "Naudan kylkiluukeitto"
           }
         },
         "id": {
@@ -3978,7 +3978,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κορεάτικο ματσάκι"
+            "value": "Κορεάτικο λουκάνικο"
           }
         },
         "fi": {
@@ -4067,7 +4067,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "豬蹄"
+            "value": "豬腳"
           }
         },
         "ru": {
@@ -7477,7 +7477,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "汗蒸房"
+            "value": "汗蒸幕"
           }
         },
         "ru": {
@@ -7543,7 +7543,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κορεάτικο σάουνα"
+            "value": "Κορεάτικη σάουνα"
           }
         },
         "fi": {
@@ -7608,7 +7608,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cinema"
+            "value": "Movie theater"
           }
         },
         "en-GB": {
@@ -7787,7 +7787,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "便利店"
+            "value": "便利商店"
           }
         },
         "ru": {
@@ -7942,7 +7942,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "地鐵站"
+            "value": "捷運站"
           }
         },
         "ru": {
@@ -8604,7 +8604,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "แคมป์ปิ้ง"
+            "value": "ลานกางเต็นท์"
           }
         },
         "vi": {
@@ -9182,7 +9182,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "咖啡館"
+            "value": "咖啡廳"
           }
         },
         "ru": {
@@ -9916,7 +9916,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رجل إطفاء"
+            "value": "إطفائي"
           }
         }
       }
@@ -10154,7 +10154,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "พ่อครัว"
+            "value": "เชฟ"
           }
         },
         "vi": {
@@ -10494,7 +10494,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Youtuber"
+            "value": "Tubettaja"
           }
         },
         "id": {
@@ -10887,7 +10887,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "農民"
+            "value": "農夫"
           }
         },
         "ru": {
@@ -11197,7 +11197,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "理髮師"
+            "value": "美髮師"
           }
         },
         "ru": {
@@ -12688,7 +12688,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiatrak"
+            "value": "Wentylator"
           }
         },
         "sv": {
@@ -13349,7 +13349,7 @@
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tumbler"
+            "value": "Travel mug"
           }
         },
         "ja": {
@@ -15537,7 +15537,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "羽毛球"
+            "value": "羽球"
           }
         },
         "ru": {
@@ -16068,7 +16068,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Τάεκβοντο"
+            "value": "Ταεκβοντό"
           }
         },
         "fi": {
@@ -16312,7 +16312,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "乒乓球"
+            "value": "桌球"
           }
         },
         "ru": {
@@ -16622,7 +16622,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "攀巖"
+            "value": "攀岩"
           }
         },
         "ru": {
@@ -16777,7 +16777,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "瑜伽"
+            "value": "瑜珈"
           }
         },
         "ru": {
@@ -17546,13 +17546,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "题词"
+            "value": "词语"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "題詞"
+            "value": "題目"
           }
         },
         "ru": {
