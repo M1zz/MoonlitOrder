@@ -12,7 +12,7 @@
 
 ### 키워드
 
-수련회,근거리,술게임,모임게임,엠티게임,워크샵,아이스브레이킹,레크레이션,명절게임,캠핑게임,대면게임,그림퀴즈,마피아게임,팀게임,친구게임,늑대인간,그림맞추기,홈파티,회식
+수련회,근거리,엠티게임,레크레이션,명절게임,대면게임,워크샵게임,회식게임,블루투스게임,여럿이하는게임,송년회게임,신년회게임,설날게임,정체숨기기,mt게임,모임게임,술게임,캠핑게임
 
 ### 프로모션 텍스트
 
@@ -138,7 +138,7 @@ Offline fun for nearby friends
 
 ### 키워드
 
-bluetooth,wifi,multiplayer,deduction,werewolf,mafia,drawing,guessing,bluffing,sleepover,camp,family
+liar,imposter,spy,social,deduction,group,camping,icebreaker,secret,word,draw,guess,sleepover,local
 
 ### 프로모션 텍스트
 
@@ -327,7 +327,7 @@ https://m1zz.github.io/MoonlitOrder/zh-Hans/
 
 ### 키워드
 
-說謊者,狼人殺,桌遊,推理,你畫我猜,聚會,團康,聚餐,藍牙,無網路,多人,連線,家庭,破冰,身分推理,誰是臥底,近距離,同樂,多人遊戲,室友,週末,宿營,聯誼,猜詞,畫畫,露營,社團,迎新,尾牙
+身分推理,說謊者遊戲,聚餐遊戲,一夜狼人,團康遊戲,破冰遊戲,過年遊戲,尾牙遊戲,露營遊戲,團體遊戲,聚會遊戲,臥底遊戲,面對面遊戲,誰是臥底,你畫我猜,近距離,同樂,宿營,桌遊,迎新
 
 ### 프로모션 텍스트
 
