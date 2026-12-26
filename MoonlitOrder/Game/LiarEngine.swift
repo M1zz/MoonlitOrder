@@ -140,6 +140,9 @@ final class LiarEngine {
         }
     }
 
+    /// 스토어 스크린샷용: 주제 · 제시어 · 라이어를 정해 둔다.
+    var forcedRound: (category: String, word: String, liarID: UUID)?
+
     private func startGame(by playerID: UUID) {
         guard phase == .lobby,
               playerID == hostID,
@@ -150,6 +153,12 @@ final class LiarEngine {
         secretWord = drawn.word
         liarID = players.randomElement()?.id
         speakingOrder = players.map(\.id).shuffled()
+        if let forcedRound {
+            category = forcedRound.category
+            secretWord = forcedRound.word
+            liarID = forcedRound.liarID
+            speakingOrder = players.map(\.id)
+        }
         speakerIndex = 0
         lastVotes = [:]
         accusedID = nil

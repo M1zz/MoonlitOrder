@@ -43,7 +43,7 @@ struct LiarGameView: View {
             phaseContent
                 .frame(maxHeight: .infinity)
 
-            if game.isDemo, state.phase != .gameOver {
+            if game.isDemo, GameViewModel.screenshotScene == nil, state.phase != .gameOver {
                 Button {
                     game.advanceDemo()
                 } label: {
@@ -150,7 +150,7 @@ struct LiarGameView: View {
     // MARK: 게임방법(데모) 단계 안내
 
     private var demoGuide: String? {
-        guard game.isDemo else { return nil }
+        guard game.isDemo, GameViewModel.screenshotScene == nil else { return nil }
         switch state.phase {
         case .wordReveal:
             return String(localized: "라이어만 빼고 전원이 같은 제시어를 받았어요. 내 제시어를 확인한 뒤 '다음'으로 봇들의 확인을 마치세요.")
@@ -234,7 +234,7 @@ struct LiarWordCard: View {
 struct LiarWordRevealView: View {
     @EnvironmentObject var game: GameViewModel
     let state: LiarGameState
-    @State private var revealed = false
+    @State private var revealed = ["liarVote", "liarResult"].contains(GameViewModel.screenshotScene)
 
     private var iConfirmed: Bool { state.player(game.playerID)?.hasActed ?? false }
     private var confirmedCount: Int { state.players.filter { $0.hasActed }.count }

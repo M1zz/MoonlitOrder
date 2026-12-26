@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "月光遊戲廳:離線派對遊戲", "description": "不用網路，把在場每個人的 iPhone 直接連起來，最多 15 人一起玩說謊者遊戲、身分推理和你畫我猜。加入房間始終免費，身分推理遊戲只需房主擁有 Pro。", "url": "https://m1zz.github.io/MoonlitOrder/zh-Hant/", "inLanguage": "zh-Hant", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/tw/app/%E6%9C%88%E5%85%89%E9%81%8A%E6%88%B2%E5%BB%B3-%E9%9B%A2%E7%B7%9A%E6%B4%BE%E5%B0%8D%E9%81%8A%E6%88%B2/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "TWD"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">跳到內文</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">在 App Store 免費下載</a><a class="try" href="#try">體驗一局說謊者遊戲 ↓</a></div>
         <p class="muted small">說謊者遊戲和月光畫室可免費建立房間；月光結社和無月之夜只需房主擁有 Pro。不需要帳號，也不需要網路。</p>
       </div>
-      <div class="phone"><img src="../img/zh-Hant/01-home.jpg" alt="人一到齊， 各拿各的 iPhone" width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/zh-Hant/06-home.jpg" alt="人一到齊， 各拿各的 iPhone" width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>身分和題目只在你的螢幕上</h2>
         <p>遊戲一開始，每支 iPhone 會各自收到身分或題目。不用發牌，也不用大家一起閉眼。<br>投票時只看得到誰投完了，投給誰在公布前都是祕密。</p>
       </div>
-      <div class="phone"><img src="../img/zh-Hant/02-role.jpg" alt="身分和題目只在你的螢幕上" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/zh-Hant/05-role.jpg" alt="身分和題目只在你的螢幕上" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

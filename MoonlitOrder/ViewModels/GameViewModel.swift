@@ -663,9 +663,9 @@ final class GameViewModel: ObservableObject {
 
     // MARK: - 스토어 스크린샷 장면
 
-    /// `-screenshotScene home|blank|role|mission|vote|draw|result` — 스토어 스크린샷을 탭 없이 같은 장면으로 찍기 위한 실행 인자.
+    /// `-screenshotScene home|blank|role|mission|vote|draw|result|liarVote|liarResult|liarPlay` — 스토어 스크린샷을 탭 없이 같은 장면으로 찍기 위한 실행 인자.
     /// 디버그 빌드에서만 읽는다 (배포 빌드에서는 항상 nil).
-    static var screenshotScene: String? {
+    nonisolated static var screenshotScene: String? {
         #if DEBUG
         let args = ProcessInfo.processInfo.arguments
         guard let i = args.firstIndex(of: "-screenshotScene"), args.indices.contains(i + 1) else { return nil }
@@ -711,6 +711,28 @@ final class GameViewModel: ObservableObject {
                     DispatchQueue.main.asyncAfter(deadline: .now() + 0.4 + Double(i) * 0.3) {
                         engine.handle(id, .guess(engine.secretWord))
                     }
+                }
+            }
+        case "liarVote", "liarResult", "liarPlay":   // liarPlay 는 미리보기 영상용: 한 판이 저절로 흘러간다
+            startDemo(kind: .liar)
+            showDemoIntro = false
+            let host = playerID
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6 + 4 * 0.45 + 0.6) { [weak self] in
+                guard let engine = self?.liarEngine else { return }
+                let ids = engine.players.map(\.id), liar = ids[2]
+                engine.forcedRound = (String(localized: "동물"), String(localized: "펭귄"), liar)
+                engine.handle(host, .startGame)
+                let play = scene == "liarPlay"
+                Task { @MainActor in
+                    // 영상은 내가 제시어를 확인한 때부터 흘러간다(녹화 시작이 늦어도 처음부터 담긴다)
+                    while play, engine.players.first(where: { $0.id == host })?.confirmedWord != true { try? await Task.sleep(for: .seconds(0.1)) }
+                    func pause(_ seconds: Double) async { if play { try? await Task.sleep(for: .seconds(seconds)) } }
+                    for id in ids { await pause(0.2); engine.handle(id, .confirmWord) }
+                    for id in ids { await pause(1); engine.handle(id, .finishSpeech) }
+                    await pause(0.8)
+                    let voters = scene == "liarVote" ? Array(ids.dropFirst().prefix(3)) : ids
+                    for id in voters { await pause(0.6); engine.handle(id, .vote(targetID: id == liar ? ids[1] : liar)) }
+                    if scene != "liarVote" { await pause(2.4); engine.handle(liar, .guessWord(String(localized: "기린"))) }
                 }
             }
         default:

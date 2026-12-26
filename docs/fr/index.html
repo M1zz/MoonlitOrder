@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Arcade Lunaire: Jeux de soirée", "description": "Reliez les iPhone de tout le monde, sans Internet, et jouez jusqu’à 15 au Jeu du Menteur, à des jeux de rôles cachés ou au dessin à deviner. Rejoindre une partie est toujours gratuit ; pour les rôles cachés, seul l’hôte a besoin de Pro.", "url": "https://m1zz.github.io/MoonlitOrder/fr/", "inLanguage": "fr", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/fr/app/arcade-lunaire-jeux-de-soir%C3%A9e/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "EUR"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Télécharger gratuitement sur l’App Store</a><a class="try" href="#try">Une partie de Jeu du Menteur ↓</a></div>
         <p class="muted small">Créer un salon du Jeu du Menteur ou de l’Atelier Lunaire est gratuit. Pour l’Ordre Lunaire et la Nuit sans Lune, seul l’hôte a besoin de Pro. Ni compte, ni Internet.</p>
       </div>
-      <div class="phone"><img src="../img/fr/01-home.jpg" alt="Tout le monde est là ? Sortez vos iPhone." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/fr/06-home.jpg" alt="Tout le monde est là ? Sortez vos iPhone." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Votre rôle reste sur votre écran</h2>
         <p>Au lancement, chaque iPhone reçoit son rôle ou son mot. Pas de cartes à distribuer, pas de « tout le monde ferme les yeux ».<br>Pendant le vote, on voit seulement qui a voté. Qui a voté pour qui reste secret jusqu’à la révélation.</p>
       </div>
-      <div class="phone"><img src="../img/fr/02-role.jpg" alt="Votre rôle reste sur votre écran" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/fr/05-role.jpg" alt="Votre rôle reste sur votre écran" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

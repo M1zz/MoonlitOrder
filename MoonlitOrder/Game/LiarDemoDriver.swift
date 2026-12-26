@@ -20,9 +20,12 @@ final class LiarDemoDriver {
     /// 봇들이 시차를 두고 대기실에 입장한다. 게임 시작은 사용자가 직접 누른다.
     func start() {
         for (i, id) in botIDs.enumerated() {
+            // 스크린샷에서는 내 이름(달토끼)과 겹치지 않게 다음 이름부터 쓴다
+            let shift = GameViewModel.screenshotScene == nil ? 0 : 1
+            guard i + shift < Self.botNames.count || shift == 0 else { continue }
             schedule(after: 0.6 + Double(i) * 0.45) { engine in
                 engine.join(playerID: id,
-                            name: Self.botNames[i % Self.botNames.count],
+                            name: Self.botNames[(i + shift) % Self.botNames.count],
                             isHost: false)
             }
         }

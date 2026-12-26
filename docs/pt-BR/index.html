@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fliperama Lunar: Jogos Offline", "description": "Conecte os iPhones de todo mundo sem internet e joguem em até 15 o Jogo do Mentiroso, papéis secretos ou desenhe e adivinhe. Entrar é sempre grátis, e nos jogos de papéis secretos só o anfitrião precisa do Pro.", "url": "https://m1zz.github.io/MoonlitOrder/pt-BR/", "inLanguage": "pt-BR", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/br/app/fliperama-lunar-jogos-offline/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "BRL"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Pular para o conteúdo</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Baixe grátis na App Store</a><a class="try" href="#try">Jogue uma rodada do Jogo do Mentiroso ↓</a></div>
         <p class="muted small">Criar salas do Jogo do Mentiroso e do Ateliê Lunar é grátis. Em Ordem Lunar e Noite sem Lua, só o anfitrião precisa do Pro. Sem conta e sem internet.</p>
       </div>
-      <div class="phone"><img src="../img/pt-BR/01-home.jpg" alt="Galera reunida? Peguem os iPhones." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/pt-BR/06-home.jpg" alt="Galera reunida? Peguem os iPhones." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Seu papel fica só na sua tela</h2>
         <p>Quando o jogo começa, cada iPhone recebe o próprio papel ou palavra. Nada de distribuir cartas ou de “todo mundo fecha os olhos”.<br>Na votação, só dá para ver quem já votou. Em quem cada um votou fica em segredo até a revelação.</p>
       </div>
-      <div class="phone"><img src="../img/pt-BR/02-role.jpg" alt="Seu papel fica só na sua tela" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/pt-BR/05-role.jpg" alt="Seu papel fica só na sua tela" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

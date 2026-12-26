@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moonlit Arcade: Party Games", "description": "Koble sammen alles iPhoner uten internett, og spill opptil 15 personer Løgnerspillet, skjulte roller eller tegn og gjett. Det er alltid gratis å bli med, og i spillene med skjulte roller trenger bare verten Pro.", "url": "https://m1zz.github.io/MoonlitOrder/nb/", "inLanguage": "nb", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/no/app/moonlit-arcade-party-games/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "NOK"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Hopp til innholdet</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Last ned gratis i App Store</a><a class="try" href="#try">Spill en runde Løgnerspillet ↓</a></div>
         <p class="muted small">Det er gratis å opprette rom i Løgnerspillet og Månestudioet. I Månordenen og Natt uten måne trenger bare verten Pro. Ingen konto, ikke internett.</p>
       </div>
-      <div class="phone"><img src="../img/nb/01-home.jpg" alt="Er alle her? Frem med iPhonen." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/nb/06-home.jpg" alt="Er alle her? Frem med iPhonen." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Rollen din vises bare på din skjerm</h2>
         <p>Når spillet starter, får hver iPhone sin egen rolle eller sitt eget ord. Ingen kortutdeling, ikke noe «alle lukker øynene».<br>Under avstemningen ser man bare hvem som har stemt. Hvem som stemte på hvem, er hemmelig til avsløringen.</p>
       </div>
-      <div class="phone"><img src="../img/nb/02-role.jpg" alt="Rollen din vises bare på din skjerm" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/nb/05-role.jpg" alt="Rollen din vises bare på din skjerm" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

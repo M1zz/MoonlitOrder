@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "달빛 오락실: 오프라인 파티게임 · 단체게임", "description": "모인 사람들의 아이폰을 인터넷 없이 바로 연결해 라이어 게임, 정체 추리, 그림 맞히기를 최대 15명이 함께 합니다. 누구나 무료로 참가하고, 정체 추리 게임만 방장에게 Pro가 필요합니다.", "url": "https://m1zz.github.io/MoonlitOrder/ko/", "inLanguage": "ko", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/kr/app/%EB%8B%AC%EB%B9%9B-%EC%98%A4%EB%9D%BD%EC%8B%A4-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%8C%8C%ED%8B%B0%EA%B2%8C%EC%9E%84-%EB%8B%A8%EC%B2%B4%EA%B2%8C%EC%9E%84/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "KRW"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">App Store에서 무료로 받기</a><a class="try" href="#try">라이어 게임 한 판 맛보기 ↓</a></div>
         <p class="muted small">라이어 게임과 달빛 화실은 방 만들기까지 무료, 달빛 결사와 달 없는 밤은 방장만 Pro가 있으면 됩니다. 계정도 인터넷도 필요 없습니다.</p>
       </div>
-      <div class="phone"><img src="../img/ko/01-home.jpg" alt="모이면 바로, 각자의 아이폰으로" width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/ko/06-home.jpg" alt="모이면 바로, 각자의 아이폰으로" width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>역할과 제시어는 내 화면에만</h2>
         <p>게임이 시작되면 각자의 아이폰에 역할이나 제시어가 따로 도착합니다. 카드를 돌리거나 다 같이 눈을 감을 필요가 없습니다.<br>투표할 때는 누가 투표를 마쳤는지만 보이고, 어디에 투표했는지는 공개될 때까지 비밀입니다.</p>
       </div>
-      <div class="phone"><img src="../img/ko/02-role.jpg" alt="역할과 제시어는 내 화면에만" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/ko/05-role.jpg" alt="역할과 제시어는 내 화면에만" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

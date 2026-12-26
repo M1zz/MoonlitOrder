@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moonlit Arcade: Party Games", "description": "Kết nối iPhone của mọi người ở gần mà không cần Internet, chơi Trò Kẻ Nói Dối, đoán vai bí mật hay vẽ hình đoán chữ, tối đa 15 người. Tham gia luôn miễn phí, còn trò đoán vai bí mật chỉ cần chủ phòng có Pro.", "url": "https://m1zz.github.io/MoonlitOrder/vi/", "inLanguage": "vi", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/vn/app/moonlit-arcade-party-games/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "VND"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Chuyển đến nội dung</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Tải miễn phí trên App Store</a><a class="try" href="#try">Chơi thử một ván Kẻ Nói Dối ↓</a></div>
         <p class="muted small">Tạo phòng Trò Kẻ Nói Dối và Xưởng Vẽ Ánh Trăng miễn phí. Với Hội Ánh Trăng và Đêm Không Trăng, chỉ chủ phòng cần có Pro. Không cần tài khoản hay Internet.</p>
       </div>
-      <div class="phone"><img src="../img/vi/01-home.jpg" alt="Đủ người rồi? Lấy iPhone ra thôi." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/vi/06-home.jpg" alt="Đủ người rồi? Lấy iPhone ra thôi." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Vai của bạn chỉ có trên màn hình của bạn</h2>
         <p>Khi bắt đầu, mỗi iPhone nhận vai hoặc từ khóa riêng. Không phải chia bài, không cần “mọi người nhắm mắt”.<br>Lúc bỏ phiếu chỉ thấy ai đã bỏ phiếu. Ai bầu cho ai được giữ bí mật đến lúc công bố.</p>
       </div>
-      <div class="phone"><img src="../img/vi/02-role.jpg" alt="Vai của bạn chỉ có trên màn hình của bạn" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/vi/05-role.jpg" alt="Vai của bạn chỉ có trên màn hình của bạn" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

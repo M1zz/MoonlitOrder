@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mondlicht-Arcade: Partyspiele", "description": "Verbinde die iPhones aller Anwesenden ohne Internet und spielt mit bis zu 15 Leuten Lügner-Spiel, Rollenrätsel oder Zeichnen und Raten. Mitspielen ist immer gratis, bei den Rollenrätseln braucht nur der Host Pro.", "url": "https://m1zz.github.io/MoonlitOrder/de/", "inLanguage": "de", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/de/app/mondlicht-arcade-partyspiele/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "EUR"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Gratis im App Store laden</a><a class="try" href="#try">Eine Runde Lügner-Spiel ↓</a></div>
         <p class="muted small">Das Lügner-Spiel und Mondlicht-Atelier hostest du gratis. Bei Mondorden und Nacht ohne Mond braucht nur der Host Pro. Kein Konto, kein Internet nötig.</p>
       </div>
-      <div class="phone"><img src="../img/de/01-home.jpg" alt="Alle da? Handys raus." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/de/06-home.jpg" alt="Alle da? Handys raus." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Deine Rolle bleibt auf deinem Bildschirm</h2>
         <p>Zum Spielstart bekommt jedes iPhone seine eigene Rolle oder sein Wort. Keine Karten verteilen, kein „Alle Augen zu“.<br>Bei der Abstimmung sieht man nur, wer schon abgestimmt hat. Wer wen gewählt hat, bleibt bis zur Auflösung geheim.</p>
       </div>
-      <div class="phone"><img src="../img/de/02-role.jpg" alt="Deine Rolle bleibt auf deinem Bildschirm" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/de/05-role.jpg" alt="Deine Rolle bleibt auf deinem Bildschirm" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

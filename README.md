@@ -14,7 +14,7 @@
 
 iPhone
 
-<img src="docs/screenshots/marketing/ko/01-home.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-role.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-vote.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-draw.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/05-result.png" width="150" alt="스크린샷">
+<img src="docs/screenshots/marketing/ko/01-liar.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-liar-vote.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-liar-result.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-draw.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/05-role.png" width="150" alt="스크린샷">
 
 </div>
 

@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moonlit Arcade: Party Games", "description": "Σύνδεσε τα iPhone όλων χωρίς internet και παίξτε έως 15 άτομα Το Παιχνίδι του Ψεύτη, κρυφούς ρόλους ή ζωγραφιά και μάντεμα. Η συμμετοχή είναι πάντα δωρεάν, και στους κρυφούς ρόλους μόνο ο οικοδεσπότης χρειάζεται Pro.", "url": "https://m1zz.github.io/MoonlitOrder/el/", "inLanguage": "el", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/gr/app/moonlit-arcade-party-games/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "EUR"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Κατέβασέ το δωρεάν από το App Store</a><a class="try" href="#try">Παίξε έναν γύρο Ψεύτη ↓</a></div>
         <p class="muted small">Δωμάτια για Το Παιχνίδι του Ψεύτη και το Εργαστήρι του Φεγγαριού ανοίγεις δωρεάν. Για το Τάγμα της Σελήνης και τη Νύχτα χωρίς Φεγγάρι, μόνο ο οικοδεσπότης χρειάζεται Pro. Χωρίς λογαριασμό και internet.</p>
       </div>
-      <div class="phone"><img src="../img/el/01-home.jpg" alt="Ήρθαν όλοι; Βγάλτε τα iPhone." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/el/06-home.jpg" alt="Ήρθαν όλοι; Βγάλτε τα iPhone." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Ο ρόλος σου μένει στη δική σου οθόνη</h2>
         <p>Μόλις ξεκινήσει το παιχνίδι, κάθε iPhone παίρνει τον δικό του ρόλο ή τη δική του λέξη. Ούτε κάρτες, ούτε «όλοι κλείνουν τα μάτια».<br>Στην ψηφοφορία φαίνεται μόνο ποιος έχει ψηφίσει. Ποιος ψήφισε ποιον μένει μυστικό μέχρι την αποκάλυψη.</p>
       </div>
-      <div class="phone"><img src="../img/el/02-role.jpg" alt="Ο ρόλος σου μένει στη δική σου οθόνη" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/el/05-role.jpg" alt="Ο ρόλος σου μένει στη δική σου οθόνη" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

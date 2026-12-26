@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Arcade Lunar: Juegos de Fiesta", "description": "Conecta los iPhone de todos sin internet y jugad hasta 15 al Juego del Mentiroso, a roles ocultos o a dibujar y adivinar. Unirse siempre es gratis, y en los juegos de roles ocultos solo el anfitrión necesita Pro.", "url": "https://m1zz.github.io/MoonlitOrder/es/", "inLanguage": "es", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/es/app/arcade-lunar-juegos-de-fiesta/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "EUR"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Descárgala gratis en el App Store</a><a class="try" href="#try">Juega una ronda del Juego del Mentiroso ↓</a></div>
         <p class="muted small">Crear salas de Juego del Mentiroso y Estudio Lunar es gratis. En Orden Lunar y Noche sin Luna, solo el anfitrión necesita Pro. Sin cuenta ni internet.</p>
       </div>
-      <div class="phone"><img src="../img/es/01-home.jpg" alt="¿Ya estáis todos? Sacad los iPhone." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/es/06-home.jpg" alt="¿Ya estáis todos? Sacad los iPhone." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Tu rol solo está en tu pantalla</h2>
         <p>Al empezar, cada iPhone recibe su rol o su palabra. Nada de repartir cartas ni de «todos cerramos los ojos».<br>Al votar solo se ve quién ha votado ya. A quién votó cada uno es secreto hasta el final.</p>
       </div>
-      <div class="phone"><img src="../img/es/02-role.jpg" alt="Tu rol solo está en tu pantalla" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/es/05-role.jpg" alt="Tu rol solo está en tu pantalla" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

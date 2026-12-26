@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Maanarcade: Feestspellen", "description": "Verbind de iPhones van iedereen in de buurt zonder internet en speel met maximaal 15 het Leugenaarsspel, verborgen rollen of tekenen en raden. Meedoen is altijd gratis; bij de spellen met verborgen rollen heeft alleen de host Pro nodig.", "url": "https://m1zz.github.io/MoonlitOrder/nl/", "inLanguage": "nl", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/nl/app/maanarcade-feestspellen/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "EUR"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Naar de inhoud</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Gratis in de App Store</a><a class="try" href="#try">Speel een ronde Leugenaarsspel ↓</a></div>
         <p class="muted small">Kamers voor Het Leugenaarsspel en Maanatelier maak je gratis. Bij Maanorde en Nacht zonder Maan heeft alleen de host Pro nodig. Geen account, geen internet.</p>
       </div>
-      <div class="phone"><img src="../img/nl/01-home.jpg" alt="Is iedereen er? Pak je iPhone." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/nl/06-home.jpg" alt="Is iedereen er? Pak je iPhone." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Jouw rol staat alleen op jouw scherm</h2>
         <p>Bij de start krijgt elke iPhone zijn eigen rol of woord. Geen kaartjes uitdelen, geen ‘iedereen ogen dicht’.<br>Tijdens het stemmen zie je alleen wie al gestemd heeft. Wie op wie stemde, blijft geheim tot de onthulling.</p>
       </div>
-      <div class="phone"><img src="../img/nl/02-role.jpg" alt="Jouw rol staat alleen op jouw scherm" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/nl/05-role.jpg" alt="Jouw rol staat alleen op jouw scherm" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

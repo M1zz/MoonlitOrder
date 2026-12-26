@@ -37,8 +37,8 @@
     "darkBg": "#0f1226"
   },
   "shots": [
-    "01-home",
-    "02-role",
+    "06-home",
+    "05-role",
     "04-draw",
     "03-vote"
   ],

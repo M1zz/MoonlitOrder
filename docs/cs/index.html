@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moonlit Arcade: Party Games", "description": "Propojte iPhony všech v místnosti bez internetu a hrajte až v 15 lidech Hru na lháře, hry se skrytými rolemi nebo kreslení a hádání. Připojit se můžete vždy zdarma, u her se skrytými rolemi potřebuje Pro jen hostitel.", "url": "https://m1zz.github.io/MoonlitOrder/cs/", "inLanguage": "cs", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/cz/app/moonlit-arcade-party-games/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "CZK"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Přeskočit na obsah</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">Stáhnout zdarma v App Storu</a><a class="try" href="#try">Zahrajte si kolo Hry na lháře ↓</a></div>
         <p class="muted small">Místnosti Hry na lháře a Měsíčního ateliéru zakládáte zdarma. U Měsíčního řádu a Noci bez měsíce potřebuje Pro jen hostitel. Bez účtu a bez internetu.</p>
       </div>
-      <div class="phone"><img src="../img/cs/01-home.jpg" alt="Všichni jsou tu? Vytáhněte iPhony." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/cs/06-home.jpg" alt="Všichni jsou tu? Vytáhněte iPhony." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Tvoje role je jen na tvé obrazovce</h2>
         <p>Po startu dostane každý iPhone svou roli nebo slovo. Žádné rozdávání karet, žádné „všichni zavřete oči“.<br>Při hlasování je vidět jen, kdo už hlasoval. Kdo hlasoval pro koho, zůstane tajné až do odhalení.</p>
       </div>
-      <div class="phone"><img src="../img/cs/02-role.jpg" alt="Tvoje role je jen na tvé obrazovce" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/cs/05-role.jpg" alt="Tvoje role je jen na tvé obrazovce" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

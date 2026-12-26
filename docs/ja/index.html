@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "月明かりアーケード:パーティゲーム", "description": "集まった人のiPhoneをネットなしでつなぎ、ライアーゲーム、正体推理、お絵かき当てを最大15人で。参加はいつでも無料、正体推理ゲームはホストだけProが必要です。", "url": "https://m1zz.github.io/MoonlitOrder/ja/", "inLanguage": "ja", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/jp/app/%E6%9C%88%E6%98%8E%E3%81%8B%E3%82%8A%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89-%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B2%E3%83%BC%E3%83%A0/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "JPY"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">本文へスキップ</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">App Storeで無料ダウンロード</a><a class="try" href="#try">ライアーゲームを1回体験 ↓</a></div>
         <p class="muted small">ライアーゲームと月光アトリエは部屋作りまで無料。月光結社と月なき夜はホストだけProがあれば遊べます。アカウントもネット接続も不要です。</p>
       </div>
-      <div class="phone"><img src="../img/ja/01-home.jpg" alt="集まったら、 それぞれのiPhoneで" width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/ja/06-home.jpg" alt="集まったら、 それぞれのiPhoneで" width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>役職もお題も、自分の画面だけに</h2>
         <p>ゲームが始まると、それぞれのiPhoneに役職やお題が別々に届きます。カードを配ったり、全員で目を閉じたりする必要はありません。<br>投票中に見えるのは誰が投票を終えたかだけ。誰に入れたかは公開まで秘密です。</p>
       </div>
-      <div class="phone"><img src="../img/ja/02-role.jpg" alt="役職もお題も、自分の画面だけに" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/ja/05-role.jpg" alt="役職もお題も、自分の画面だけに" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

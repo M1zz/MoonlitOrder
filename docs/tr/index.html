@@ -47,9 +47,6 @@
   <link rel="stylesheet" href="../demo.css">
   <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#F2C759}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moonlit Arcade: Party Games", "description": "Yakındaki herkesin iPhone’unu internetsiz bağlayın; 15 kişiye kadar Yalancı Oyunu, gizli rol ya da çiz ve tahmin et oynayın. Katılmak her zaman ücretsiz; gizli rol oyunlarında Pro yalnızca ev sahibine gerekir.", "url": "https://m1zz.github.io/MoonlitOrder/tr/", "inLanguage": "tr", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/05/b8/5b05b822-a94a-fa43-7039-b84af2e6b053/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/tr/app/moonlit-arcade-party-games/id6790137862", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "TRY"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">İçeriğe geç</a>
@@ -66,7 +63,7 @@
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6790137862?pt=121139664&ct=web-landing">App Store’dan ücretsiz indir</a><a class="try" href="#try">Bir el Yalancı Oyunu oyna ↓</a></div>
         <p class="muted small">Yalancı Oyunu ve Ay Atölyesi odalarını ücretsiz açarsınız. Ay Tarikatı ve Aysız Gece’de Pro yalnızca ev sahibine gerekir. Hesap ve internet gerekmez.</p>
       </div>
-      <div class="phone"><img src="../img/tr/01-home.jpg" alt="Herkes geldi mi? iPhone’lar ortaya." width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="../img/tr/06-home.jpg" alt="Herkes geldi mi? iPhone’lar ortaya." width="600" height="1303" decoding="async"></div>
     </section>
 
 
@@ -86,7 +83,7 @@
         <h2>Rolün yalnızca senin ekranında</h2>
         <p>Oyun başlayınca her iPhone kendi rolünü ya da kelimesini alır. Kart dağıtmak ya da “herkes gözlerini kapatsın” demek yok.<br>Oylamada yalnızca kimin oy verdiği görünür. Kimin kime oy verdiği açıklanana kadar gizli kalır.</p>
       </div>
-      <div class="phone"><img src="../img/tr/02-role.jpg" alt="Rolün yalnızca senin ekranında" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="../img/tr/05-role.jpg" alt="Rolün yalnızca senin ekranında" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
@@ -178,8 +175,9 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>
