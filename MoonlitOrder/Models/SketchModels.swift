@@ -142,6 +142,10 @@ enum SketchRules {
     static var eraserIndex: Int { palette.count - 1 }
 
     static let brushWidths: [Double] = [4, 9, 18]
+    /// 그림판의 가로 ÷ 세로. 좌표가 0~1 이라 기기마다 비율이 다르면 같은 그림이 늘어나 보인다.
+    static let boardRatio: Double = 8.0 / 9.0
+    /// 붓 굵기는 이 폭의 그림판에서 잰 값이다. 더 넓은 그림판에서는 그만큼 굵어진다.
+    static let boardReferenceWidth: Double = 390
 
     // MARK: 단어 은행 (그리기 좋은 명사 위주)
 

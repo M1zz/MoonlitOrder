@@ -573,6 +573,7 @@ struct SketchCanvasView: View {
             .contentShape(Rectangle())
             .gesture(isDrawer ? drag(size: size) : nil)
         }
+        .aspectRatio(SketchRules.boardRatio, contentMode: .fit)
         // 그림은 글이 아니다 — 아랍어에서도 뒤집지 않는다. 기기마다 글 방향이 달라도 같은 그림이 같은 자리에 그려진다
         .environment(\.layoutDirection, .leftToRight)
         .accessibilityElement()
@@ -593,11 +594,11 @@ struct SketchCanvasView: View {
     private func drawStroke(_ s: SketchStroke, in ctx: GraphicsContext, size: CGSize) {
         guard let first = s.points.first else { return }
         let color = SketchStyle.color(s.colorIndex)
+        let width = s.width * size.width / SketchRules.boardReferenceWidth
         let start = CGPoint(x: first.x * size.width, y: first.y * size.height)
 
         if s.points.count == 1 {
-            let r = s.width / 2
-            let rect = CGRect(x: start.x - r, y: start.y - r, width: s.width, height: s.width)
+            let rect = CGRect(x: start.x - width / 2, y: start.y - width / 2, width: width, height: width)
             ctx.fill(Path(ellipseIn: rect), with: .color(color))
             return
         }
@@ -608,7 +609,7 @@ struct SketchCanvasView: View {
             path.addLine(to: CGPoint(x: pt.x * size.width, y: pt.y * size.height))
         }
         ctx.stroke(path, with: .color(color),
-                   style: StrokeStyle(lineWidth: s.width, lineCap: .round, lineJoin: .round))
+                   style: StrokeStyle(lineWidth: width, lineCap: .round, lineJoin: .round))
     }
 }
 

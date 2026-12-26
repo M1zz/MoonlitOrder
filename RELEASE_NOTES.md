@@ -1,5 +1,182 @@
 # 릴리즈 노트
 
+## 2026.52.3
+
+### 앱스토어 (한국어)
+
+달빛 화실 그림이 아이폰과 아이패드에서 똑같이 보여요
+다른 언어로 하면 제시어에 그 나라 음식과 장소가 나와요
+보낸 의견과 채택된 의견을 한눈에 볼 수 있어요
+구매한 요금제를 더 정확하게 알아봐요
+
+### App Store (en)
+
+Moonlit Studio drawings look right on every screen
+Secret words now use foods and places you know
+See the feedback you sent and what we adopted
+Your purchases are recognized more reliably
+
+### App Store (en-GB)
+
+Moonlit Studio drawings look right on every screen
+Secret words now use foods and places you know
+See the feedback you sent and what we adopted
+Your purchases are recognised more reliably
+
+### App Store (ja)
+
+月光アトリエの絵がiPhoneとiPadで同じ形に
+お題が日本の食べ物や場所になりました
+送った意見と採用された意見がひと目でわかります
+購入したプランをより正確に確認します
+
+### App Store (zh-Hans)
+
+月光画室的画在 iPhone 和 iPad 上形状一致
+词语换成了你熟悉的美食和地点
+发送的意见和被采纳的意见一目了然
+更准确地识别已购买的方案
+
+### App Store (zh-Hant)
+
+月光畫室的畫在 iPhone 和 iPad 上形狀一致
+題目換成了你熟悉的美食和地點
+送出的意見和獲採納的意見一目了然
+更準確地辨識已購買的方案
+
+### App Store (Russian)
+
+Рисунки Лунной студии одинаковы на всех экранах
+В заданиях теперь знакомые вам блюда и места
+Видно, какие ваши отзывы приняты
+Покупки распознаются надёжнее
+
+### App Store (Spanish)
+
+Los dibujos se ven igual en iPhone y iPad
+Las palabras usan comidas y lugares que conoces
+Mira tus opiniones enviadas y las adoptadas
+Tus compras se reconocen con más fiabilidad
+
+### App Store (German)
+
+Zeichnungen sehen auf iPhone und iPad gleich aus
+Die Wörter nutzen vertraute Gerichte und Orte
+Gesendetes und übernommenes Feedback im Blick
+Käufe werden zuverlässiger erkannt
+
+### App Store (French)
+
+Les dessins sont identiques sur iPhone et iPad
+Des mots avec des plats et des lieux familiers
+Vos avis envoyés et retenus en un coup d’œil
+Vos achats sont mieux reconnus
+
+### App Store (Italian)
+
+I disegni sono uguali su iPhone e iPad
+Le parole usano cibi e luoghi che conosci
+Vedi i pareri inviati e quelli accolti
+I tuoi acquisti sono riconosciuti meglio
+
+### App Store (pt-BR)
+
+Os desenhos ficam iguais no iPhone e no iPad
+As palavras usam comidas e lugares conhecidos
+Veja as opiniões enviadas e as adotadas
+Suas compras são reconhecidas com mais precisão
+
+### App Store (Thai)
+
+ภาพวาดดูเหมือนกันทั้งบน iPhone และ iPad
+คำปริศนาใช้อาหารและสถานที่ที่คุณคุ้นเคย
+ดูความเห็นที่ส่งและที่นำไปใช้แล้วได้ในที่เดียว
+ตรวจสอบแพ็กเกจที่ซื้อไว้ได้แม่นยำขึ้น
+
+### App Store (Vietnamese)
+
+Tranh vẽ giống nhau trên iPhone và iPad
+Từ khóa dùng món ăn và địa điểm quen thuộc
+Xem góp ý đã gửi và góp ý được chọn
+Nhận diện gói đã mua chính xác hơn
+
+### App Store (Czech)
+
+Kresby vypadají stejně na iPhonu i iPadu
+Slova používají jídla a místa, která znáte
+Přehled odeslaných a přijatých názorů
+Nákupy se rozpoznají spolehlivěji
+
+### App Store (Danish)
+
+Tegninger ser ens ud på iPhone og iPad
+Ordene bruger mad og steder, du kender
+Se den feedback, du har sendt, og hvad vi valgte
+Dine køb genkendes mere sikkert
+
+### App Store (Greek)
+
+Οι ζωγραφιές φαίνονται ίδιες σε iPhone και iPad
+Λέξεις με φαγητά και μέρη που γνωρίζετε
+Δείτε τα σχόλια που στείλατε και όσα υιοθετήθηκαν
+Οι αγορές σας αναγνωρίζονται πιο αξιόπιστα
+
+### App Store (Finnish)
+
+Piirrokset näyttävät samalta iPhonessa ja iPadissa
+Sanoissa on tuttuja ruokia ja paikkoja
+Näet lähettämäsi ja hyväksytyt palautteet
+Ostoksesi tunnistetaan luotettavammin
+
+### App Store (Indonesian)
+
+Gambar tampak sama di iPhone dan iPad
+Kata memakai makanan dan tempat yang kamu kenal
+Lihat masukan yang dikirim dan yang diterapkan
+Pembelianmu dikenali dengan lebih andal
+
+### App Store (Norwegian Bokmål)
+
+Tegninger ser like ut på iPhone og iPad
+Ordene bruker mat og steder du kjenner
+Se tilbakemeldingene du sendte og hva vi tok i bruk
+Kjøpene dine gjenkjennes sikrere
+
+### App Store (Dutch)
+
+Tekeningen zien er op iPhone en iPad hetzelfde uit
+Woorden met eten en plekken die je kent
+Bekijk je verstuurde en overgenomen feedback
+Je aankopen worden beter herkend
+
+### App Store (Polish)
+
+Rysunki wyglądają tak samo na iPhonie i iPadzie
+Hasła to teraz znane Ci potrawy i miejsca
+Zobacz wysłane i przyjęte opinie
+Zakupy są rozpoznawane pewniej
+
+### App Store (Swedish)
+
+Teckningar ser likadana ut på iPhone och iPad
+Orden använder mat och platser du känner till
+Se feedbacken du skickat och vad vi antagit
+Dina köp känns igen säkrare
+
+### App Store (Turkish)
+
+Çizimler iPhone ve iPad'de aynı görünüyor
+Kelimelerde bildiğiniz yemekler ve yerler var
+Gönderdiğiniz ve benimsenen görüşleri görün
+Satın alımlarınız daha güvenilir tanınıyor
+
+### App Store (Arabic)
+
+تظهر الرسومات بالشكل نفسه على iPhone وiPad
+الكلمات الآن من أطعمة وأماكن تعرفونها
+شاهدوا الآراء التي أرسلتموها وما اعتمدناه منها
+نتعرف على مشترياتكم بدقة أكبر
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)

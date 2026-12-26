@@ -1,0 +1,46 @@
+{
+  "features": [
+    {
+      "id": "full-game",
+      "title": "여럿이 모이면 한 판이 끝까지 간다",
+      "detail": "모인 사람만으로 시작해 팀 고르기 · 투표 · 임무를 지나 달빛과 그림자 중 이긴 편이 규칙대로 정해진다.",
+      "test": "MoonlitOrderTests/GameEngineTests"
+    },
+    {
+      "id": "fair-roles",
+      "title": "사람 수에 맞게 역할이 나뉜다",
+      "detail": "몇 명이 모여도 그림자 수와 팀 크기, 실패에 필요한 카드 수가 규칙과 맞는다.",
+      "test": "MoonlitOrderTests/GameRulesTests"
+    },
+    {
+      "id": "join-by-code",
+      "title": "여섯 자리 방 번호로 들어간다",
+      "detail": "방 번호는 늘 여섯 자리이고, 띄어 쓰거나 잘못 적은 번호를 바르게 가려낸다.",
+      "test": "MoonlitOrderTests/RoomCodeTests"
+    },
+    {
+      "id": "host-resume",
+      "title": "방장 폰이 꺼졌다 켜져도 하던 판을 이어 한다",
+      "detail": "투표 · 제시어 · 밤 행동 · 그림과 점수가 끊긴 자리에서 그대로 이어진다.",
+      "test": "MoonlitOrderTests/HostResumeTests"
+    },
+    {
+      "id": "same-drawing",
+      "title": "달빛 화실의 그림이 모든 기기에서 같은 모양으로 보인다",
+      "detail": "아이폰에서 그린 그림이 아이패드에서도 늘어나지 않고, 붓 굵기도 함께 커진다.",
+      "test": "MoonlitOrderTests/SketchBoardTests"
+    },
+    {
+      "id": "clip-round",
+      "title": "앱을 깔지 않은 사람도 링크로 한 판을 한다",
+      "detail": "링크 하나에 같은 판이 담기고, 사람마다 자리와 제시어가 하나씩 돌아간다.",
+      "test": "MoonlitOrderTests/ClipRoundTests"
+    },
+    {
+      "id": "pro-rights",
+      "title": "무료로 하던 게임은 무료로, 먼저 쓰던 사람은 Pro 그대로",
+      "detail": "방을 여는 데 Pro 가 필요한 게임은 둘뿐이고, 응원만으로 Pro 가 열리지 않는다.",
+      "test": "MoonlitOrderTests/MoonlitProTests"
+    }
+  ]
+}
