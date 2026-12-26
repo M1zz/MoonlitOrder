@@ -1873,139 +1873,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchi stew"
+            "value": "Chili"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchi stew"
+            "value": "Curry"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "キムチチゲ"
+            "value": "カレーライス"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "泡菜汤"
+            "value": "火锅"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "泡菜湯"
+            "value": "火鍋"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Кимчи-чиге"
+            "value": "Борщ"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guiso de kimchi"
+            "value": "Lentejas"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchi-Eintopf"
+            "value": "Gulasch"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ragoût de kimchi"
+            "value": "Pot-au-feu"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stufato di kimchi"
+            "value": "Minestrone"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensopado de kimchi"
+            "value": "Feijoada"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "กิมจิจิเก"
+            "value": "ต้มยำกุ้ง"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Canh kimchi"
+            "value": "Lẩu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimči guláš"
+            "value": "Guláš"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchigryde"
+            "value": "Gullasch"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κιμτσί τσιγκέ"
+            "value": "Φασολάδα"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchi-pata"
+            "value": "Lihapullat"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sup kimchi"
+            "value": "Rendang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchigryte"
+            "value": "Fårikål"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchi-stoofpot"
+            "value": "Hutspot"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gulasz kimchi"
+            "value": "Bigos"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchigryta"
+            "value": "Köttbullar"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimchi güveç"
+            "value": "Kuru fasulye"
           }
         },
         "ar": {
@@ -2028,139 +2028,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grilled pork belly"
+            "value": "Steak"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grilled pork belly"
+            "value": "Roast beef"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "サムギョプサル"
+            "value": "焼肉"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "烤五花肉"
+            "value": "烤鸭"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "烤五花肉"
+            "value": "烤肉"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Самгёпсаль"
+            "value": "Шашлык"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panceta a la parrilla"
+            "value": "Chuletón"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gegrillter Schweinebauch"
+            "value": "Schnitzel"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poitrine de porc grillée"
+            "value": "Steak frites"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pancetta di maiale alla griglia"
+            "value": "Cotoletta"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barriga de porco grelhada"
+            "value": "Churrasco"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "หมูสามชั้นย่าง"
+            "value": "หมูกระทะ"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ba chỉ nướng"
+            "value": "Thịt nướng"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grilovaný vepřový bůček"
+            "value": "Řízek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grillet svinebryst"
+            "value": "Flæskesteg"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ψητό χοιρινό σαμγκιοπσάλ"
+            "value": "Σουβλάκι"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grillattu porsaankylki"
+            "value": "Pihvi"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perut babi panggang"
+            "value": "Sate ayam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grillet svinebryst"
+            "value": "Ribbe"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gegrild buikspek"
+            "value": "Biefstuk"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grillowany boczek"
+            "value": "Kotlet schabowy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grillat sidfläsk"
+            "value": "Biff"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izgara domuz karnı"
+            "value": "Döner"
           }
         },
         "ar": {
@@ -2183,139 +2183,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Mac and cheese"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Fish and chips"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "トッポッキ"
+            "value": "たこ焼き"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "辣炒年糕"
+            "value": "麻辣烫"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "辣炒年糕"
+            "value": "臭豆腐"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Токпокки"
+            "value": "Пельмени"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Croquetas"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Pommes frites"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Crêpe"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Arancini"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Coxinha"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ต็อกบกกี"
+            "value": "ส้มตำ"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Bánh xèo"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Bramborák"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Pommes frites"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Τοκπόκι"
+            "value": "Τυρόπιτα"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Ranskalaiset"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Bakso"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Pommes frites"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Friet"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Placki ziemniaczane"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Pommes frites"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tteokbokki"
+            "value": "Çiğ köfte"
           }
         },
         "ar": {
@@ -2958,139 +2958,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Burrito"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Shepherd's pie"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ビビンバ"
+            "value": "牛丼"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "拌饭"
+            "value": "蛋炒饭"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "拌飯"
+            "value": "滷肉飯"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Бибимбап"
+            "value": "Плов"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Paella"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Kartoffelsalat"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Ratatouille"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Risotto"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Arroz com feijão"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "บิบิมบับ"
+            "value": "ข้าวผัด"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cơm trộn bibimbap"
+            "value": "Cơm tấm"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Rizoto"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Frikadeller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Μπιμπιμπάπ"
+            "value": "Μουσακάς"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Karjalanpaisti"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Nasi goreng"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Kjøttkaker"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Boerenkool"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Gołąbki"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Pytt i panna"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bibimbap"
+            "value": "Pilav"
           }
         },
         "ar": {
@@ -3113,139 +3113,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cold noodles"
+            "value": "Pancakes"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cold noodles"
+            "value": "Pancakes"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "冷麺"
+            "value": "そば"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "冷面"
+            "value": "炸酱面"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "冷麵"
+            "value": "涼麵"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Холодная лапша"
+            "value": "Окрошка"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fideos fríos"
+            "value": "Gazpacho"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kalte Nudeln"
+            "value": "Spätzle"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nouilles froides"
+            "value": "Quiche"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Noodle freddi"
+            "value": "Lasagne"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Macarrão frio"
+            "value": "Pão de queijo"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เส้นเย็น"
+            "value": "ผัดไทย"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mì lạnh"
+            "value": "Bún chả"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Studené nudle"
+            "value": "Svíčková"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kolde nudler"
+            "value": "Æggekage"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κρύα νουντλς"
+            "value": "Παστίτσιο"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kylmät nuudelit"
+            "value": "Makaronilaatikko"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mi dingin"
+            "value": "Mi goreng"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kalde nudler"
+            "value": "Lapskaus"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koude noedels"
+            "value": "Pannenkoek"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zimny makaron"
+            "value": "Pierogi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kalla nudlar"
+            "value": "Janssons frestelse"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soğuk erişte"
+            "value": "Mantı"
           }
         },
         "ar": {
@@ -3268,139 +3268,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beef rib soup"
+            "value": "Chicken soup"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beef rib soup"
+            "value": "Tomato soup"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "カルビタン"
+            "value": "味噌汁"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "牛排骨汤"
+            "value": "番茄蛋汤"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "牛排骨湯"
+            "value": "牛肉麵"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Суп с говяжьими рёбрами"
+            "value": "Уха"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sopa de costillas"
+            "value": "Sopa de pollo"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rippensuppe"
+            "value": "Hühnersuppe"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soupe de côtes de bœuf"
+            "value": "Soupe à l’oignon"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zuppa di costine"
+            "value": "Brodo di pollo"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sopa de costela"
+            "value": "Canja de galinha"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ซุปซี่โครงวัว"
+            "value": "แกงเขียวหวาน"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Canh sườn bò"
+            "value": "Phở"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Polévka z hovězích žeber"
+            "value": "Kuřecí vývar"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suppe med oksespareribs"
+            "value": "Hønsekødssuppe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Σούπα με μοσχαρίσια παϊδάκια"
+            "value": "Κοτόσουπα"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Naudan kylkiluukeitto"
+            "value": "Lohikeitto"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sup iga sapi"
+            "value": "Soto ayam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ribbesuppe"
+            "value": "Fiskesuppe"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ribbetjessoep"
+            "value": "Erwtensoep"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zupa z żeberek"
+            "value": "Rosół"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revbenssoppa"
+            "value": "Ärtsoppa"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dana kaburga çorbası"
+            "value": "Mercimek çorbası"
           }
         },
         "ar": {
@@ -3733,139 +3733,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Sandwich"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Sandwich"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "キンパ"
+            "value": "おにぎり"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "紫菜包饭"
+            "value": "粽子"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "紫菜包飯"
+            "value": "飯糰"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Кимбап"
+            "value": "Блины"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Bocadillo"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Brezel"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Croissant"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Panino"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Pastel"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "คิมบับ"
+            "value": "ซาลาเปา"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kimbap"
+            "value": "Bánh mì"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Chlebíček"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Smørrebrød"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Γκιμπάπ"
+            "value": "Κουλούρι"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Karjalanpiirakka"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Lemper"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Vaffel"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Tosti"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Kanapka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Smörgås"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gimbap"
+            "value": "Simit"
           }
         },
         "ar": {
@@ -3888,139 +3888,139 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blood sausage"
+            "value": "Meatballs"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blood sausage"
+            "value": "Sausage roll"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "スンデ"
+            "value": "焼き鳥"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "血肠"
+            "value": "小笼包"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "血腸"
+            "value": "小籠包"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сундэ"
+            "value": "Сосиски"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Morcilla coreana"
+            "value": "Chorizo"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blutwurst"
+            "value": "Currywurst"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Boudin coréen"
+            "value": "Saucisson"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sanguinaccio coreano"
+            "value": "Salsiccia"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chouriço coreano"
+            "value": "Linguiça"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ซุนแด"
+            "value": "ไส้กรอก"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dồi Hàn Quốc"
+            "value": "Nem rán"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Korejská krvavá klobása"
+            "value": "Klobása"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreansk blodpølse"
+            "value": "Medisterpølse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κορεάτικο λουκάνικο"
+            "value": "Λουκάνικο"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Korealainen verimakkara"
+            "value": "Makkara"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sosis darah Korea"
+            "value": "Pempek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreansk blodpølse"
+            "value": "Pølse"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreaanse bloedworst"
+            "value": "Kroket"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreańska kaszanka"
+            "value": "Kiełbasa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreansk blodkorv"
+            "value": "Falukorv"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kore kan sosisi"
+            "value": "Sucuk"
           }
         },
         "ar": {
@@ -4043,67 +4043,67 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pig's trotters"
+            "value": "BBQ ribs"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pig's trotters"
+            "value": "Full English breakfast"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "チョッパル"
+            "value": "とんかつ"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "猪蹄"
+            "value": "红烧肉"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "豬腳"
+            "value": "鹽酥雞"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чокпаль"
+            "value": "Котлета"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manitas de cerdo"
+            "value": "Tortilla de patatas"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schweinefüße"
+            "value": "Schweinshaxe"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pieds de porc"
+            "value": "Blanquette de veau"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Piedini di maiale"
+            "value": "Porchetta"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pé de porco"
+            "value": "Moqueca"
           }
         },
         "th": {
@@ -4115,67 +4115,67 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chân giò heo"
+            "value": "Thịt kho"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vepřové nožičky"
+            "value": "Pečené koleno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grisetæer"
+            "value": "Tarteletter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Χοιρινά ποδαράκια"
+            "value": "Γεμιστά"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Possun jalat"
+            "value": "Hernekeitto"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kaki babi"
+            "value": "Gado-gado"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grisetæ"
+            "value": "Pinnekjøtt"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Varkenspoten"
+            "value": "Rookworst"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nóżki wieprzowe"
+            "value": "Golonka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grisfötter"
+            "value": "Kåldolmar"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domuz paçası"
+            "value": "İskender kebap"
           }
         },
         "ar": {
@@ -7465,127 +7465,127 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "チムジルバン"
+            "value": "温泉"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "汗蒸房"
+            "value": "温泉"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "汗蒸幕"
+            "value": "溫泉"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Баня-сауна"
+            "value": "Баня"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spa coreano"
+            "value": "Balneario"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreanische Sauna"
+            "value": "Sauna"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sauna coréen"
+            "value": "Sauna"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centro benessere coreano"
+            "value": "Terme"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spa coreano"
+            "value": "Sauna"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ซาวน่าเกาหลี"
+            "value": "ออนเซ็น"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phòng xông hơi Hàn Quốc"
+            "value": "Phòng xông hơi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Korejská sauna"
+            "value": "Sauna"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreansk spa"
+            "value": "Sauna"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κορεάτικη σάουνα"
+            "value": "Σάουνα"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Korealainen sauna"
+            "value": "Sauna"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spa Korea"
+            "value": "Sauna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreansk spa"
+            "value": "Badstue"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreaanse spa"
+            "value": "Sauna"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreańska sauna"
+            "value": "Sauna"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koreanskt spa"
+            "value": "Bastu"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kore saunası"
+            "value": "Hamam"
           }
         },
         "ar": {

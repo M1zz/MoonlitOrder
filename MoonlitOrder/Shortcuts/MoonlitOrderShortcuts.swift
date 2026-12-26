@@ -126,6 +126,7 @@ struct MoonlitOrderShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: HostRoomIntent(),
             phrases: [
+                "\(.applicationName)에 새 방 만들어 줘",
                 "\(.applicationName)에서 \(\.$game) 방 만들기",
                 "\(.applicationName) \(\.$game) 방 만들어 줘",
                 "\(.applicationName)에서 방 만들기",
@@ -136,6 +137,7 @@ struct MoonlitOrderShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: BrowseRoomsIntent(),
             phrases: [
+                "\(.applicationName)에서 주변 방 찾아 줘",
                 "\(.applicationName)에서 주변 방 찾기",
                 "\(.applicationName) 방 찾아 줘",
                 "\(.applicationName) 게임 참가",
@@ -146,6 +148,7 @@ struct MoonlitOrderShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: PracticeGameIntent(),
             phrases: [
+                "\(.applicationName)에서 봇이랑 연습할래",
                 "\(.applicationName)에서 \(\.$game) 연습하기",
                 "\(.applicationName) 연습하기",
             ],

@@ -63,7 +63,7 @@ extension MoonlitOrderSpec {
         .init(id: "themes", status: .planned,
               title: NSLocalizedString("오락실 꾸미기", comment: "Roadmap item: themes"),
               detail: NSLocalizedString("게임 화면의 색과 분위기를 모임에 맞게 골라요.", comment: "Roadmap item detail: themes")),
-        .init(id: "fold", status: .planned,
+        .init(id: "fold", status: .shipped("1.0.2"),
               title: NSLocalizedString("펼치는 아이폰 화면", comment: "Roadmap item: foldable iPhone"),
               detail: NSLocalizedString("펼치는 아이폰에서 넓은 화면을 두 쪽으로 나눠 써요.", comment: "Roadmap item detail: foldable iPhone")),
     ]}
