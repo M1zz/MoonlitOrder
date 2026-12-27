@@ -3,7 +3,7 @@
 SCRIPT=${ZSH_ARGZERO:A}; ARGV0=("$@")
 () {
   local lock=$HOME/.claude/locks/heavy.sh pid=$$
-  [[ -x $lock ]] || return 0
+  [[ -x $lock && -z ${HEAVY_HELD:-} ]] || return 0   # HEAVY_HELD=1: 부르는 쪽이 이미 차례를 쥐고 있다
   while (( pid > 1 )); do
     [[ $(ps -o comm= -p $pid) = *lockf ]] && return 0
     pid=$(( $(ps -o ppid= -p $pid) ))

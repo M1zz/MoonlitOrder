@@ -1,8 +1,8 @@
 #!/bin/zsh
 # Apple TV · Vision Pro · Mac 의 스토어 스크린샷을 언어마다 찍는다. 글을 얹지 않고 화면 그대로 올린다.
 #   tv     → docs/screenshots/marketing/<스토어 언어>/tv-0N-….png      1920×1080 ("at 1080p" 기기로)
-#   vision → docs/screenshots/marketing/<스토어 언어>/vision-0N-….png  3840×2160
-#   mac    → docs/screenshots/marketing/<스토어 언어>/mac-0N-….png     2880×1800 (레티나 화면에서. 창을 뒤에 띄워 창만 찍고 바탕에 얹는다)
+#   vision → docs/screenshots/marketing/<스토어 언어>/vision-0N-….jpg  3840×2160
+#   mac    → docs/screenshots/marketing/<스토어 언어>/mac-0N-….jpg     2880×1800 (레티나 화면에서. 창을 뒤에 띄워 창만 찍고 바탕에 얹는다)
 #            서명된 Debug 빌드여야 한다 — 임시 서명이면 iCloud 권한이 없어 앱이 꺼진다
 # DeployBar 가 크기로 갈라 플랫폼마다 제 그림만 올린다. 확인: DeployBar --shotplan "달빛 오락실" --platform tvos
 #
@@ -20,8 +20,10 @@ if [[ $KIND = tv ]]; then SCENE=(01-draw draw 02-result result 03-lobby lobby 04
 else SCENE=(01-liar-vote liarVote 02-liar-result liarResult 03-draw draw 04-role role 05-home home); SIZE=3840x2160; WAIT=${WAIT:-10}; fi
 [[ $KIND = mac ]] && SIZE=2880x1800
 missing=()
+RAW=$(mktemp -d)/raw.png; EXT=jpg; [[ $KIND = tv ]] && EXT=png   # 큰 그림은 jpg 로 (png 면 440MB)
 
-ARGS=(-hasSeenOnboarding YES -LeeoSaleOff YES -leeo.celebration.done "(welcome,tier.pro)")
+# 마지막 방 기록은 글자가 아닌 값으로 덮어 "이어 하기" 칸이 안 뜨게 한다 (저장된 기록은 그대로다)
+ARGS=(-moonorder.lastRoom.id "(x)" -hasSeenOnboarding YES -LeeoSaleOff YES -leeo.celebration.done "(welcome,tier.pro)")
 if [[ $KIND = mac ]]; then
   BIN=$(mktemp -d)/win   # 앱 창의 번호를 알아낸다
   swiftc -o $BIN - <<'W'
@@ -55,15 +57,15 @@ fi
 for lang in $LANGS; do
   out=docs/screenshots/marketing/${STORE[$lang]:-$lang}; mkdir -p $out
   for name in ${(ok)SCENE}; do
-    file=$out/$KIND-$name.png; ok=
+    file=$out/$KIND-$name.$EXT; ok=
     for try in 1 2 3; do
-      shoot $SCENE[$name] $lang $file || continue
+      shoot $SCENE[$name] $lang $RAW || continue
       # 투명 채널이 있으면 스토어가 거절한다. 홈 화면이 찍혔으면(앱의 짙은 남색이 아니면) 다시
-      python3 - $file $SIZE $KIND <<'P' && { ok=1; break; }
+      python3 - $RAW $SIZE $KIND $file <<'P' && { ok=1; break; }
 import sys
 from PIL import Image
-f, size, kind = sys.argv[1:]
-im = Image.open(f).convert("RGBA")
+raw, size, kind, f = sys.argv[1:]
+im = Image.open(raw).convert("RGBA")
 if kind == "vision":   # 창이 방 한가운데 작게 찍힌다 → 창 둘레만 남겨 글이 읽히게 키운다
     im = im.crop((800, 540, 3040, 1800)).resize((3840, 2160), Image.LANCZOS)
 if kind == "mac":      # 처음 여는 크기의 창을 달빛 바탕 가운데에 얹는다
@@ -77,7 +79,7 @@ im = im.convert("RGB")
 if "%dx%d" % im.size != size: sys.exit("크기 %s" % (im.size,))
 r, g, b = im.getpixel((8, 8))
 if kind == "tv" and not (r < 40 and g < 45 and b < 80): sys.exit("앱 화면이 아님")
-im.save(f, optimize=True)
+im.save(f, optimize=True) if kind == "tv" else im.save(f, quality=93, subsampling=0, optimize=True)
 P
     done
     [[ -n $ok ]] || missing+=("$lang/$name")

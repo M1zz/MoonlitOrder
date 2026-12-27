@@ -3,10 +3,11 @@
 ### 모든 플랫폼 — Mac(Catalyst) · Vision Pro · Apple TV (2026-12-27)
 - [x] 앱 타겟 하나로 아이폰 · 아이패드 · Mac · Vision Pro, Apple TV 는 `MoonlitOrderTV`. 배포 전 게이트가 넷을 모두 빌드한다
 - [x] 스토어 글: Mac · Vision Pro 는 `APPSTORE.md`, TV 는 `APPSTORE-tvOS.md`(`python3 scripts/make_tv_store.py` 가 만든다). 방침 본문도 이 스크립트가 채운다
-- [ ] 스크린샷 25개 언어: `scripts/capture_platforms.sh tv|vision|mac`
-- [ ] 스크린샷이 다 차면 `deploy.env` 의 `PLATFORM=ios,macos,visionos,tvos`
-- [ ] 사람: 실제 Mac · Vision Pro 에서 아이폰과 한 방에서 한 판 (이 Mac 에서는 iCloud 권한 없는 임시 서명으로 화면만 봤다)
-- [ ] 사람: App Store Connect 에서 플랫폼마다 수출 규정 · 연령 등급 · 개인정보 라벨 확인
+- [x] 스크린샷 25개 언어: `scripts/capture_platforms.sh tv|vision|mac`
+- [x] `deploy.env` 의 `PLATFORM=ios,macos,visionos,tvos`
+- [x] 실물 아이폰이 연 방에 Mac 앱과 Vision Pro(시뮬레이터)가 함께 들어간다
+- [ ] 사람: 실물 Apple TV · Vision Pro 에서 한 판
+- [x] App Store Connect: 연령 등급 · 개인정보 라벨 · 수출 규정 채워져 있음 (2026-12-27 확인)
 
 ### Apple TV 앱 (2026-12-27, 타겟 `MoonlitOrderTV` · 스킴 같은 이름 · tvOS 17)
 - [x] 근처의 달빛 화실 방을 골라 게임판을 띄운다. 연결만 하고 참가를 청하지 않아 자리 · 차례 · 제시어를 받지 않는다. 이미 나간 아이폰 앱과도 통한다
