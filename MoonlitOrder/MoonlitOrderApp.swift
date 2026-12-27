@@ -4,7 +4,8 @@ import LeeoKit
 
 @main
 struct MoonlitOrderApp: App {
-    @StateObject private var game = GameViewModel()
+    @UIApplicationDelegateAdaptor(MoonlitOrderAppDelegate.self) private var appDelegate
+    @StateObject private var game = GameViewModel.shared
 
     init() {
         // 백업 금고 — 예약된 복원 적용 · 매일/업데이트 직전 백업. 아래가 기록을 읽고 쓰기 전에 먼저.
@@ -31,6 +32,8 @@ struct MoonlitOrderApp: App {
         WindowGroup {
             RootView()
                 .environmentObject(game)
+                // 방장이 TV 를 이으면 달빛 화실 게임판을 띄운다 (→ Views/TVBoard.swift)
+                .tvBoard(game)
                 .preferredColorScheme(.dark)
                 .leeoSatisfactionCheck(MoonlitOrderSpec.self)
                 // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).

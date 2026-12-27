@@ -104672,6 +104672,316 @@
           }
         }
       }
+    },
+    "TV로 함께 보기" : {
+      "comment" : "Roadmap item: game board on a TV",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV로 함께 보기"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play on the TV"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play on the TV"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テレビでみんなで見る"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在电视上一起看"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在電視上一起看"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Игра на телевизоре"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jugar en la tele"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemeinsam am Fernseher"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jouer sur la télé"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giocare sulla TV"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jogar na TV"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูด้วยกันบนทีวี"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cùng xem trên TV"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hra na televizi"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spil på tv’et"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παιχνίδι στην τηλεόραση"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pelaa televisiossa"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Main di TV"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spill på TV-en"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Samen op de tv"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gra na telewizorze"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spela på tv:n"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Televizyonda oyna"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العبوا على التلفاز"
+          }
+        }
+      }
+    },
+    "방장이 화면 미러링으로 TV를 연결하면 달빛 화실의 그림과 점수가 크게 떠요. 고른 제시어는 화가의 화면에만 보여요." : {
+      "comment" : "Roadmap item detail: game board on a TV via Screen Mirroring; the secret word stays on the drawer's own device",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "방장이 화면 미러링으로 TV를 연결하면 달빛 화실의 그림과 점수가 크게 떠요. 고른 제시어는 화가의 화면에만 보여요."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When the host connects a TV with Screen Mirroring, Moonlit Studio drawings and scores fill the big screen. The chosen word stays on the artist’s own screen."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When the host connects a TV with Screen Mirroring, Moonlit Studio drawings and scores fill the big screen. The chosen word stays on the artist’s own screen."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホストが画面ミラーリングでテレビにつなぐと、月光アトリエの絵と得点が大きく映ります。選んだお題は絵描きの画面にだけ表示されます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "房主用屏幕镜像连接电视后，月光画室的画和分数会显示在大屏幕上。选好的词只有画画的人能在自己的屏幕上看到。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "房主用螢幕鏡像輸出連接電視後，月光畫室的畫和分數會顯示在大螢幕上。選好的詞只有畫畫的人能在自己的螢幕上看到。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хост подключает телевизор через «Повтор экрана», и рисунки и очки «Лунной студии» видны на большом экране. Выбранное слово остаётся только на экране художника."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuando el anfitrión conecta una tele con Duplicar pantalla, los dibujos y puntos de Estudio Lunar se ven en grande. La palabra elegida solo aparece en la pantalla de quien dibuja."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbindet der Host einen Fernseher per Bildschirmsynchronisierung, erscheinen Bilder und Punkte aus dem Mondlicht-Atelier ganz groß. Das gewählte Wort sieht nur, wer gerade zeichnet."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quand l’hôte connecte une télé avec Recopie de l’écran, les dessins et les scores de l’Atelier Lunaire s’affichent en grand. Le mot choisi reste sur l’écran de la personne qui dessine."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando l’host collega una TV con Duplica schermo, i disegni e i punti di Studio Lunare si vedono in grande. La parola scelta resta solo sullo schermo di chi disegna."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando o anfitrião conecta uma TV com o Espelhamento de Tela, os desenhos e os pontos do Ateliê Lunar aparecem na tela grande. A palavra escolhida fica só na tela de quem desenha."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อโฮสต์ต่อทีวีด้วยการสะท้อนภาพหน้าจอ ภาพวาดและคะแนนของสตูดิโอแสงจันทร์จะขึ้นจอใหญ่ ส่วนคำที่เลือกจะเห็นเฉพาะบนหน้าจอของผู้วาด"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi chủ phòng kết nối TV bằng Phản chiếu màn hình, tranh và điểm của Xưởng Vẽ Ánh Trăng sẽ hiện trên màn hình lớn. Từ khóa đã chọn chỉ hiện trên màn hình của người vẽ."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Když hostitel připojí televizi přes Zrcadlení obrazovky, kresby a body z Měsíčního ateliéru se ukážou na velké obrazovce. Vybrané slovo vidí jen ten, kdo kreslí, na své obrazovce."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når værten forbinder et tv med Skærmdublering, vises tegninger og point fra Måneatelieret på den store skærm. Det valgte ord ses kun på tegnerens egen skærm."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όταν ο οικοδεσπότης συνδέσει μια τηλεόραση με τον Κατοπτρισμό οθόνης, οι ζωγραφιές και οι πόντοι από το Εργαστήρι του Φεγγαριού φαίνονται στη μεγάλη οθόνη. Η λέξη που επιλέχθηκε μένει μόνο στην οθόνη όποιου ζωγραφίζει."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kun isäntä yhdistää television Näytön peilauksella, Kuuateljeen piirrokset ja pisteet näkyvät isolla ruudulla. Valittu sana näkyy vain piirtäjän omalla näytöllä."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saat host menyambungkan TV lewat Pencerminan Layar, gambar dan skor Studio Cahaya Bulan tampil di layar besar. Kata yang dipilih hanya terlihat di layar si pelukis."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Når verten kobler til en TV med Skjermdublering, vises tegninger og poeng fra Månestudioet på den store skjermen. Det valgte ordet vises bare på tegnerens egen skjerm."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als de host een tv verbindt via Synchrone weergave, verschijnen de tekeningen en punten van Maanatelier op het grote scherm. Het gekozen woord staat alleen op het scherm van de tekenaar."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy gospodarz podłączy telewizor przez Klonowanie ekranu, rysunki i punkty z Księżycowej Pracowni widać na dużym ekranie. Wybrane hasło widzi tylko osoba, która rysuje, na swoim ekranie."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "När värden ansluter en tv med Skärmdubblering visas teckningar och poäng från Månateljén på den stora skärmen. Det valda ordet syns bara på tecknarens egen skärm."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ev sahibi, Ekran Yansıtma ile bir televizyona bağlandığında Ay Atölyesi’nin çizimleri ve puanları büyük ekranda görünür. Seçilen kelime yalnızca çizen kişinin ekranında kalır."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عندما يوصل المضيف التلفاز عبر انعكاس الشاشة، تظهر رسومات مرسم القمر ونقاطه على الشاشة الكبيرة. أما الكلمة المختارة فلا تظهر إلا على شاشة من يرسم."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

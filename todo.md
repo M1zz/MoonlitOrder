@@ -1,5 +1,13 @@
 # TODO
 
+### TV로 함께 보기 — 달빛 화실 (2026-12-27, 미리 써 보기 `tv.board`, 기본 꺼짐 → `Views/TVBoard.swift`)
+- [x] 방장이 TV를 이으면 폰 화면 대신 게임판: 대기실 · 그림 · 힌트 · 추측 · 점수 · 결과 · 순위. 공개 상태만 넘긴다
+- [x] iOS 27 부터는 `.sceneAccessory`, iOS 26 까지는 `TVSceneDelegate`. 옛 방식은 iOS 27 에서 장면이 오지 않는다
+- [ ] 실제 TV 확인: 연결 · 지연, 스위치를 끄면 폰 화면이 그대로 비치는지 (시뮬레이터는 미러링을 흉내 내지 않는다)
+- [ ] iOS 26 이하 실기기 확인 (이 Mac 에는 iOS 27 시뮬레이터만 있다)
+- [ ] 정식으로 낼 때: 스위치 대신 방장 Pro, 로드맵 `.shipped`, 그다음 다른 게임으로
+- 확인: 시뮬레이터에서 `xcrun simctl io <기기> screenConfig --display=external power on` 뒤 `-screenshotScene draw -leeo.preview.tv.board YES`, 찍기는 `screenshot --display=external`
+
 
 ### 아이폰 듀오 대응 (2026-10-30, Xcode 27.1 · 듀오 시뮬레이터 빌드 성공 · 첫 화면 `-FoldPretend` 로 게임 고르기 | 소개 확인 · 방 화면은 못 봄 · 실기기 확인 안 함)
 - [x] 앱 루트에 `.foldAware()` (LeeoKit Fold): 시트 · 알림창이 접힌 선을 비킨다

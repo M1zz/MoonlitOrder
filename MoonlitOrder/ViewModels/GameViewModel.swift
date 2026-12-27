@@ -8,6 +8,9 @@ import LeeoKit
 @MainActor
 final class GameViewModel: ObservableObject {
 
+    /// 폰 화면과 TV 화면(→ Views/TVBoard.swift)이 함께 보는 하나.
+    static let shared = GameViewModel()
+
     enum Mode: Equatable {
         case idle           // 홈 화면
         case hosting
