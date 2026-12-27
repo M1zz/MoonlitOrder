@@ -42,6 +42,14 @@ final class MultipeerService: NSObject {
 
     enum PeerRole { case host, client }
 
+    // MARK: 지켜보는 TV
+    // Apple TV 앱은 연결만 하고 `.join` 을 보내지 않는다. 방송되는 공개 상태만 받고 참가자가 되지 않는다.
+    // 이름에 '#' 이 없어 사람("닉네임#ABCD")과 섞이지 않는다.
+    static func watcherName(_ id: String) -> String { "tv:" + id }
+    static func isWatcher(_ name: String) -> Bool { name.hasPrefix("tv:") && !name.contains("#") }
+    /// 호스트: 보던 TV 가 끊겨 돌아오기를 기다리는 중. 판이 진행 중이어도 다시 찾을 수 있게 광고한다.
+    private var watcherAway = false
+
     struct DiscoveredHost: Identifiable, Equatable {
         let peer: MCPeerID          // 실제로 초대를 보낼 접속 지점 (호스트 또는 릴레이)
         let hostName: String
@@ -151,9 +159,9 @@ final class MultipeerService: NSObject {
         applyAdvertising()
     }
 
-    /// 직결 원격 피어 수 (호스트)
+    /// 직결 원격 피어 수 (호스트). 지켜보는 TV 는 사람 자리를 차지하지 않는다.
     var directPeerCount: Int {
-        sessions.reduce(0) { $0 + $1.connectedPeers.count }
+        sessions.reduce(0) { $0 + $1.connectedPeers.filter { !Self.isWatcher($0.displayName) }.count }
     }
 
     /// 광고 라디오 실제 상태를 갱신한다. 연결 수가 바뀔 때마다 다시 평가된다.
@@ -164,8 +172,8 @@ final class MultipeerService: NSObject {
         case .host:   capacityLeft = directPeerCount < MultipeerService.hostDirectMax
         case .client: capacityLeft = childPeers.count < MultipeerService.relayChildMax
         }
-        let wanted = (role == .host ? advertisingDesired : relayDesired && hostConnected)
-            && capacityLeft
+        let wanted = watcherAway
+            || (role == .host ? advertisingDesired : relayDesired && hostConnected) && capacityLeft
         guard wanted != advertiserActive else { return }
         advertiserActive = wanted
         if wanted {
@@ -408,6 +416,7 @@ final class MultipeerService: NSObject {
         Self.retire(sessions + [advertiser, browser].compactMap { $0 })
         advertiser = nil
         advertisingDesired = false
+        watcherAway = false
         advertiserActive = false
         browser = nil
         isBrowsing = false
@@ -487,6 +496,7 @@ extension MultipeerService: MCSessionDelegate {
                 self.isInviting = false
                 self.inviteGeneration += 1   // 대기 중인 초대 안전 타이머 무효화
                 if self.role == .client { self.pauseBrowsing() }
+                if self.role == .host, Self.isWatcher(peerID.displayName) { self.watcherAway = false }
                 self.applyAdvertising()      // 호스트: 직결 정원 재평가
                 self.onPeerConnected?(peerID)
             case .notConnected:
@@ -504,6 +514,7 @@ extension MultipeerService: MCSessionDelegate {
                         self.attemptReconnect()
                     }
                 } else {
+                    if Self.isWatcher(peerID.displayName) { self.watcherAway = true }
                     self.applyAdvertising()  // 자리가 났으니 광고 재개 검토
                     self.onPeerDisconnected?(peerID)
                 }
@@ -624,7 +635,7 @@ extension MultipeerService: MCNearbyServiceAdvertiserDelegate {
             for session in sessions where session.connectedPeers.contains(peerID) {
                 session.cancelConnectPeer(peerID)
             }
-            guard directPeerCount < MultipeerService.hostDirectMax else {
+            guard Self.isWatcher(peerID.displayName) || directPeerCount < MultipeerService.hostDirectMax else {
                 invitationHandler(false, nil)   // 직결 정원 초과 → 릴레이로 붙게 한다
                 return
             }

@@ -37,6 +37,24 @@ final class TVBoardTests: XCTestCase {
         XCTAssertEqual(latest.revealedWord, choices[0])
     }
 
+    /// TV 를 이은 적이 없는 사람에게는 TV 이야기가 보이지 않는다.
+    func testRoadmapMentionsTVOnlyAfterOneWasConnected() throws {
+        let key = "tv.seen", before = UserDefaults.standard.object(forKey: key)
+        defer { UserDefaults.standard.set(before, forKey: key) }
+
+        UserDefaults.standard.removeObject(forKey: key)
+        XCTAssertFalse(MoonlitOrderSpec.roadmap.contains { $0.id == TVBoard.previewID || $0.title.contains("TV") })
+        TVBoard.noteTV()
+        XCTAssertTrue(MoonlitOrderSpec.roadmap.contains { $0.id == TVBoard.previewID })
+    }
+
+    /// 지켜보는 TV 와 사람을 이름으로 가른다. 닉네임을 어떻게 지어도 TV 로 보이지 않는다.
+    func testPlayersAreNeverMistakenForAWatchingTV() {
+        XCTAssertTrue(MultipeerService.isWatcher(MultipeerService.watcherName("1A2B3C4D")))
+        XCTAssertFalse(MultipeerService.isWatcher("tv:거실#A1B2"))
+        XCTAssertFalse(MultipeerService.isWatcher("달토끼#A1B2"))
+    }
+
     private func text(_ state: SketchGameState) throws -> String {
         String(decoding: try JSONEncoder().encode(state), as: UTF8.self)
     }

@@ -16,7 +16,12 @@ import SwiftUI
 import LeeoKit
 
 extension MoonlitOrderSpec {
-    static var roadmap: [LeeoRoadmapItem] {[
+    /// TV 항목은 TV 를 이은 적이 있는 기기에서만 보인다 (→ Views/TVBoard.swift).
+    static var roadmap: [LeeoRoadmapItem] {
+        TVBoard.hasSeenTV() ? allRoadmap : allRoadmap.filter { $0.id != TVBoard.previewID }
+    }
+
+    private static var allRoadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐). 모두에게 낼 때 이 줄과 옛 화면을 지운다 (→ Views/NewLayout.swift).
         .newDesign(),
         // MARK: 만들고 있어요

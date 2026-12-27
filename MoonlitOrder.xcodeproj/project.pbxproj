@@ -58,6 +58,7 @@
 		D0B000000000000000000F01 /* MoonlitOrder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoonlitOrder.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0B000000000000000000F02 /* MoonlitOrderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoonlitOrderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D7E32BBF781D048D0CA1DC5D /* MoonlitOrderClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoonlitOrderClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F5A00000000000000000003 /* MoonlitOrderTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoonlitOrderTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -87,6 +88,32 @@
 			);
 			target = 688337695924DE051BD0D653 /* MoonlitOrderClip */;
 		};
+		7F5A0000000000000000000A /* Exceptions for "MoonlitOrderTV" folder in "MoonlitOrderTV" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7F5A00000000000000000001 /* MoonlitOrderTV */;
+		};
+		7F5A0000000000000000000B /* Exceptions for "MoonlitOrder" folder in "MoonlitOrderTV" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/GameModels.swift,
+				Models/LiarModels.swift,
+				Models/LiarWords.swift,
+				Models/NetMessage.swift,
+				Models/SketchModels.swift,
+				Models/WolfModels.swift,
+				Networking/MultipeerService.swift,
+				Views/SketchCanvas.swift,
+				Views/Theme.swift,
+				Views/TVSketchView.swift,
+				Assets.xcassets,
+				InfoPlist.xcstrings,
+				Localizable.xcstrings,
+			);
+			target = 7F5A00000000000000000001 /* MoonlitOrderTV */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -101,6 +128,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				E2CBBAF5B61950945388A542 /* Exceptions for "MoonlitOrder" folder in "MoonlitOrderClip" target */,
+				7F5A0000000000000000000B /* Exceptions for "MoonlitOrder" folder in "MoonlitOrderTV" target */,
 				D0B000000000000000000E01 /* Exceptions for "MoonlitOrder" folder in "MoonlitOrder" target */,
 			);
 			explicitFileTypes = {
@@ -123,6 +151,14 @@
 				44E147F0324F449430313D21 /* Exceptions for "MoonlitOrderClip" folder in "MoonlitOrderClip" target */,
 			);
 			path = MoonlitOrderClip;
+			sourceTree = "<group>";
+		};
+		7F5A00000000000000000002 /* MoonlitOrderTV */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7F5A0000000000000000000A /* Exceptions for "MoonlitOrderTV" folder in "MoonlitOrderTV" target */,
+			);
+			path = MoonlitOrderTV;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -158,6 +194,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7F5A00000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -173,6 +216,7 @@
 			isa = PBXGroup;
 			children = (
 				D24EDEB88183FFC757F017F0 /* MoonlitOrderClip */,
+				7F5A00000000000000000002 /* MoonlitOrderTV */,
 				D0B000000000000000000A63 /* MoonlitOrder */,
 				D0B000000000000000000A62 /* Products */,
 				D0B000000000000000000A64 /* MoonlitOrderTests */,
@@ -189,6 +233,7 @@
 				D0B000000000000000000F01 /* MoonlitOrder.app */,
 				D0B000000000000000000F02 /* MoonlitOrderTests.xctest */,
 				AA229CBBC65EC355B5486706 /* MoonlitOrderUITests.xctest */,
+				7F5A00000000000000000003 /* MoonlitOrderTV.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -291,6 +336,26 @@
 			productReference = D7E32BBF781D048D0CA1DC5D /* MoonlitOrderClip.app */;
 			productType = "com.apple.product-type.application.on-demand-install-capable";
 		};
+		7F5A00000000000000000001 /* MoonlitOrderTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F5A00000000000000000007 /* Build configuration list for PBXNativeTarget "MoonlitOrderTV" */;
+			buildPhases = (
+				7F5A00000000000000000004 /* Sources */,
+				7F5A00000000000000000005 /* Frameworks */,
+				7F5A00000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7F5A00000000000000000002 /* MoonlitOrderTV */,
+			);
+			name = MoonlitOrderTV;
+			productName = MoonlitOrderTV;
+			productReference = 7F5A00000000000000000003 /* MoonlitOrderTV.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -355,6 +420,7 @@
 				D0B000000000000000000A72 /* MoonlitOrderTests */,
 				BA21A5E5CED2C036E0EA7698 /* MoonlitOrderUITests */,
 				688337695924DE051BD0D653 /* MoonlitOrderClip */,
+				7F5A00000000000000000001 /* MoonlitOrderTV */,
 			);
 		};
 /* End PBXProject section */
@@ -388,6 +454,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7F5A00000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -414,6 +487,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9FAEA47923A6179390D416C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7F5A00000000000000000004 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -772,6 +852,58 @@
 			};
 			name = Release;
 		};
+		7F5A00000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = TVIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoonlitOrderTV/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2026.52.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MoonlitOrder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		7F5A00000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = TVIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoonlitOrderTV/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2026.52.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MoonlitOrder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -816,6 +948,15 @@
 			buildConfigurations = (
 				E5397F05C47476151554FE7C /* Debug */,
 				2515618467BE4E91877C4DBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7F5A00000000000000000007 /* Build configuration list for PBXNativeTarget "MoonlitOrderTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F5A00000000000000000008 /* Debug */,
+				7F5A00000000000000000009 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

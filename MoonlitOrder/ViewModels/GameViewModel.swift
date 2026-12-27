@@ -518,6 +518,14 @@ final class GameViewModel: ObservableObject {
             guard let self else { return }
             Task { @MainActor in self.hostReceived(message, from: peer) }
         }
+        // 지켜보는 TV 는 참가를 청하지 않으므로, 이어지는 대로 지금 판을 보내 준다.
+        service.onPeerConnected = { [weak self] peer in
+            guard MultipeerService.isWatcher(peer.displayName) else { return }
+            Task { @MainActor in
+                guard let self, let message = self.activeStateMessage else { return }
+                self.service?.send(message, to: peer)
+            }
+        }
         service.onPeerDisconnected = { [weak self] peer in
             guard let self else { return }
             Task { @MainActor in self.markDisconnected(peer: peer) }
