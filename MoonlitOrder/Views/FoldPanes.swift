@@ -73,11 +73,24 @@ private struct RoomStatusPane: View {
             .padding(.bottom, 20)
         }
         .scrollBounceBehavior(.basedOnSize)
+        .plainTitleBarOnMac()
     }
 
     /// 달빛 화실의 누적 점수. 다른 게임은 점수가 없다.
     private func score(of player: PlayerPublic) -> String? {
         guard let sketch = game.sketchState else { return nil }
         return "\(sketch.scores[player.id.uuidString] ?? 0)"
+    }
+}
+
+private extension View {
+    /// Mac 은 제목 막대에 걸친 스크롤 화면 위에 띠를 깐다. 이 쪽에만 색이 다른 띠가 생기므로 걷는다.
+    @ViewBuilder
+    func plainTitleBarOnMac() -> some View {
+        #if targetEnvironment(macCatalyst)
+        if #available(macCatalyst 26.0, *) { scrollEdgeEffectHidden(true, for: .top) } else { self }
+        #else
+        self
+        #endif
     }
 }

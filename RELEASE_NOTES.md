@@ -1,5 +1,157 @@
 # 릴리즈 노트
 
+## 2026.52.4
+
+### 앱스토어 (한국어)
+
+이제 맥에서도 방을 만들고 놀 수 있어요
+Apple Vision Pro에서도 즐길 수 있어요
+아이폰, 아이패드와 한 방에서 함께해요
+
+### App Store (en)
+
+Now you can host and play on your Mac
+Also available on Apple Vision Pro
+Share one room with iPhone and iPad
+
+### App Store (en-GB)
+
+Now you can host and play on your Mac
+Also available on Apple Vision Pro
+Share one room with iPhone and iPad
+
+### App Store (ja)
+
+Macでも部屋を作って遊べるようになりました
+Apple Vision Proでも楽しめます
+iPhoneやiPadと同じ部屋で遊べます
+
+### App Store (zh-Hans)
+
+现在可以在 Mac 上创建房间一起玩
+也可以在 Apple Vision Pro 上玩
+与 iPhone 和 iPad 在同一房间游戏
+
+### App Store (zh-Hant)
+
+現在可以在 Mac 上建立房間一起玩
+也可以在 Apple Vision Pro 上玩
+與 iPhone 和 iPad 在同一房間遊戲
+
+### App Store (Russian)
+
+Теперь можно играть и на Mac
+Доступно и на Apple Vision Pro
+Одна комната с iPhone и iPad
+
+### App Store (Spanish)
+
+Ya puedes crear salas y jugar en el Mac
+También disponible en Apple Vision Pro
+Comparte sala con iPhone y iPad
+
+### App Store (German)
+
+Jetzt auch auf dem Mac spielen
+Auch für Apple Vision Pro verfügbar
+Mit iPhone und iPad in einem Raum
+
+### App Store (French)
+
+Créez un salon et jouez aussi sur Mac
+Disponible aussi sur Apple Vision Pro
+Un même salon avec iPhone et iPad
+
+### App Store (Italian)
+
+Ora crei stanze e giochi anche su Mac
+Disponibile anche su Apple Vision Pro
+Nella stessa stanza con iPhone e iPad
+
+### App Store (pt-BR)
+
+Agora dá para criar salas e jogar no Mac
+Também disponível no Apple Vision Pro
+Na mesma sala com iPhone e iPad
+
+### App Store (Thai)
+
+สร้างห้องและเล่นบน Mac ได้แล้ว
+เล่นบน Apple Vision Pro ได้ด้วย
+อยู่ห้องเดียวกับ iPhone และ iPad ได้
+
+### App Store (Vietnamese)
+
+Giờ tạo phòng và chơi được cả trên Mac
+Chơi được cả trên Apple Vision Pro
+Chung phòng với iPhone và iPad
+
+### App Store (Czech)
+
+Nově můžete hrát i na Macu
+K dispozici i na Apple Vision Pro
+V jedné místnosti s iPhonem a iPadem
+
+### App Store (Danish)
+
+Nu kan du også spille på din Mac
+Findes også til Apple Vision Pro
+Del rum med iPhone og iPad
+
+### App Store (Greek)
+
+Τώρα παίζετε και στο Mac
+Διαθέσιμο και στο Apple Vision Pro
+Στο ίδιο δωμάτιο με iPhone και iPad
+
+### App Store (Finnish)
+
+Nyt voit pelata myös Macilla
+Saatavilla myös Apple Vision Prolle
+Samassa huoneessa iPhonen ja iPadin kanssa
+
+### App Store (Indonesian)
+
+Kini bisa membuat ruang dan main di Mac
+Tersedia juga di Apple Vision Pro
+Satu ruang dengan iPhone dan iPad
+
+### App Store (Norwegian Bokmål)
+
+Nå kan du også spille på Mac
+Også tilgjengelig på Apple Vision Pro
+Del rom med iPhone og iPad
+
+### App Store (Dutch)
+
+Speel nu ook op je Mac
+Ook beschikbaar op Apple Vision Pro
+Samen in één kamer met iPhone en iPad
+
+### App Store (Polish)
+
+Teraz zagrasz także na Macu
+Dostępne również na Apple Vision Pro
+Jeden pokój z iPhone’em i iPadem
+
+### App Store (Swedish)
+
+Nu kan du spela på din Mac också
+Finns även för Apple Vision Pro
+Dela rum med iPhone och iPad
+
+### App Store (Turkish)
+
+Artık Mac’te de oda kurup oynayın
+Apple Vision Pro’da da kullanılabilir
+iPhone ve iPad ile aynı odada oynayın
+
+### App Store (Arabic)
+
+يمكنكم الآن إنشاء الغرف واللعب على Mac
+متوفر أيضًا على Apple Vision Pro
+غرفة واحدة مع iPhone وiPad
+
 ## 2026.52.3
 
 ### 앱스토어 (한국어)

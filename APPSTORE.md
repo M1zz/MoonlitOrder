@@ -63,6 +63,76 @@ https://m1zz.github.io/MoonlitOrder/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/
 
+### 개인정보처리방침 본문
+
+개인정보 처리방침
+달빛 오락실 · 최종 수정일 2026년 10월 16일
+요약: 달빛 오락실은 회원가입, 로그인, 광고, 추적이 없고, 모든 게임은 인터넷 없이 기기 사이에서 직접 이루어집니다. 앱이 몇 대의 기기에서 쓰이는지 같은 익명 사용 통계와 오류 보고는 개발자에게 보내며, 그 밖에는 이용자가 앱에서 직접 피드백을 보낼 때에만 그 내용이 개발자에게 전달됩니다.
+
+개발자에게 보내는 정보
+몇 명이 쓰는지 알고 오류를 고치기 위해, 앱은 아래 정보를 개발자의 Apple iCloud(CloudKit) 저장소로 보냅니다. 기기가 iCloud에 로그인되어 있을 때만 보내고, 개발자만 읽습니다.
+앱을 연 기록(하루 한 번): 앱을 연 시각, 앱 버전, 기기 종류, 설치할 때 만든 무작위 번호
+사용 기록: 설치한 날, 앱을 연 횟수, 어떤 기능과 화면(구매 화면 포함)을 몇 번 썼는지, 운영체제 버전, 언어와 지역 설정
+오류 기록: 앱이 멈추거나 꺼졌을 때의 기술 정보, 기기 종류, 앱과 운영체제 버전
+직접 보낸 의견: 적은 글, 붙인 사진, 답장받을 이름과 이메일(적었을 때만), 앱과 운영체제 버전, 기기 종류, 언어. 보내기를 누를 때만 갑니다.
+선물과 쿠폰(그 기능이 있는 앱에서 쓸 때만): 선물이나 쿠폰 코드, App Store 거래 번호
+
+앱 설정에 ‘내 데이터는 어디에’ 화면이 있는 버전에서는 ‘앱을 더 좋게 만들 데이터 보내기’를 꺼서 사용 기록과 오류 기록을 멈출 수 있습니다. 앱을 연 기록은 계속 보냅니다.
+무작위 번호는 앱을 다시 설치하면 바뀝니다. iCloud에 저장될 때 Apple이 붙이는 익명 번호도 함께 남아 같은 사람이 보낸 의견을 이어 볼 수 있지만, 그 번호로 이름이나 Apple 계정을 알 수는 없습니다.
+앱에서 만든 내용은 자동으로 보내는 기록에 들어가지 않습니다. 이 정보는 광고나 추적에 쓰지 않고, 팔거나 다른 회사에 넘기지 않습니다.
+앱을 연 기록, 사용 기록, 오류 기록은 2년이 지나면 지웁니다.
+보낸 의견은 지워 달라고 하실 때까지 보관합니다. 이 방침의 문의처로 알려 주시면 지웁니다.
+이 웹사이트는 쿠키 없이 방문 수만 셉니다(GoatCounter). 어느 링크로 왔는지, 나라, 브라우저 종류를 합계로만 보고 IP 주소는 저장하지 않습니다.
+
+1. 개요
+본 방침은 달빛 오락실(이하 “앱”)이 이용자의 정보를 어떻게 취급하는지 설명합니다. 앱은 근처의 기기끼리 직접 연결하는 오프라인 파티게임 모음으로, 별도의 서버나 계정 없이 동작합니다.
+
+2. 수집하지 않는 정보
+앱은 이름, 연락처, 이메일, 위치, 광고 식별자 등 개인을 식별할 수 있는 어떠한 정보도 수집하지 않습니다. 게임을 위한 서버가 없으므로 게임 데이터가 외부로 전송되거나 저장되지 않습니다. 개인을 알아볼 수 없는 익명 사용 통계는 아래 5번에 적은 대로 보내며, 6번의 피드백은 이용자가 직접 보낼 때에만 전송됩니다.
+
+3. 기기 내에만 저장되는 정보
+원활한 플레이를 위해 아래 정보가 이용자의 기기 안에만 저장됩니다. 이 정보는 외부 서버로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.
+항목: 용도: 보관 위치
+닉네임: 게임 방에서 표시할 이름: 기기 로컬 저장소
+기기 식별용 임의 번호(UUID): 연결이 끊겼을 때 같은 플레이어로 재접속하기 위함: 기기 로컬 저장소
+
+닉네임은 이용자가 직접 입력하며, 같은 게임에 참가한 주변 기기에만 게임 진행 중 표시됩니다. 기기 식별용 번호는 무작위로 생성되어 개인을 특정할 수 없습니다.
+
+4. 로컬 네트워크(주변 기기 연결) 사용
+앱은 같은 게임을 함께하는 주변 기기를 찾기 위해 로컬 네트워크 접근 권한을 사용합니다 (Apple MultipeerConnectivity 기술 이용). 이 연결은 오직 근처 참가자 기기 사이에서만 이루어지며, 게임 진행에 필요한 데이터(닉네임, 게임 상태 등)만 주고받습니다. 게임 데이터는 인터넷을 통해 외부로 전송되지 않습니다.
+
+5. 익명 사용 통계
+앱을 몇 명이 쓰는지 알고 오류를 고치기 위해, 달빛 오락실은 아래 익명 통계를 Apple의 iCloud(CloudKit)로 보냅니다. 개발자만 확인합니다.
+설치할 때 만든 무작위 ID (이용자·Apple ID·기기·다른 앱과 연결되지 않으며, 다시 설치하면 바뀝니다)
+앱 버전, iOS 버전, 지역·언어 설정
+앱을 연 횟수와 앱을 연 날, 설치한 날짜와 설치 후 지난 날수
+앱이 멈추거나 강제로 종료됐을 때의 오류 보고 (앱 버전, iOS 버전, 기기 종류, 오류의 기술 정보)
+
+이름, 연락처, 위치, 닉네임이나 게임 내용은 포함하지 않습니다. iCloud에 로그인되어 있을 때만 보냅니다.
+
+6. 피드백 보내기
+설정(톱니바퀴) > 지원에서 이용자가 직접 피드백을 보내면, 아래 정보가 Apple의 iCloud(CloudKit) 공용 데이터베이스를 통해 개발자에게 전달됩니다. 이용자가 보내기를 누르지 않으면 아무것도 전송되지 않습니다.
+항목: 비고
+피드백 종류와 내용: 이용자가 직접 작성
+이름, 회신 받을 이메일: 선택 입력 · 답변을 드릴 때에만 사용
+첨부한 스크린샷: 이용자가 고른 경우에만
+앱 버전, 기기 종류·운영체제 버전, 언어·지역 설정: 문제 재현을 위해 자동으로 함께 전송
+
+피드백은 문의 답변과 앱 개선에만 사용합니다. 보낸 피드백의 삭제를 원하시면 아래 이메일로 알려 주세요.
+
+7. 제3자 제공 및 외부 서비스
+앱은 광고 네트워크, 외부 분석 SDK, 소셜 로그인 등 어떤 제3자 서비스도 사용하지 않으며, 이용자의 정보를 제3자에게 제공·판매하지 않습니다. 익명 통계와 피드백 저장에는 Apple의 iCloud(CloudKit)만 사용합니다.
+
+8. 아동의 개인정보
+앱은 개인정보를 수집하지 않으므로 연령과 무관하게 안전하게 이용할 수 있습니다. 피드백에 개인정보를 적지 않도록 보호자께서 지도해 주세요.
+
+9. 방침의 변경
+본 방침은 관련 법령이나 앱 기능 변경에 따라 개정될 수 있습니다. 변경 시 본 페이지에 갱신된 내용과 시행일을 게시합니다.
+
+10. 문의
+개인정보 처리방침에 대한 문의는 아래로 연락 주세요.
+이메일: leeo@kakao.com
+
 ## en
 
 ### 이름
@@ -125,6 +195,76 @@ https://m1zz.github.io/MoonlitOrder/en/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/en/
+
+### 개인정보처리방침 본문
+
+Privacy Policy
+Moonlit Arcade · Last updated October 16, 2026
+Summary: Moonlit Arcade has no sign-up, login, ads, or tracking, and every game takes place directly between devices without the internet. The app sends the developer anonymous usage statistics and error reports, such as how many devices it’s used on. Beyond that, content reaches the developer only when you choose to send feedback from within the app.
+
+What is sent to the developer
+To know how many people use the app and to fix errors, the app sends the information below to the developer’s Apple iCloud (CloudKit) storage. It is sent only while the device is signed in to iCloud, and only the developer reads it.
+App opens (once a day): the time you opened the app, the app version, the type of device, and a random number created at installation
+Usage records: installation date, how many times the app was opened, which features and screens (including the purchase screen) were used and how often, the OS version, and your language and region settings
+Error records: technical details when the app freezes or crashes, the type of device, and the app and OS versions
+Feedback you send: what you write, any photos you attach, a name and email for a reply (only if you enter them), the app and OS versions, the type of device, and your language. It is sent only when you tap Send.
+Gifts and coupons (only if the app has them and you use them): the gift or coupon code and the App Store transaction number
+
+In versions that have a “Where My Data Lives” screen in the app’s settings, you can stop usage and error records by turning off “Help Improve the App”. App opens are still sent.
+The random number changes if you reinstall the app. An anonymous number that Apple attaches when something is saved to iCloud is also kept, so feedback from the same person can be followed, but it does not reveal your name or Apple Account.
+What you create in the app is not part of the records sent automatically. This information is not used for advertising or tracking, and it is not sold or handed to other companies.
+App opens, usage records and error records are deleted after 2 years.
+Feedback you send is kept until you ask for it to be deleted. To have it deleted, write to the contact in this policy.
+This website counts visits without cookies (GoatCounter). We only see totals for the referring link, country and browser type, and IP addresses are not stored.
+
+1. Overview
+This policy explains how Moonlit Arcade (the “App”) handles your information. The App is a collection of offline party games that connects nearby devices directly, and it works without any dedicated server or account.
+
+2. Information We Don’t Collect
+The App does not collect any information that can personally identify you, such as your name, contact details, email address, location, or advertising identifier. Because there is no game server, game data is never sent or stored anywhere outside your devices. Anonymous usage statistics that cannot identify you are sent as described in section 5 below, and feedback (section 6) is sent only when you send it yourself.
+
+3. Information Stored Only on Your Device
+To keep gameplay smooth, the following information is stored only on your device. It is never sent to an external server, and it is deleted when you delete the App.
+Item: Purpose: Where It’s Stored
+Nickname: The name shown in game rooms: Local storage on the device
+Random device identifier (UUID): Lets you reconnect as the same player if the connection drops: Local storage on the device
+
+You enter your nickname yourself, and it is shown only to nearby devices in the same game while the game is in progress. The device identifier is randomly generated and cannot be used to identify you.
+
+4. Use of the Local Network (Connecting Nearby Devices)
+The App uses local network access to find nearby devices playing the same game (using Apple’s MultipeerConnectivity technology). These connections are made only between nearby players’ devices, and only the data needed to run the game (such as nicknames and game state) is exchanged. Game data is never sent out over the internet.
+
+5. Anonymous Usage Statistics
+To understand how many people use the App and to fix errors, Moonlit Arcade sends the following anonymous statistics to Apple’s iCloud (CloudKit). Only the developer can see them.
+A random ID created at installation (not linked to you, your Apple ID, your device, or other apps; it changes if you reinstall)
+App version, iOS version, and region and language settings
+How many times and on which days the App was opened, the installation date, and the number of days since installation
+Error reports when the App freezes or quits unexpectedly (app version, iOS version, device model, and technical details of the error)
+
+They never include your name, contact details, location, nickname, or game content. They are sent only while you are signed in to iCloud.
+
+6. Sending Feedback
+When you send feedback yourself from Settings (gear icon) > Support, the following information is delivered to the developer through Apple’s iCloud (CloudKit) public database. Nothing is sent unless you tap Send.
+Item: Notes
+Feedback type and message: Written by you
+Name and email address for replies: Optional · used only to reply to you
+Attached screenshots: Only if you choose to attach them
+App version, device model and OS version, language and region settings: Sent automatically to help reproduce the issue
+
+Feedback is used only to answer your questions and improve the App. If you’d like any feedback you’ve sent to be deleted, let us know at the email address below.
+
+7. Third Parties and External Services
+The App does not use any third-party services, such as ad networks, external analytics SDKs, or social login, and it never shares or sells your information to third parties. Only Apple’s iCloud (CloudKit) is used to store anonymous statistics and feedback.
+
+8. Children’s Privacy
+Because the App does not collect personal information, it is safe to use at any age. We ask parents and guardians to help children avoid including personal information in feedback.
+
+9. Changes to This Policy
+This policy may be revised in line with applicable laws or changes to the App’s features. If it changes, the updated policy and its effective date will be posted on this page.
+
+10. Contact
+If you have any questions about this privacy policy, please contact us.
+Email: leeo@kakao.com
 
 ## en-GB
 
@@ -189,6 +329,76 @@ https://m1zz.github.io/MoonlitOrder/en-GB/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/en-GB/
 
+### 개인정보처리방침 본문
+
+Privacy Policy
+Moonlit Arcade · Last updated 16 October 2026
+Summary: Moonlit Arcade has no sign-up, login, ads or tracking, and every game takes place directly between devices without the internet. The app sends the developer anonymous usage statistics and error reports, such as how many devices it’s used on. Beyond that, content reaches the developer only when you choose to send feedback from within the app.
+
+What is sent to the developer
+To know how many people use the app and to fix errors, the app sends the information below to the developer’s Apple iCloud (CloudKit) storage. It is sent only while the device is signed in to iCloud, and only the developer reads it.
+App opens (once a day): the time you opened the app, the app version, the type of device, and a random number created at installation
+Usage records: installation date, how many times the app was opened, which features and screens (including the purchase screen) were used and how often, the OS version, and your language and region settings
+Error records: technical details when the app freezes or crashes, the type of device, and the app and OS versions
+Feedback you send: what you write, any photos you attach, a name and email for a reply (only if you enter them), the app and OS versions, the type of device, and your language. It is sent only when you tap Send.
+Gifts and coupons (only if the app has them and you use them): the gift or coupon code and the App Store transaction number
+
+In versions that have a “Where My Data Lives” screen in the app’s settings, you can stop usage and error records by turning off “Help Improve the App”. App opens are still sent.
+The random number changes if you reinstall the app. An anonymous number that Apple attaches when something is saved to iCloud is also kept, so feedback from the same person can be followed, but it does not reveal your name or Apple Account.
+What you create in the app is not part of the records sent automatically. This information is not used for advertising or tracking, and it is not sold or handed to other companies.
+App opens, usage records and error records are deleted after 2 years.
+Feedback you send is kept until you ask for it to be deleted. To have it deleted, write to the contact in this policy.
+This website counts visits without cookies (GoatCounter). We only see totals for the referring link, country and browser type, and IP addresses are not stored.
+
+1. Overview
+This policy explains how Moonlit Arcade (the ‘App’) handles your information. The App is a collection of offline party games that connects nearby devices directly, and it works without any dedicated server or account.
+
+2. Information we don’t collect
+The App does not collect any information that can personally identify you, such as your name, contact details, email address, location or advertising identifier. Because there is no game server, game data is never sent or stored anywhere outside your devices. Anonymous usage statistics that cannot identify you are sent as described in section 5 below, and feedback (section 6) is sent only when you send it yourself.
+
+3. Information stored only on your device
+To keep gameplay smooth, the following information is stored only on your device. It is never sent to an external server, and it is deleted when you delete the App.
+Item: Purpose: Where it’s stored
+Nickname: The name shown in game rooms: Local storage on the device
+Random device identifier (UUID): Lets you reconnect as the same player if the connection drops: Local storage on the device
+
+You enter your nickname yourself, and it is shown only to nearby devices in the same game while the game is in progress. The device identifier is randomly generated and cannot be used to identify you.
+
+4. Use of the local network (connecting nearby devices)
+The App uses local network access to find nearby devices playing the same game (using Apple’s MultipeerConnectivity technology). These connections are made only between nearby players’ devices, and only the data needed to run the game (such as nicknames and game state) is exchanged. Game data is never sent out over the internet.
+
+5. Anonymous usage statistics
+To understand how many people use the App and to fix errors, Moonlit Arcade sends the following anonymous statistics to Apple’s iCloud (CloudKit). Only the developer can see them.
+A random ID created at installation (not linked to you, your Apple ID, your device, or other apps; it changes if you reinstall)
+App version, iOS version, and region and language settings
+How many times and on which days the App was opened, the installation date, and the number of days since installation
+Error reports when the App freezes or quits unexpectedly (app version, iOS version, device model, and technical details of the error)
+
+They never include your name, contact details, location, nickname or game content. They are sent only while you are signed in to iCloud.
+
+6. Sending feedback
+When you send feedback yourself from Settings (cog icon) > Support, the following information is delivered to the developer through Apple’s iCloud (CloudKit) public database. Nothing is sent unless you tap Send.
+Item: Notes
+Feedback type and message: Written by you
+Name and email address for replies: Optional · used only to reply to you
+Attached screenshots: Only if you choose to attach them
+App version, device model and OS version, language and region settings: Sent automatically to help reproduce the issue
+
+Feedback is used only to answer your enquiries and improve the App. If you’d like any feedback you’ve sent to be deleted, let us know at the email address below.
+
+7. Third parties and external services
+The App does not use any third-party services, such as ad networks, external analytics SDKs or social login, and it never shares or sells your information to third parties. Only Apple’s iCloud (CloudKit) is used to store anonymous statistics and feedback.
+
+8. Children’s privacy
+Because the App does not collect personal information, it is safe to use at any age. We ask parents and guardians to help children avoid including personal information in feedback.
+
+9. Changes to this policy
+This policy may be revised in line with applicable laws or changes to the App’s features. If it changes, the updated policy and its effective date will be posted on this page.
+
+10. Contact
+If you have any questions about this privacy policy, please get in touch.
+Email: leeo@kakao.com
+
 ## ja
 
 ### 이름
@@ -251,6 +461,76 @@ https://m1zz.github.io/MoonlitOrder/ja/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/ja/
+
+### 개인정보처리방침 본문
+
+プライバシーポリシー
+月明かりアーケード · 最終更新日 2026年10月16日
+概要：月明かりアーケードには会員登録、ログイン、広告、トラッキングがなく、すべてのゲームはインターネットを使わずにデバイス間で直接行われます。 アプリが何台のデバイスで使われているかといった匿名の利用統計とエラーレポートは開発者に送信されます。 それ以外は、利用者がアプリから自分でフィードバックを送ったときだけ、その内容が開発者に届きます。
+
+開発者に送信される情報
+利用者数を把握し、不具合を直すために、アプリは次の情報を開発者のApple iCloud(CloudKit)ストレージに送信します。デバイスがiCloudにサインインしているときだけ送信され、読むのは開発者だけです。
+アプリを開いた記録(1日1回):アプリを開いた時刻、アプリのバージョン、デバイスの種類、インストール時に作られるランダムな番号
+利用記録:インストールした日、アプリを開いた回数、どの機能や画面(購入画面を含む)を何回使ったか、OSのバージョン、言語と地域の設定
+エラー記録:アプリが固まったり終了したりしたときの技術情報、デバイスの種類、アプリとOSのバージョン
+ご自身で送ったご意見:書いた内容、添付した写真、返信用の名前とメールアドレス(入力した場合のみ)、アプリとOSのバージョン、デバイスの種類、言語。送信を押したときだけ送られます。
+ギフトとクーポン(その機能があるアプリで使ったときのみ):ギフトまたはクーポンのコード、App Storeの取引番号
+
+アプリの設定に「わたしのデータはどこに」画面があるバージョンでは、「アプリ改善のためのデータを送る」をオフにすると利用記録とエラー記録の送信を止められます。アプリを開いた記録は引き続き送信されます。
+ランダムな番号はアプリを再インストールすると変わります。iCloudに保存される際にAppleが付ける匿名の番号も残るため、同じ方からのご意見をつなげて読むことはできますが、名前やAppleアカウントはわかりません。
+アプリで作成した内容は、自動で送信される記録には含まれません。これらの情報を広告やトラッキングに使うことはなく、販売したり他社に渡したりすることもありません。
+アプリを開いた記録、利用記録、エラー記録は2年が過ぎると削除します。
+送ったご意見は、削除のご依頼があるまで保管します。このポリシーのお問い合わせ先までご連絡いただければ削除します。
+このウェブサイトは、Cookieを使わずに訪問数だけを数えています（GoatCounter）。どのリンクから来たか、国、ブラウザの種類は合計でのみ確認し、IPアドレスは保存しません。
+
+1. 概要
+本ポリシーは、月明かりアーケード（以下「本アプリ」）が利用者の情報をどのように取り扱うかを説明するものです。 本アプリは近くのデバイス同士を直接つなぐオフラインのパーティゲーム集で、専用のサーバーやアカウントなしで動作します。
+
+2. 収集しない情報
+本アプリは、氏名、連絡先、メールアドレス、位置情報、広告識別子など、個人を特定できる情報を一切収集しません。 ゲーム用のサーバーがないため、ゲームデータが外部に送信・保存されることはありません。 個人を特定できない匿名の利用統計は下記5のとおり送信され、6のフィードバックは利用者が自分で送ったときにのみ送信されます。
+
+3. デバイス内にのみ保存される情報
+快適にプレイできるよう、以下の情報が利用者のデバイス内にのみ保存されます。これらの情報は外部サーバーに送信されず、 アプリを削除すると一緒に削除されます。
+項目: 用途: 保存場所
+ニックネーム: ゲームの部屋で表示する名前: デバイスのローカルストレージ
+デバイス識別用のランダムな番号（UUID）: 接続が切れたときに同じプレイヤーとして再接続するため: デバイスのローカルストレージ
+
+ニックネームは利用者が自分で入力し、同じゲームに参加している近くのデバイスにのみ、ゲームの進行中に表示されます。 デバイス識別用の番号はランダムに生成され、個人を特定することはできません。
+
+4. ローカルネットワーク（近くのデバイスとの接続）の使用
+本アプリは、一緒にゲームをする近くのデバイスを見つけるためにローカルネットワークへのアクセス権限を使用します （AppleのMultipeerConnectivity技術を利用）。この接続は近くにいる参加者のデバイス間でのみ行われ、 ゲームの進行に必要なデータ（ニックネーム、ゲームの状態など）だけをやり取りします。 ゲームデータがインターネットを通じて外部に送信されることはありません。
+
+5. 匿名の利用統計
+アプリの利用者数を把握し、エラーを修正するために、月明かりアーケードは以下の匿名統計をAppleのiCloud（CloudKit）に送信します。 確認できるのは開発者のみです。
+インストール時に作成されるランダムなID（利用者・Apple ID・デバイス・ほかのアプリとは結び付かず、再インストールすると変わります）
+アプリのバージョン、iOSのバージョン、地域・言語の設定
+アプリを開いた回数と開いた日、インストール日とインストールからの経過日数
+アプリがフリーズしたり強制終了したりしたときのエラーレポート（アプリのバージョン、iOSのバージョン、デバイスの機種、エラーの技術情報）
+
+氏名、連絡先、位置情報、ニックネーム、ゲームの内容は含まれません。iCloudにサインインしているときにのみ送信されます。
+
+6. フィードバックの送信
+設定（歯車）> サポートから利用者が自分でフィードバックを送ると、以下の情報がAppleのiCloud（CloudKit）の公開データベースを通じて 開発者に届きます。利用者が送信をタップしない限り、何も送信されません。
+項目: 備考
+フィードバックの種類と内容: 利用者が自分で入力
+名前、返信用のメールアドレス: 任意入力 · 返信する場合にのみ使用
+添付したスクリーンショット: 利用者が選んだ場合のみ
+アプリのバージョン、デバイスの機種・OSのバージョン、言語・地域の設定: 問題を再現するために自動で一緒に送信
+
+フィードバックは、お問い合わせへの返信とアプリの改善にのみ使用します。送信したフィードバックの削除をご希望の場合は、下記のメールアドレスまでお知らせください。
+
+7. 第三者への提供と外部サービス
+本アプリは、広告ネットワーク、外部の分析SDK、ソーシャルログインなど、第三者のサービスを一切使用せず、 利用者の情報を第三者に提供・販売することもありません。匿名統計とフィードバックの保存には、AppleのiCloud（CloudKit）のみを使用します。
+
+8. 子どものプライバシー
+本アプリは個人情報を収集しないため、年齢を問わず安心してご利用いただけます。 フィードバックに個人情報を書き込まないよう、保護者の方からお子さまにお伝えください。
+
+9. ポリシーの変更
+本ポリシーは、関連法令やアプリの機能の変更に応じて改定されることがあります。変更する場合は、更新した内容と施行日を本ページに掲載します。
+
+10. お問い合わせ
+本プライバシーポリシーに関するお問い合わせは、以下までご連絡ください。
+メール： leeo@kakao.com
 
 ## zh-Hans
 
@@ -315,6 +595,76 @@ https://m1zz.github.io/MoonlitOrder/zh-Hans/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/zh-Hans/
 
+### 개인정보처리방침 본문
+
+隐私政策
+月光游戏厅 · 最后更新：2026年10月16日
+摘要：月光游戏厅没有注册、登录、广告或追踪，所有游戏都在设备之间直接进行，无需联网。 应用会向开发者发送匿名使用统计和错误报告（例如应用在多少台设备上使用）。 除此之外，只有在你主动从应用内发送反馈时，相关内容才会传给开发者。
+
+发送给开发者的信息
+为了了解有多少人在使用并修复错误，App 会将以下信息发送到开发者的 Apple iCloud（CloudKit）存储空间。仅在设备已登录 iCloud 时发送，且只有开发者会查看。
+打开记录（每天一次）：打开 App 的时间、App 版本、设备类型，以及安装时生成的随机编号
+使用记录：安装日期、打开次数、使用了哪些功能和页面（包括购买页面）及次数、系统版本、语言和地区设置
+错误记录：App 卡住或闪退时的技术信息、设备类型、App 和系统版本
+你主动发送的反馈：你写的内容、附上的照片、用于回复的姓名和邮箱（仅在填写时）、App 和系统版本、设备类型、语言。只有点按发送时才会发送。
+礼物和优惠券（仅在 App 提供该功能且你使用时）：礼物或优惠券代码、App Store 交易编号
+
+如果你的版本在 App 设置中有“我的数据在哪里”页面，可以关闭“发送数据以改进 App”来停止发送使用记录和错误记录。打开记录仍会发送。
+重新安装 App 后，随机编号会改变。存入 iCloud 时 Apple 附加的匿名编号也会保留，因此可以把同一个人的反馈联系起来，但无法由此得知你的姓名或 Apple 账户。
+你在 App 中创建的内容不会包含在自动发送的记录里。这些信息不会用于广告或跟踪，也不会出售或交给其他公司。
+打开记录、使用记录和错误记录会在 2 年后删除。
+你发送的反馈会保留到你要求删除为止。如需删除，请通过本政策中的联系方式告诉我们。
+本网站不使用 Cookie，只统计访问次数（GoatCounter）。来源链接、国家/地区和浏览器类型仅以汇总形式查看，不保存 IP 地址。
+
+1. 概述
+本政策说明月光游戏厅（以下简称“本应用”）如何处理用户信息。 本应用是一款让附近设备直接相连的离线派对游戏合集，无需专门的服务器或账户即可运行。
+
+2. 不收集的信息
+本应用不收集任何可识别个人身份的信息，例如姓名、联系方式、电子邮箱、位置或广告标识符。 由于没有游戏服务器，游戏数据不会被发送或存储到外部。 无法识别个人身份的匿名使用统计按下文第 5 条所述发送；第 6 条中的反馈仅在你主动发送时才会传输。
+
+3. 仅保存在设备上的信息
+为了让游戏顺畅进行，以下信息仅保存在你的设备上。这些信息不会发送到外部服务器， 删除应用时也会一并删除。
+项目: 用途: 存储位置
+昵称: 在游戏房间中显示的名字: 设备本地存储
+用于识别设备的随机编号（UUID）: 连接中断时，以同一玩家身份重新连接: 设备本地存储
+
+昵称由你自行输入，仅在游戏进行期间显示给参加同一局游戏的附近设备。 用于识别设备的编号为随机生成，无法据此识别个人身份。
+
+4. 本地网络（连接附近设备）的使用
+本应用使用本地网络访问权限来寻找一起游戏的附近设备 （采用 Apple 的 MultipeerConnectivity 技术）。这种连接只在附近玩家的设备之间进行， 仅交换游戏所需的数据（如昵称、游戏状态等）。 游戏数据不会通过互联网发送到外部。
+
+5. 匿名使用统计
+为了解有多少人在使用本应用并修复错误，月光游戏厅会将以下匿名统计发送到 Apple 的 iCloud（CloudKit）。 仅开发者可以查看。
+安装时生成的随机 ID（与你本人、Apple ID、设备或其他应用均无关联，重新安装后会改变）
+应用版本、iOS 版本、地区与语言设置
+打开应用的次数和日期、安装日期以及安装后经过的天数
+应用卡住或意外退出时的错误报告（应用版本、iOS 版本、设备型号、错误的技术信息）
+
+其中不包含姓名、联系方式、位置、昵称或游戏内容。仅在你登录 iCloud 时发送。
+
+6. 发送反馈
+当你在“设置”（齿轮图标）>“支持”中主动发送反馈时，以下信息会通过 Apple iCloud（CloudKit）公共数据库 传给开发者。只要你不点击发送，就不会传输任何内容。
+项目: 备注
+反馈类型和内容: 由你自行填写
+姓名、用于回复的邮箱: 选填 · 仅在回复你时使用
+附加的截图: 仅在你选择添加时
+应用版本、设备型号与系统版本、语言与地区设置: 为复现问题而自动一并发送
+
+反馈仅用于回复咨询和改进应用。如果希望删除已发送的反馈，请通过下方邮箱告诉我们。
+
+7. 第三方共享与外部服务
+本应用不使用广告网络、外部分析 SDK、社交登录等任何第三方服务， 也不会向第三方提供或出售你的信息。匿名统计和反馈的存储仅使用 Apple 的 iCloud（CloudKit）。
+
+8. 儿童隐私
+由于本应用不收集个人信息，任何年龄的用户都可以放心使用。 请家长提醒孩子不要在反馈中填写个人信息。
+
+9. 政策变更
+本政策可能会根据相关法律法规或应用功能的变化而修订。如有变更，我们将在本页面公布更新后的内容和生效日期。
+
+10. 联系我们
+如对本隐私政策有任何疑问，请通过以下方式联系我们。
+电子邮箱： leeo@kakao.com
+
 ## zh-Hant
 
 ### 이름
@@ -377,6 +727,76 @@ https://m1zz.github.io/MoonlitOrder/zh-Hant/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/zh-Hant/
+
+### 개인정보처리방침 본문
+
+隱私權政策
+月光遊戲廳 · 最後更新：2026年10月16日
+摘要：月光遊戲廳沒有註冊、登入、廣告或追蹤，所有遊戲都在裝置之間直接進行，不需要網路。 App 會將匿名使用統計與錯誤報告（例如 App 在多少台裝置上使用）傳送給開發者。 除此之外，只有在你主動從 App 內傳送意見回饋時，相關內容才會傳給開發者。
+
+傳送給開發者的資訊
+為了了解有多少人在使用並修正錯誤，App 會將以下資訊傳送到開發者的 Apple iCloud（CloudKit）儲存空間。僅在裝置已登入 iCloud 時傳送，且只有開發者會查看。
+開啟記錄（每天一次）：開啟 App 的時間、App 版本、裝置類型，以及安裝時產生的隨機編號
+使用記錄：安裝日期、開啟次數、使用了哪些功能和畫面（包括購買畫面）及次數、系統版本、語言和地區設定
+錯誤記錄：App 卡住或閃退時的技術資訊、裝置類型、App 和系統版本
+你主動傳送的意見：你寫的內容、附上的照片、用於回覆的姓名和電子郵件（僅在填寫時）、App 和系統版本、裝置類型、語言。只有點按傳送時才會送出。
+禮物和優惠券（僅在 App 提供該功能且你使用時）：禮物或優惠券代碼、App Store 交易編號
+
+如果你的版本在 App 設定中有「我的資料在哪裡」畫面，可以關閉「傳送資料以改善 App」來停止傳送使用記錄和錯誤記錄。開啟記錄仍會傳送。
+重新安裝 App 後，隨機編號會改變。存入 iCloud 時 Apple 附加的匿名編號也會保留，因此可以把同一個人的意見串連起來，但無法由此得知你的姓名或 Apple 帳號。
+你在 App 中建立的內容不會包含在自動傳送的記錄裡。這些資訊不會用於廣告或追蹤，也不會出售或交給其他公司。
+開啟記錄、使用記錄和錯誤記錄會在 2 年後刪除。
+你傳送的意見會保留到你要求刪除為止。如需刪除，請透過本政策中的聯絡方式告訴我們。
+本網站不使用 Cookie，只統計造訪次數（GoatCounter）。來源連結、國家/地區和瀏覽器類型僅以彙總形式檢視，不儲存 IP 位址。
+
+1. 概述
+本政策說明月光遊戲廳（以下簡稱「本 App」）如何處理使用者的資訊。 本 App 是一款讓附近裝置直接連線的離線派對遊戲合輯，不需要專屬伺服器或帳號即可運作。
+
+2. 不蒐集的資訊
+本 App 不會蒐集任何可識別個人身分的資訊，例如姓名、聯絡方式、電子郵件、位置或廣告識別碼。 由於沒有遊戲伺服器，遊戲資料不會傳送或儲存到外部。 無法識別個人身分的匿名使用統計依下方第 5 條所述傳送；第 6 條的意見回饋只會在你主動傳送時才會傳輸。
+
+3. 僅儲存在裝置上的資訊
+為了讓遊戲順暢進行，以下資訊僅會儲存在你的裝置上。這些資訊不會傳送到外部伺服器， 刪除 App 時也會一併刪除。
+項目: 用途: 儲存位置
+暱稱: 在遊戲房間中顯示的名稱: 裝置本機儲存空間
+用於識別裝置的隨機編號（UUID）: 連線中斷時，以同一位玩家的身分重新連線: 裝置本機儲存空間
+
+暱稱由你自行輸入，只會在遊戲進行期間顯示給參加同一局遊戲的附近裝置。 用於識別裝置的編號為隨機產生，無法藉此識別個人身分。
+
+4. 區域網路（連接附近裝置）的使用
+本 App 會使用區域網路取用權限來尋找一起遊戲的附近裝置 （採用 Apple 的 MultipeerConnectivity 技術）。這種連線只會在附近玩家的裝置之間進行， 且僅交換遊戲所需的資料（如暱稱、遊戲狀態等）。 遊戲資料不會透過網際網路傳送到外部。
+
+5. 匿名使用統計
+為了解有多少人在使用本 App 並修正錯誤，月光遊戲廳會將以下匿名統計傳送到 Apple 的 iCloud（CloudKit）。 只有開發者可以查看。
+安裝時產生的隨機 ID（與你本人、Apple 帳號、裝置或其他 App 均無關聯，重新安裝後會改變）
+App 版本、iOS 版本、地區與語言設定
+打開 App 的次數與日期、安裝日期，以及安裝後經過的天數
+App 停止回應或意外結束時的錯誤報告（App 版本、iOS 版本、裝置機型、錯誤的技術資訊）
+
+其中不包含姓名、聯絡方式、位置、暱稱或遊戲內容。只會在你登入 iCloud 時傳送。
+
+6. 傳送意見回饋
+當你在「設定」（齒輪圖像）>「支援」中主動傳送意見回饋時，以下資訊會透過 Apple iCloud（CloudKit）公用資料庫 傳給開發者。只要你沒有點一下傳送，就不會傳輸任何內容。
+項目: 備註
+意見回饋的類型與內容: 由你自行填寫
+姓名、用於回覆的電子郵件: 選填 · 僅在回覆你時使用
+附加的螢幕截圖: 僅在你選擇附加時
+App 版本、裝置機型與作業系統版本、語言與地區設定: 為了重現問題而自動一併傳送
+
+意見回饋僅用於回覆詢問及改善 App。如果希望刪除已傳送的意見回饋，請透過下方電子郵件告訴我們。
+
+7. 第三方提供與外部服務
+本 App 不使用廣告聯播網、外部分析 SDK、社群登入等任何第三方服務， 也不會將你的資訊提供或出售給第三方。匿名統計與意見回饋的儲存只使用 Apple 的 iCloud（CloudKit）。
+
+8. 兒童隱私
+由於本 App 不蒐集個人資訊，任何年齡的使用者都能安心使用。 請家長提醒孩子不要在意見回饋中填寫個人資訊。
+
+9. 政策變更
+本政策可能會因相關法規或 App 功能的變更而修訂。如有變更，我們將在本頁面公告更新後的內容與生效日期。
+
+10. 聯絡我們
+如對本隱私權政策有任何疑問，請透過以下方式與我們聯絡。
+電子郵件： leeo@kakao.com
 
 ## ru
 
@@ -441,6 +861,76 @@ https://m1zz.github.io/MoonlitOrder/ru/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/ru/
 
+### 개인정보처리방침 본문
+
+Политика конфиденциальности
+Лунная аркада · Последнее обновление: 16 октября 2026 г.
+Кратко: в приложении «Лунная аркада» нет регистрации, входа в аккаунт, рекламы и отслеживания, а все игры идут напрямую между устройствами, без интернета. Приложение отправляет разработчику анонимную статистику использования и отчёты об ошибках — например, на скольких устройствах оно используется. Помимо этого, разработчик получает данные только тогда, когда вы сами отправляете отзыв из приложения.
+
+Что отправляется разработчику
+Чтобы знать, сколько людей пользуется приложением, и исправлять ошибки, приложение отправляет перечисленные ниже сведения в хранилище Apple iCloud (CloudKit) разработчика. Они отправляются, только если на устройстве выполнен вход в iCloud, и читает их только разработчик.
+Открытие приложения (раз в день): время открытия, версия приложения, тип устройства и случайный номер, созданный при установке
+Данные об использовании: дата установки, число запусков, какие функции и экраны (включая экран покупки) использовались и сколько раз, версия системы, настройки языка и региона
+Данные об ошибках: технические сведения при зависании или сбое, тип устройства, версии приложения и системы
+Отзывы, которые вы отправляете: ваш текст, прикреплённые фото, имя и e-mail для ответа (только если вы их указали), версии приложения и системы, тип устройства и язык. Они уходят, только когда вы нажимаете «Отправить».
+Подарки и купоны (только если они есть в приложении и вы ими пользуетесь): код подарка или купона и номер транзакции App Store
+
+В версиях, где в настройках приложения есть экран «Где мои данные», можно остановить отправку данных об использовании и ошибках, выключив «Помогать улучшать приложение». Сведения об открытии приложения продолжат отправляться.
+Случайный номер меняется при переустановке приложения. Также сохраняется анонимный номер, который Apple добавляет при записи в iCloud: он позволяет связать отзывы одного человека, но не раскрывает ваше имя или Аккаунт Apple.
+То, что вы создаёте в приложении, не входит в автоматически отправляемые данные. Эти сведения не используются для рекламы или отслеживания, не продаются и не передаются другим компаниям.
+Записи об открытии приложения, об использовании и об ошибках удаляются через 2 года.
+Отправленные вами отзывы хранятся, пока вы не попросите их удалить. Для этого напишите по контакту, указанному в этой политике.
+Этот сайт считает посещения без файлов cookie (GoatCounter). Ссылка, по которой пришли, страна и тип браузера видны только в виде общих цифр, IP-адреса не сохраняются.
+
+1. Общие положения
+Настоящая политика объясняет, как приложение «Лунная аркада» (далее — «Приложение») обращается с информацией пользователей. Приложение — это сборник офлайн-игр для компании, в которых устройства поблизости соединяются напрямую; оно работает без отдельного сервера и без учётной записи.
+
+2. Какую информацию мы не собираем
+Приложение не собирает никакой информации, позволяющей установить вашу личность, — имени, контактных данных, адреса электронной почты, местоположения, рекламного идентификатора и т. п. Поскольку игрового сервера нет, игровые данные никуда не передаются и нигде за пределами устройств не хранятся. Анонимная статистика, по которой невозможно установить личность, отправляется так, как описано в разделе 5 ниже, а отзывы (раздел 6) — только когда вы отправляете их сами.
+
+3. Информация, которая хранится только на устройстве
+Для удобной игры следующая информация хранится только на вашем устройстве. Она не передаётся на внешние серверы и удаляется вместе с Приложением.
+Данные: Назначение: Где хранится
+Никнейм: Имя, которое показывается в игровой комнате: Локальное хранилище устройства
+Случайный идентификатор устройства (UUID): Чтобы при обрыве связи переподключить вас как того же игрока: Локальное хранилище устройства
+
+Никнейм вы вводите сами; во время игры он виден только устройствам поблизости, участвующим в той же игре. Идентификатор устройства генерируется случайно, и по нему невозможно установить вашу личность.
+
+4. Использование локальной сети (подключение к устройствам поблизости)
+Приложение использует доступ к локальной сети, чтобы находить устройства поблизости, участвующие в той же игре (с помощью технологии Apple MultipeerConnectivity). Соединение устанавливается только между устройствами игроков, находящихся рядом, и передаются только данные, нужные для игры (никнеймы, состояние игры и т. п.). Игровые данные не передаются наружу через интернет.
+
+5. Анонимная статистика использования
+Чтобы понимать, сколько людей пользуется Приложением, и исправлять ошибки, «Лунная аркада» отправляет в Apple iCloud (CloudKit) следующую анонимную статистику. Просматривать её может только разработчик.
+Случайный идентификатор, создаваемый при установке (он не связан ни с вами, ни с Apple ID, ни с устройством, ни с другими приложениями и меняется при переустановке)
+Версия Приложения, версия iOS, настройки региона и языка
+Сколько раз и в какие дни открывалось Приложение, дата установки и число дней, прошедших с неё
+Отчёты об ошибках, когда Приложение зависает или неожиданно закрывается (версия Приложения, версия iOS, модель устройства, технические сведения об ошибке)
+
+Имя, контактные данные, местоположение, никнейм и содержание игр в статистику не входят. Она отправляется, только если выполнен вход в iCloud.
+
+6. Отправка отзывов
+Когда вы сами отправляете отзыв в разделе «Настройки» (значок шестерёнки) > «Поддержка», следующая информация передаётся разработчику через общедоступную базу данных Apple iCloud (CloudKit). Пока вы не нажмёте «Отправить», ничего не передаётся.
+Данные: Примечание
+Тип и текст отзыва: Пишете вы сами
+Имя и адрес электронной почты для ответа: По желанию · используются только для ответа вам
+Приложенные снимки экрана: Только если вы их выбрали
+Версия Приложения, модель устройства и версия ОС, настройки языка и региона: Отправляются автоматически, чтобы воспроизвести проблему
+
+Отзывы используются только для ответов на ваши вопросы и улучшения Приложения. Если вы хотите удалить отправленный отзыв, сообщите нам по адресу электронной почты ниже.
+
+7. Передача третьим лицам и внешние сервисы
+Приложение не использует никаких сторонних сервисов — рекламных сетей, внешних SDK аналитики, входа через соцсети и т. п. — и не передаёт и не продаёт вашу информацию третьим лицам. Для хранения анонимной статистики и отзывов используется только Apple iCloud (CloudKit).
+
+8. Конфиденциальность детей
+Приложение не собирает персональные данные, поэтому им можно безопасно пользоваться в любом возрасте. Просим родителей объяснить детям, что в отзывах не нужно указывать личные данные.
+
+9. Изменения политики
+Настоящая политика может меняться в связи с требованиями законодательства или изменением функций Приложения. В этом случае обновлённый текст и дата вступления в силу будут опубликованы на этой странице.
+
+10. Контакты
+С вопросами о настоящей политике конфиденциальности обращайтесь по адресу ниже.
+Эл. почта: leeo@kakao.com
+
 ## es
 
 ### 이름
@@ -503,6 +993,76 @@ https://m1zz.github.io/MoonlitOrder/es/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/es/
+
+### 개인정보처리방침 본문
+
+Política de privacidad
+Arcade Lunar · Última actualización: 16 de octubre de 2026
+Resumen: Arcade Lunar no tiene registro, inicio de sesión, publicidad ni seguimiento, y todas las partidas se juegan directamente entre dispositivos, sin internet. La app envía al desarrollador estadísticas de uso anónimas e informes de errores, como en cuántos dispositivos se usa. Aparte de eso, al desarrollador solo le llega información cuando tú mismo envías comentarios desde la app.
+
+Qué se envía al desarrollador
+Para saber cuántas personas usan la app y corregir errores, la app envía la siguiente información al almacenamiento de Apple iCloud (CloudKit) del desarrollador. Solo se envía si el dispositivo tiene la sesión de iCloud iniciada, y solo la lee el desarrollador.
+Aperturas de la app (una vez al día): la hora en que abriste la app, la versión de la app, el tipo de dispositivo y un número aleatorio creado al instalarla
+Registros de uso: fecha de instalación, cuántas veces se abrió la app, qué funciones y pantallas (incluida la de compra) se usaron y cuántas veces, la versión del sistema y los ajustes de idioma y región
+Registros de errores: datos técnicos cuando la app se bloquea o se cierra, el tipo de dispositivo y las versiones de la app y del sistema
+Comentarios que envías tú: lo que escribes, las fotos que adjuntas, un nombre y un correo para responderte (solo si los indicas), las versiones de la app y del sistema, el tipo de dispositivo y el idioma. Solo se envían al pulsar Enviar.
+Regalos y cupones (solo si la app los ofrece y los usas): el código del regalo o cupón y el número de transacción del App Store
+
+En las versiones que tienen la pantalla «Dónde están mis datos» en los ajustes de la app, puedes detener los registros de uso y de errores desactivando «Enviar datos para mejorar la app». Las aperturas de la app se siguen enviando.
+El número aleatorio cambia si reinstalas la app. También se conserva un número anónimo que Apple añade al guardar en iCloud; permite relacionar los comentarios de una misma persona, pero no revela tu nombre ni tu cuenta de Apple.
+Lo que creas en la app no forma parte de los registros que se envían automáticamente. Esta información no se usa para publicidad ni seguimiento, y no se vende ni se entrega a otras empresas.
+Las aperturas de la app y los registros de uso y de errores se eliminan a los 2 años.
+Los comentarios que envías se conservan hasta que pidas que se eliminen. Para ello, escribe al contacto que figura en esta política.
+Este sitio web cuenta las visitas sin cookies (GoatCounter). El enlace de procedencia, el país y el tipo de navegador solo se ven como totales, y no se guardan direcciones IP.
+
+1. Introducción
+Esta política explica cómo Arcade Lunar (en adelante, «la app») trata tu información. La app es una colección de juegos de fiesta sin conexión que conecta directamente dispositivos cercanos y funciona sin servidores propios ni cuentas.
+
+2. Información que no recopilamos
+La app no recopila ningún dato que permita identificarte, como tu nombre, tus contactos, tu correo electrónico, tu ubicación o el identificador de publicidad. Como no hay servidores para el juego, los datos de las partidas no se envían ni se guardan fuera del dispositivo. Las estadísticas de uso anónimas, que no permiten identificar a nadie, se envían como se explica en el punto 5, y los comentarios del punto 6 solo se envían cuando tú decides enviarlos.
+
+3. Información que se guarda solo en tu dispositivo
+Para que el juego funcione bien, la siguiente información se guarda solo en tu dispositivo. No se envía a ningún servidor externo y se elimina al borrar la app.
+Dato: Finalidad: Dónde se guarda
+Apodo: Nombre que se muestra en la sala de juego: Almacenamiento local del dispositivo
+Número aleatorio de identificación del dispositivo (UUID): Volver a conectarte como el mismo jugador si se corta la conexión: Almacenamiento local del dispositivo
+
+El apodo lo escribes tú y solo se muestra durante la partida en los dispositivos cercanos que participan en ella. El número de identificación del dispositivo se genera al azar y no permite identificarte.
+
+4. Uso de la red local (conexión con dispositivos cercanos)
+La app usa el permiso de acceso a la red local para encontrar los dispositivos cercanos que juegan la misma partida (mediante la tecnología MultipeerConnectivity de Apple). Esta conexión se establece únicamente entre los dispositivos de los jugadores cercanos y solo intercambia los datos necesarios para el juego (apodos, estado de la partida, etc.). Los datos de las partidas no se envían al exterior a través de internet.
+
+5. Estadísticas de uso anónimas
+Para saber cuántas personas usan la app y corregir errores, Arcade Lunar envía las siguientes estadísticas anónimas a iCloud (CloudKit) de Apple. Solo el desarrollador puede consultarlas.
+Un ID aleatorio creado al instalar la app (no está vinculado a ti, a tu Apple ID, a tu dispositivo ni a otras apps, y cambia si vuelves a instalarla)
+Versión de la app, versión de iOS y ajustes de región e idioma
+Cuántas veces y qué días se abre la app, fecha de instalación y días transcurridos desde entonces
+Informes de errores cuando la app se bloquea o se cierra de forma forzada (versión de la app, versión de iOS, modelo de dispositivo e información técnica del error)
+
+No incluyen tu nombre, contactos, ubicación, apodo ni el contenido de las partidas. Solo se envían si has iniciado sesión en iCloud.
+
+6. Envío de comentarios
+Si envías comentarios desde Ajustes (rueda dentada) > Soporte, la siguiente información llega al desarrollador a través de la base de datos pública de iCloud (CloudKit) de Apple. Si no tocas Enviar, no se envía nada.
+Dato: Observaciones
+Tipo y contenido del comentario: Lo escribes tú
+Nombre y correo electrónico para la respuesta: Opcional · Solo se usa para responderte
+Capturas de pantalla adjuntas: Solo si las eliges tú
+Versión de la app, modelo de dispositivo y versión del sistema operativo, ajustes de idioma y región: Se envían automáticamente para poder reproducir el problema
+
+Los comentarios solo se usan para responder a tus consultas y mejorar la app. Si quieres que eliminemos los comentarios que enviaste, avísanos en el correo electrónico de abajo.
+
+7. Cesión a terceros y servicios externos
+La app no usa ningún servicio de terceros, como redes publicitarias, SDK de análisis externos o inicio de sesión con redes sociales, y no cede ni vende tu información a terceros. Para las estadísticas anónimas y para guardar los comentarios solo se usa iCloud (CloudKit) de Apple.
+
+8. Privacidad de los menores
+Como la app no recopila datos personales, se puede usar con seguridad a cualquier edad. Pedimos a madres, padres y tutores que enseñen a los menores a no escribir datos personales en los comentarios.
+
+9. Cambios en esta política
+Esta política puede modificarse por cambios en la legislación aplicable o en las funciones de la app. Si cambia, publicaremos en esta página el contenido actualizado y su fecha de entrada en vigor.
+
+10. Contacto
+Si tienes alguna pregunta sobre esta política de privacidad, escríbenos.
+Correo electrónico: leeo@kakao.com
 
 ## de
 
@@ -567,6 +1127,76 @@ https://m1zz.github.io/MoonlitOrder/de/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/de/
 
+### 개인정보처리방침 본문
+
+Datenschutzerklärung
+Mondlicht-Arcade · Zuletzt aktualisiert am 16. Oktober 2026
+Kurz gesagt: Mondlicht-Arcade kommt ohne Registrierung, Anmeldung, Werbung und Tracking aus, und alle Spiele laufen ohne Internet direkt zwischen den Geräten. Anonyme Nutzungsstatistiken und Fehlerberichte, etwa auf wie vielen Geräten die App genutzt wird, werden an den Entwickler gesendet. Darüber hinaus erhält der Entwickler Inhalte nur dann, wenn du selbst in der App Feedback sendest.
+
+Was an den Entwickler gesendet wird
+Um zu wissen, wie viele Menschen die App nutzen, und um Fehler zu beheben, sendet die App die folgenden Informationen an den Apple-iCloud-Speicher (CloudKit) des Entwicklers. Sie werden nur gesendet, wenn das Gerät bei iCloud angemeldet ist, und nur der Entwickler liest sie.
+Öffnen der App (einmal am Tag): der Zeitpunkt des Öffnens, die App-Version, der Gerätetyp und eine bei der Installation erzeugte Zufallsnummer
+Nutzungsdaten: Installationsdatum, wie oft die App geöffnet wurde, welche Funktionen und Bildschirme (auch der Kaufbildschirm) wie oft genutzt wurden, die Systemversion sowie Sprach- und Regionseinstellungen
+Fehlerdaten: technische Angaben, wenn die App einfriert oder abstürzt, der Gerätetyp sowie App- und Systemversion
+Feedback, das du sendest: dein Text, angehängte Fotos, Name und E-Mail für eine Antwort (nur wenn du sie angibst), App- und Systemversion, Gerätetyp und Sprache. Es wird nur gesendet, wenn du auf Senden tippst.
+Geschenke und Gutscheine (nur wenn die App sie anbietet und du sie nutzt): der Geschenk- oder Gutscheincode und die App-Store-Transaktionsnummer
+
+In Versionen mit dem Bildschirm „Wo meine Daten sind“ in den App-Einstellungen kannst du Nutzungs- und Fehlerdaten stoppen, indem du „Daten zur Verbesserung senden“ ausschaltest. Das Öffnen der App wird weiterhin gesendet.
+Die Zufallsnummer ändert sich, wenn du die App neu installierst. Auch eine anonyme Nummer, die Apple beim Speichern in iCloud hinzufügt, bleibt erhalten. Damit lässt sich Feedback derselben Person zuordnen, sie verrät aber weder deinen Namen noch deinen Apple Account.
+Was du in der App erstellst, ist nicht Teil der automatisch gesendeten Daten. Diese Informationen werden nicht für Werbung oder Tracking genutzt und weder verkauft noch an andere Unternehmen weitergegeben.
+Das Öffnen der App sowie Nutzungs- und Fehlerdaten werden nach 2 Jahren gelöscht.
+Dein Feedback wird aufbewahrt, bis du um die Löschung bittest. Schreibe dafür an die Kontaktadresse in dieser Erklärung.
+Diese Website zählt Besuche ohne Cookies (GoatCounter). Herkunftslink, Land und Browsertyp sind nur als Summen sichtbar, IP-Adressen werden nicht gespeichert.
+
+1. Überblick
+Diese Erklärung beschreibt, wie Mondlicht-Arcade (im Folgenden „die App“) mit deinen Daten umgeht. Die App ist eine Sammlung von Offline-Partyspielen, bei der sich Geräte in der Nähe direkt verbinden, und funktioniert ohne eigene Server und ohne Konto.
+
+2. Daten, die nicht erhoben werden
+Die App erhebt keinerlei Daten, mit denen du persönlich identifiziert werden kannst, etwa Name, Kontakte, E-Mail-Adresse, Standort oder Werbe-ID. Da es für die Spiele keinen Server gibt, werden Spieldaten weder nach außen übertragen noch dort gespeichert. Anonyme Nutzungsstatistiken, die keinen Rückschluss auf Personen zulassen, werden wie in Abschnitt 5 beschrieben gesendet. Feedback nach Abschnitt 6 wird nur übertragen, wenn du es selbst sendest.
+
+3. Nur auf dem Gerät gespeicherte Daten
+Damit das Spielen reibungslos klappt, werden folgende Daten ausschließlich auf deinem Gerät gespeichert. Sie werden an keinen externen Server übertragen und beim Löschen der App mit entfernt.
+Daten: Zweck: Speicherort
+Spitzname: Anzeigename im Spielraum: Lokaler Gerätespeicher
+Zufällige Gerätekennung (UUID): Erneute Verbindung als derselbe Spieler nach einem Verbindungsabbruch: Lokaler Gerätespeicher
+
+Den Spitznamen gibst du selbst ein. Er wird nur während des Spiels auf den Geräten in der Nähe angezeigt, die an derselben Runde teilnehmen. Die Gerätekennung wird zufällig erzeugt und lässt keinen Rückschluss auf deine Person zu.
+
+4. Nutzung des lokalen Netzwerks (Verbindung mit Geräten in der Nähe)
+Die App nutzt die Berechtigung für das lokale Netzwerk, um Geräte in der Nähe zu finden, die am selben Spiel teilnehmen (mithilfe der Apple-Technologie MultipeerConnectivity). Diese Verbindung besteht ausschließlich zwischen den Geräten der Mitspieler in der Nähe, und es werden nur die für das Spiel nötigen Daten (Spitznamen, Spielstand usw.) ausgetauscht. Spieldaten werden nicht über das Internet nach außen übertragen.
+
+5. Anonyme Nutzungsstatistiken
+Um zu erfahren, wie viele Menschen die App nutzen, und um Fehler zu beheben, sendet Mondlicht-Arcade die folgenden anonymen Statistiken an Apples iCloud (CloudKit). Nur der Entwickler kann sie einsehen.
+Eine bei der Installation erzeugte Zufalls-ID (nicht mit dir, deiner Apple-ID, deinem Gerät oder anderen Apps verknüpft; sie ändert sich bei einer Neuinstallation)
+App-Version, iOS-Version, Regions- und Spracheinstellungen
+Wie oft und an welchen Tagen die App geöffnet wurde, Installationsdatum und Anzahl der Tage seit der Installation
+Fehlerberichte, wenn die App abstürzt oder zwangsweise beendet wird (App-Version, iOS-Version, Gerätetyp, technische Angaben zum Fehler)
+
+Name, Kontakte, Standort, Spitzname und Spielinhalte sind nicht enthalten. Die Daten werden nur gesendet, wenn du bei iCloud angemeldet bist.
+
+6. Feedback senden
+Wenn du unter Einstellungen (Zahnrad) > Support selbst Feedback sendest, werden die folgenden Angaben über die öffentliche Datenbank von Apples iCloud (CloudKit) an den Entwickler übermittelt. Solange du nicht auf „Senden“ tippst, wird nichts übertragen.
+Daten: Hinweis
+Art und Inhalt des Feedbacks: Von dir selbst verfasst
+Name, E-Mail-Adresse für Antworten: Optional · Wird nur für die Antwort verwendet
+Angehängte Bildschirmfotos: Nur, wenn du welche auswählst
+App-Version, Gerätetyp und Betriebssystemversion, Sprach- und Regionseinstellungen: Werden automatisch mitgesendet, damit sich das Problem nachvollziehen lässt
+
+Feedback wird nur zur Beantwortung von Anfragen und zur Verbesserung der App verwendet. Wenn du gesendetes Feedback löschen lassen möchtest, schreib uns an die E-Mail-Adresse unten.
+
+7. Weitergabe an Dritte und externe Dienste
+Die App nutzt keinerlei Dienste von Drittanbietern wie Werbenetzwerke, externe Analyse-SDKs oder Social Logins und gibt deine Daten weder an Dritte weiter noch verkauft sie sie. Für anonyme Statistiken und die Speicherung von Feedback wird ausschließlich Apples iCloud (CloudKit) verwendet.
+
+8. Daten von Kindern
+Da die App keine personenbezogenen Daten erhebt, kann sie unabhängig vom Alter sicher genutzt werden. Wir bitten Eltern und Erziehungsberechtigte, darauf zu achten, dass Kinder keine persönlichen Daten in ihr Feedback schreiben.
+
+9. Änderungen dieser Erklärung
+Diese Erklärung kann aufgrund geänderter gesetzlicher Vorgaben oder geänderter App-Funktionen angepasst werden. Änderungen veröffentlichen wir auf dieser Seite zusammen mit dem Datum des Inkrafttretens.
+
+10. Kontakt
+Bei Fragen zu dieser Datenschutzerklärung erreichst du uns hier:
+E-Mail: leeo@kakao.com
+
 ## fr
 
 ### 이름
@@ -629,6 +1259,76 @@ https://m1zz.github.io/MoonlitOrder/fr/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/fr/
+
+### 개인정보처리방침 본문
+
+Politique de confidentialité
+Arcade Lunaire · Dernière mise à jour : 16 octobre 2026
+En bref : Arcade Lunaire ne comporte ni inscription, ni connexion à un compte, ni publicité, ni pistage, et toutes les parties se jouent directement entre les appareils, sans Internet. L’app envoie au développeur des statistiques d’utilisation anonymes et des rapports d’erreur, par exemple le nombre d’appareils sur lesquels elle est utilisée. En dehors de cela, des informations ne parviennent au développeur que lorsque vous lui envoyez vous-même un commentaire depuis l’app.
+
+Ce qui est envoyé au développeur
+Pour savoir combien de personnes utilisent l’app et corriger les erreurs, l’app envoie les informations ci-dessous vers l’espace Apple iCloud (CloudKit) du développeur. Elles ne sont envoyées que si l’appareil est connecté à iCloud, et seul le développeur les lit.
+Ouvertures de l’app (une fois par jour) : l’heure d’ouverture, la version de l’app, le type d’appareil et un numéro aléatoire créé à l’installation
+Données d’utilisation : date d’installation, nombre d’ouvertures, fonctions et écrans utilisés (y compris l’écran d’achat) et leur fréquence, version du système, réglages de langue et de région
+Données d’erreur : détails techniques lorsque l’app se bloque ou se ferme, type d’appareil, versions de l’app et du système
+Avis que vous envoyez : votre texte, les photos jointes, un nom et un e-mail pour la réponse (seulement si vous les indiquez), les versions de l’app et du système, le type d’appareil et la langue. Rien ne part tant que vous n’appuyez pas sur Envoyer.
+Cadeaux et coupons (seulement si l’app en propose et que vous les utilisez) : le code du cadeau ou du coupon et le numéro de transaction App Store
+
+Dans les versions qui proposent l’écran « Où sont mes données » dans les réglages de l’app, vous pouvez arrêter les données d’utilisation et d’erreur en désactivant « Envoyer des données pour améliorer l’app ». Les ouvertures de l’app restent envoyées.
+Le numéro aléatoire change si vous réinstallez l’app. Un numéro anonyme ajouté par Apple lors de l’enregistrement dans iCloud est aussi conservé : il permet de relier les avis d’une même personne, mais ne révèle ni votre nom ni votre compte Apple.
+Ce que vous créez dans l’app ne fait pas partie des données envoyées automatiquement. Ces informations ne servent ni à la publicité ni au suivi, et ne sont ni vendues ni transmises à d’autres entreprises.
+Les ouvertures de l’app, les données d’utilisation et les rapports d’erreur sont supprimés au bout de 2 ans.
+Les avis que vous envoyez sont conservés jusqu’à ce que vous demandiez leur suppression. Pour cela, écrivez au contact indiqué dans cette politique.
+Ce site web compte les visites sans cookies (GoatCounter). Le lien d’origine, le pays et le type de navigateur ne sont visibles que sous forme de totaux, et les adresses IP ne sont pas conservées.
+
+1. Présentation
+La présente politique explique comment Arcade Lunaire (ci-après « l’app ») traite vos informations. L’app est une collection de jeux de soirée hors ligne qui relie directement les appareils à proximité ; elle fonctionne sans serveur dédié ni compte.
+
+2. Informations non collectées
+L’app ne collecte aucune information permettant de vous identifier, comme votre nom, vos contacts, votre adresse e-mail, votre position ou votre identifiant publicitaire. Comme il n’existe aucun serveur de jeu, les données de jeu ne sont ni transmises ni stockées à l’extérieur. Les statistiques d’utilisation anonymes, qui ne permettent d’identifier personne, sont envoyées comme décrit à la section 5, et les commentaires de la section 6 ne sont transmis que si vous les envoyez vous-même.
+
+3. Informations stockées uniquement sur l’appareil
+Pour assurer le bon déroulement des parties, les informations suivantes sont stockées uniquement sur votre appareil. Elles ne sont transmises à aucun serveur externe et sont supprimées en même temps que l’app.
+Élément: Utilisation: Emplacement
+Pseudo: Nom affiché dans le salon de jeu: Stockage local de l’appareil
+Numéro aléatoire d’identification de l’appareil (UUID): Se reconnecter en tant que même joueur après une coupure: Stockage local de l’appareil
+
+Vous saisissez vous-même votre pseudo ; il n’est affiché que pendant la partie, sur les appareils à proximité qui y participent. Le numéro d’identification de l’appareil est généré au hasard et ne permet pas de vous identifier.
+
+4. Utilisation du réseau local (connexion aux appareils à proximité)
+L’app utilise l’autorisation d’accès au réseau local pour trouver les appareils à proximité qui participent à la même partie (grâce à la technologie MultipeerConnectivity d’Apple). Cette connexion s’établit uniquement entre les appareils des joueurs présents, et seules les données nécessaires au jeu (pseudos, état de la partie, etc.) sont échangées. Les données de jeu ne sont pas transmises à l’extérieur via Internet.
+
+5. Statistiques d’utilisation anonymes
+Pour savoir combien de personnes utilisent l’app et corriger les erreurs, Arcade Lunaire envoie les statistiques anonymes suivantes à iCloud (CloudKit) d’Apple. Seul le développeur peut les consulter.
+Un identifiant aléatoire créé à l’installation (sans lien avec vous, votre identifiant Apple, votre appareil ou d’autres apps ; il change si vous réinstallez l’app)
+Version de l’app, version d’iOS, réglages de région et de langue
+Nombre d’ouvertures de l’app et jours d’ouverture, date d’installation et nombre de jours écoulés depuis
+Rapports d’erreur lorsque l’app plante ou est fermée de force (version de l’app, version d’iOS, modèle d’appareil, informations techniques sur l’erreur)
+
+Ils ne contiennent ni nom, ni contacts, ni position, ni pseudo, ni contenu des parties. Ils ne sont envoyés que si vous êtes connecté à iCloud.
+
+6. Envoyer un commentaire
+Si vous envoyez vous-même un commentaire depuis Réglages (roue dentée) > Assistance, les informations suivantes sont transmises au développeur via la base de données publique iCloud (CloudKit) d’Apple. Rien n’est envoyé tant que vous ne touchez pas Envoyer.
+Élément: Remarque
+Type et contenu du commentaire: Rédigé par vous
+Nom, adresse e-mail pour la réponse: Facultatif · Utilisés uniquement pour vous répondre
+Captures d’écran jointes: Uniquement si vous en choisissez
+Version de l’app, modèle d’appareil et version du système, réglages de langue et de région: Envoyés automatiquement pour reproduire le problème
+
+Les commentaires servent uniquement à répondre à vos demandes et à améliorer l’app. Pour faire supprimer un commentaire envoyé, écrivez-nous à l’adresse e-mail ci-dessous.
+
+7. Communication à des tiers et services externes
+L’app n’utilise aucun service tiers, comme des régies publicitaires, des SDK d’analyse externes ou une connexion via les réseaux sociaux, et ne communique ni ne vend vos informations à des tiers. Seul iCloud (CloudKit) d’Apple est utilisé pour les statistiques anonymes et le stockage des commentaires.
+
+8. Données personnelles des enfants
+L’app ne collectant aucune donnée personnelle, elle peut être utilisée en toute sécurité quel que soit l’âge. Nous invitons les parents à veiller à ce que leurs enfants n’écrivent pas d’informations personnelles dans leurs commentaires.
+
+9. Modification de la politique
+La présente politique peut être révisée en fonction de l’évolution de la législation ou des fonctionnalités de l’app. En cas de modification, la version mise à jour et sa date d’entrée en vigueur seront publiées sur cette page.
+
+10. Contact
+Pour toute question concernant cette politique de confidentialité, contactez-nous :
+E-mail: leeo@kakao.com
 
 ## it
 
@@ -693,6 +1393,76 @@ https://m1zz.github.io/MoonlitOrder/it/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/it/
 
+### 개인정보처리방침 본문
+
+Informativa sulla privacy
+Sala Giochi Lunare · Ultimo aggiornamento: 16 ottobre 2026
+In sintesi: Sala Giochi Lunare non prevede registrazione, accesso, pubblicità né tracciamento, e tutte le partite si svolgono direttamente tra i dispositivi, senza Internet. L’app invia allo sviluppatore statistiche di utilizzo anonime e segnalazioni di errore, come il numero di dispositivi su cui viene usata. Per il resto, allo sviluppatore arrivano informazioni solo quando sei tu a inviare un feedback dall’app.
+
+Cosa viene inviato allo sviluppatore
+Per sapere quante persone usano l’app e correggere gli errori, l’app invia le informazioni seguenti allo spazio Apple iCloud (CloudKit) dello sviluppatore. Vengono inviate solo se il dispositivo ha effettuato l’accesso a iCloud e le legge solo lo sviluppatore.
+Aperture dell’app (una volta al giorno): l’ora di apertura, la versione dell’app, il tipo di dispositivo e un numero casuale creato all’installazione
+Dati di utilizzo: data di installazione, quante volte l’app è stata aperta, quali funzioni e schermate (compresa quella di acquisto) sono state usate e quante volte, versione del sistema, impostazioni di lingua e regione
+Dati sugli errori: dettagli tecnici quando l’app si blocca o si chiude, tipo di dispositivo, versioni dell’app e del sistema
+Commenti che invii: ciò che scrivi, le foto allegate, nome ed email per la risposta (solo se li inserisci), versioni dell’app e del sistema, tipo di dispositivo e lingua. Partono solo quando tocchi Invia.
+Regali e coupon (solo se l’app li offre e li usi): il codice del regalo o del coupon e il numero di transazione dell’App Store
+
+Nelle versioni che hanno la schermata “Dove sono i miei dati” nelle impostazioni dell’app, puoi interrompere i dati di utilizzo e sugli errori disattivando “Invia dati per migliorare l’app”. Le aperture dell’app continuano a essere inviate.
+Il numero casuale cambia se reinstalli l’app. Resta anche un numero anonimo che Apple aggiunge al salvataggio in iCloud: permette di collegare i commenti della stessa persona, ma non rivela il tuo nome né il tuo account Apple.
+Ciò che crei nell’app non fa parte dei dati inviati automaticamente. Queste informazioni non sono usate per pubblicità o tracciamento e non vengono vendute né cedute ad altre aziende.
+Le aperture dell’app, i dati di utilizzo e i dati sugli errori vengono eliminati dopo 2 anni.
+I commenti che invii sono conservati finché non ne chiedi l’eliminazione. Per farlo, scrivi al contatto indicato in questa informativa.
+Questo sito web conta le visite senza cookie (GoatCounter). Il link di provenienza, il Paese e il tipo di browser sono visibili solo come totali e gli indirizzi IP non vengono salvati.
+
+1. Panoramica
+La presente informativa spiega come Sala Giochi Lunare (di seguito “l’app”) tratta le tue informazioni. L’app è una raccolta di giochi di società offline che collega direttamente i dispositivi vicini e funziona senza server dedicati né account.
+
+2. Informazioni non raccolte
+L’app non raccoglie alcuna informazione che possa identificarti, come nome, contatti, email, posizione o identificativo pubblicitario. Poiché non esistono server di gioco, i dati delle partite non vengono trasmessi né conservati all’esterno. Le statistiche di utilizzo anonime, che non consentono di identificare nessuno, vengono inviate come descritto al punto 5, mentre il feedback del punto 6 viene trasmesso solo quando sei tu a inviarlo.
+
+3. Informazioni salvate solo sul dispositivo
+Per garantire il corretto svolgimento del gioco, le seguenti informazioni vengono salvate solo sul tuo dispositivo. Non vengono trasmesse a server esterni e vengono eliminate insieme all’app.
+Dato: Finalità: Dove viene salvato
+Soprannome: Nome mostrato nella stanza di gioco: Memoria locale del dispositivo
+Numero casuale di identificazione del dispositivo (UUID): Ricollegarsi come lo stesso giocatore dopo un’interruzione della connessione: Memoria locale del dispositivo
+
+Il soprannome lo inserisci tu e viene mostrato solo durante la partita, sui dispositivi vicini che vi partecipano. Il numero di identificazione del dispositivo è generato a caso e non consente di identificarti.
+
+4. Uso della rete locale (connessione ai dispositivi vicini)
+L’app usa l’autorizzazione di accesso alla rete locale per trovare i dispositivi vicini che partecipano alla stessa partita (tramite la tecnologia MultipeerConnectivity di Apple). Questa connessione avviene esclusivamente tra i dispositivi dei giocatori vicini e vengono scambiati solo i dati necessari al gioco (soprannomi, stato della partita ecc.). I dati di gioco non vengono trasmessi all’esterno tramite Internet.
+
+5. Statistiche di utilizzo anonime
+Per sapere quante persone usano l’app e correggere gli errori, Sala Giochi Lunare invia le seguenti statistiche anonime a iCloud (CloudKit) di Apple. Solo lo sviluppatore può consultarle.
+Un ID casuale creato al momento dell’installazione (non collegato a te, al tuo ID Apple, al dispositivo o ad altre app; cambia se reinstalli l’app)
+Versione dell’app, versione di iOS, impostazioni di zona e lingua
+Quante volte e in quali giorni è stata aperta l’app, data di installazione e giorni trascorsi da allora
+Segnalazioni di errore quando l’app si blocca o viene chiusa forzatamente (versione dell’app, versione di iOS, modello del dispositivo, informazioni tecniche sull’errore)
+
+Non includono nome, contatti, posizione, soprannome né il contenuto delle partite. Vengono inviate solo se hai effettuato l’accesso a iCloud.
+
+6. Invio di feedback
+Se invii un feedback da Impostazioni (rotella) > Assistenza, le seguenti informazioni arrivano allo sviluppatore tramite il database pubblico di iCloud (CloudKit) di Apple. Se non tocchi Invia, non viene trasmesso nulla.
+Dato: Note
+Tipo e contenuto del feedback: Scritto da te
+Nome, email per la risposta: Facoltativi · Usati solo per risponderti
+Screenshot allegati: Solo se li scegli tu
+Versione dell’app, modello del dispositivo e versione del sistema operativo, impostazioni di lingua e zona: Inviati automaticamente per poter riprodurre il problema
+
+Il feedback viene usato solo per rispondere alle richieste e migliorare l’app. Se vuoi che il feedback inviato venga eliminato, scrivici all’indirizzo email qui sotto.
+
+7. Comunicazione a terzi e servizi esterni
+L’app non usa alcun servizio di terze parti, come reti pubblicitarie, SDK di analisi esterni o accesso tramite social network, e non cede né vende le tue informazioni a terzi. Per le statistiche anonime e la conservazione del feedback usa esclusivamente iCloud (CloudKit) di Apple.
+
+8. Privacy dei minori
+Poiché l’app non raccoglie dati personali, può essere usata in sicurezza a qualsiasi età. Chiediamo ai genitori di aiutare i più piccoli a non scrivere dati personali nel feedback.
+
+9. Modifiche all’informativa
+La presente informativa può essere modificata in seguito a cambiamenti della normativa o delle funzioni dell’app. In tal caso pubblicheremo su questa pagina il testo aggiornato e la data di entrata in vigore.
+
+10. Contatti
+Per domande su questa informativa sulla privacy, contattaci qui:
+Email: leeo@kakao.com
+
 ## pt-BR
 
 ### 이름
@@ -755,6 +1525,76 @@ https://m1zz.github.io/MoonlitOrder/pt-BR/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/pt-BR/
+
+### 개인정보처리방침 본문
+
+Política de Privacidade
+Fliperama Lunar · Última atualização: 16 de outubro de 2026
+Resumo: o Fliperama Lunar não tem cadastro, login, anúncios nem rastreamento, e todas as partidas acontecem diretamente entre os aparelhos, sem internet. O app envia ao desenvolvedor estatísticas de uso anônimas e relatórios de erros, como em quantos aparelhos ele é usado. Fora isso, o desenvolvedor só recebe informações quando você mesmo envia um feedback pelo app.
+
+O que é enviado ao desenvolvedor
+Para saber quantas pessoas usam o app e corrigir erros, o app envia as informações abaixo para o armazenamento do Apple iCloud (CloudKit) do desenvolvedor. Elas só são enviadas quando o aparelho está conectado ao iCloud, e só o desenvolvedor as lê.
+Aberturas do app (uma vez por dia): o horário em que você abriu o app, a versão do app, o tipo de aparelho e um número aleatório criado na instalação
+Registros de uso: data de instalação, quantas vezes o app foi aberto, quais recursos e telas (inclusive a de compra) foram usados e quantas vezes, versão do sistema e ajustes de idioma e região
+Registros de erros: detalhes técnicos quando o app trava ou fecha, tipo de aparelho e versões do app e do sistema
+Comentários que você envia: o que você escreve, as fotos anexadas, nome e e-mail para resposta (só se você informar), versões do app e do sistema, tipo de aparelho e idioma. Só são enviados quando você toca em Enviar.
+Presentes e cupons (só se o app oferecer e você usar): o código do presente ou cupom e o número da transação da App Store
+
+Nas versões que têm a tela “Onde ficam meus dados” nos ajustes do app, você pode interromper os registros de uso e de erros desativando “Enviar dados para melhorar o app”. As aberturas do app continuam sendo enviadas.
+O número aleatório muda se você reinstalar o app. Um número anônimo que a Apple adiciona ao salvar no iCloud também é mantido; ele permite relacionar comentários da mesma pessoa, mas não revela seu nome nem sua conta Apple.
+O que você cria no app não faz parte dos registros enviados automaticamente. Essas informações não são usadas para publicidade nem rastreamento, e não são vendidas nem entregues a outras empresas.
+As aberturas do app e os registros de uso e de erros são apagados após 2 anos.
+Os comentários que você envia ficam guardados até você pedir que sejam apagados. Para isso, escreva para o contato indicado nesta política.
+Este site conta as visitas sem cookies (GoatCounter). O link de origem, o país e o tipo de navegador aparecem apenas como totais, e os endereços IP não são armazenados.
+
+1. Visão geral
+Esta política explica como o Fliperama Lunar (“o app”) trata as suas informações. O app é uma coleção de jogos de festa offline que conecta diretamente aparelhos próximos e funciona sem servidores próprios nem contas.
+
+2. Informações que não coletamos
+O app não coleta nenhuma informação que possa identificar você, como nome, contatos, e-mail, localização ou identificador de publicidade. Como não há servidor para os jogos, os dados das partidas não são enviados nem armazenados fora do aparelho. Estatísticas de uso anônimas, que não identificam ninguém, são enviadas conforme descrito no item 5, e o feedback do item 6 só é enviado quando você mesmo o envia.
+
+3. Informações guardadas apenas no aparelho
+Para o jogo funcionar bem, as informações abaixo ficam guardadas apenas no seu aparelho. Elas não são enviadas a servidores externos e são apagadas junto com o app.
+Item: Finalidade: Onde fica guardado
+Apelido: Nome exibido na sala de jogo: Armazenamento local do aparelho
+Número aleatório de identificação do aparelho (UUID): Reconectar como o mesmo jogador se a conexão cair: Armazenamento local do aparelho
+
+Você mesmo digita o apelido, e ele só aparece durante a partida nos aparelhos próximos que participam dela. O número de identificação do aparelho é gerado aleatoriamente e não permite identificar você.
+
+4. Uso da rede local (conexão com aparelhos próximos)
+O app usa a permissão de acesso à rede local para encontrar os aparelhos próximos que estão no mesmo jogo (com a tecnologia MultipeerConnectivity da Apple). Essa conexão acontece apenas entre os aparelhos dos participantes próximos, e só são trocados os dados necessários para o jogo (apelidos, estado da partida etc.). Os dados das partidas não são enviados para fora pela internet.
+
+5. Estatísticas de uso anônimas
+Para saber quantas pessoas usam o app e corrigir erros, o Fliperama Lunar envia as estatísticas anônimas abaixo para o iCloud (CloudKit) da Apple. Somente o desenvolvedor tem acesso a elas.
+Um ID aleatório criado na instalação (não está vinculado a você, ao seu ID Apple, ao aparelho nem a outros apps, e muda se você reinstalar o app)
+Versão do app, versão do iOS, ajustes de região e idioma
+Quantas vezes e em quais dias o app foi aberto, data de instalação e quantos dias se passaram desde então
+Relatórios de erros quando o app trava ou é encerrado à força (versão do app, versão do iOS, modelo do aparelho, informações técnicas do erro)
+
+Não incluem nome, contatos, localização, apelido nem o conteúdo das partidas. Só são enviadas se você tiver iniciado sessão no iCloud.
+
+6. Envio de feedback
+Quando você envia um feedback em Ajustes (engrenagem) > Suporte, as informações abaixo chegam ao desenvolvedor pelo banco de dados público do iCloud (CloudKit) da Apple. Nada é enviado se você não tocar em Enviar.
+Item: Observação
+Tipo e conteúdo do feedback: Escrito por você
+Nome, e-mail para resposta: Opcional · Usado só para responder a você
+Capturas de tela anexadas: Só se você escolher
+Versão do app, modelo do aparelho e versão do sistema, ajustes de idioma e região: Enviados automaticamente para reproduzir o problema
+
+O feedback é usado apenas para responder às suas mensagens e melhorar o app. Se quiser que um feedback enviado seja apagado, avise pelo e-mail abaixo.
+
+7. Compartilhamento com terceiros e serviços externos
+O app não usa nenhum serviço de terceiros, como redes de anúncios, SDKs de análise externos ou login social, e não compartilha nem vende suas informações a terceiros. Para as estatísticas anônimas e o armazenamento do feedback, usa apenas o iCloud (CloudKit) da Apple.
+
+8. Privacidade de crianças
+Como o app não coleta dados pessoais, ele pode ser usado com segurança por pessoas de qualquer idade. Pedimos que pais e responsáveis orientem as crianças a não escrever dados pessoais no feedback.
+
+9. Alterações nesta política
+Esta política pode ser alterada por mudanças na legislação ou nos recursos do app. Quando isso acontecer, publicaremos nesta página o conteúdo atualizado e a data de vigência.
+
+10. Contato
+Em caso de dúvidas sobre esta Política de Privacidade, entre em contato:
+E-mail: leeo@kakao.com
 
 ## th
 
@@ -819,6 +1659,76 @@ https://m1zz.github.io/MoonlitOrder/th/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/th/
 
+### 개인정보처리방침 본문
+
+นโยบายความเป็นส่วนตัว
+ห้องเกมแสงจันทร์ · แก้ไขล่าสุดเมื่อ 16 ตุลาคม 2569
+สรุป: ห้องเกมแสงจันทร์ ไม่มีการสมัครสมาชิก การเข้าสู่ระบบ โฆษณา หรือการติดตาม และทุกเกมเล่นกันโดยตรงระหว่างอุปกรณ์โดยไม่ต้องใช้อินเทอร์เน็ต แอปจะส่งสถิติการใช้งานแบบไม่ระบุตัวตนและรายงานข้อผิดพลาด เช่น จำนวนอุปกรณ์ที่ใช้แอป ให้แก่ผู้พัฒนา นอกเหนือจากนั้น ข้อมูลจะถูกส่งถึงผู้พัฒนาเฉพาะเมื่อผู้ใช้ส่งความคิดเห็นจากในแอปด้วยตนเองเท่านั้น
+
+ข้อมูลที่ส่งถึงผู้พัฒนา
+เพื่อให้ทราบว่ามีคนใช้แอปกี่คนและเพื่อแก้ไขข้อผิดพลาด แอปจะส่งข้อมูลด้านล่างไปยังพื้นที่จัดเก็บ Apple iCloud (CloudKit) ของผู้พัฒนา โดยส่งเฉพาะเมื่ออุปกรณ์ลงชื่อเข้าใช้ iCloud อยู่ และมีเพียงผู้พัฒนาเท่านั้นที่อ่าน
+บันทึกการเปิดแอป (วันละครั้ง): เวลาที่เปิดแอป เวอร์ชันแอป ประเภทอุปกรณ์ และหมายเลขสุ่มที่สร้างขึ้นตอนติดตั้ง
+บันทึกการใช้งาน: วันที่ติดตั้ง จำนวนครั้งที่เปิดแอป ฟีเจอร์และหน้าจอที่ใช้ (รวมถึงหน้าซื้อ) และจำนวนครั้ง เวอร์ชันระบบ การตั้งค่าภาษาและภูมิภาค
+บันทึกข้อผิดพลาด: ข้อมูลทางเทคนิคเมื่อแอปค้างหรือปิดตัว ประเภทอุปกรณ์ เวอร์ชันแอปและระบบ
+ความคิดเห็นที่คุณส่งเอง: ข้อความที่เขียน รูปที่แนบ ชื่อและอีเมลสำหรับตอบกลับ (เฉพาะเมื่อกรอก) เวอร์ชันแอปและระบบ ประเภทอุปกรณ์ และภาษา จะส่งเมื่อคุณแตะส่งเท่านั้น
+ของขวัญและคูปอง (เฉพาะเมื่อแอปมีฟีเจอร์นี้และคุณใช้): รหัสของขวัญหรือคูปอง และหมายเลขธุรกรรมของ App Store
+
+ในเวอร์ชันที่มีหน้า “ข้อมูลของฉันอยู่ที่ไหน” ในการตั้งค่าของแอป คุณหยุดการส่งบันทึกการใช้งานและบันทึกข้อผิดพลาดได้โดยปิด “ส่งข้อมูลเพื่อช่วยปรับปรุงแอป” ส่วนบันทึกการเปิดแอปจะยังคงส่งต่อไป
+หมายเลขสุ่มจะเปลี่ยนเมื่อติดตั้งแอปใหม่ หมายเลขนิรนามที่ Apple ใส่เมื่อบันทึกลง iCloud ก็จะถูกเก็บไว้ด้วย จึงเชื่อมโยงความคิดเห็นจากคนเดียวกันได้ แต่ไม่ทำให้ทราบชื่อหรือบัญชี Apple ของคุณ
+สิ่งที่คุณสร้างในแอปไม่รวมอยู่ในบันทึกที่ส่งโดยอัตโนมัติ ข้อมูลเหล่านี้ไม่ถูกใช้เพื่อการโฆษณาหรือการติดตาม และไม่ถูกขายหรือส่งต่อให้บริษัทอื่น
+บันทึกการเปิดแอป บันทึกการใช้งาน และบันทึกข้อผิดพลาดจะถูกลบเมื่อครบ 2 ปี
+ความคิดเห็นที่คุณส่งจะถูกเก็บไว้จนกว่าคุณจะขอให้ลบ หากต้องการให้ลบ โปรดแจ้งที่ช่องทางติดต่อในนโยบายนี้
+เว็บไซต์นี้นับจำนวนการเข้าชมโดยไม่ใช้คุกกี้ (GoatCounter) ลิงก์ที่มา ประเทศ และประเภทเบราว์เซอร์จะเห็นเป็นยอดรวมเท่านั้น และไม่มีการเก็บที่อยู่ IP
+
+1. ภาพรวม
+นโยบายนี้อธิบายว่า ห้องเกมแสงจันทร์ (ต่อไปนี้เรียกว่า “แอป”) จัดการข้อมูลของผู้ใช้อย่างไร แอปนี้เป็นชุดเกมปาร์ตี้ออฟไลน์ที่เชื่อมต่ออุปกรณ์ที่อยู่ใกล้กันโดยตรง และทำงานได้โดยไม่ต้องมีเซิร์ฟเวอร์หรือบัญชี
+
+2. ข้อมูลที่ไม่มีการเก็บรวบรวม
+แอปไม่เก็บรวบรวมข้อมูลใดๆ ที่สามารถระบุตัวบุคคลได้ เช่น ชื่อ รายชื่อติดต่อ อีเมล ตำแหน่งที่ตั้ง หรือตัวระบุสำหรับโฆษณา เนื่องจากไม่มีเซิร์ฟเวอร์สำหรับเกม ข้อมูลเกมจึงไม่ถูกส่งหรือจัดเก็บไว้ภายนอก สถิติการใช้งานแบบไม่ระบุตัวตนซึ่งไม่สามารถระบุตัวบุคคลได้จะถูกส่งตามที่ระบุไว้ในข้อ 5 และความคิดเห็นในข้อ 6 จะถูกส่งเฉพาะเมื่อผู้ใช้ส่งเองเท่านั้น
+
+3. ข้อมูลที่จัดเก็บไว้ในอุปกรณ์เท่านั้น
+เพื่อให้เล่นเกมได้อย่างราบรื่น ข้อมูลต่อไปนี้จะถูกจัดเก็บไว้ในอุปกรณ์ของผู้ใช้เท่านั้น โดยจะไม่ถูกส่งไปยังเซิร์ฟเวอร์ภายนอก และจะถูกลบไปพร้อมกันเมื่อลบแอป
+รายการ: วัตถุประสงค์: ที่จัดเก็บ
+ชื่อเล่น: ชื่อที่แสดงในห้องเกม: พื้นที่จัดเก็บภายในอุปกรณ์
+หมายเลขสุ่มสำหรับระบุอุปกรณ์ (UUID): ใช้เชื่อมต่อกลับในฐานะผู้เล่นคนเดิมเมื่อการเชื่อมต่อหลุด: พื้นที่จัดเก็บภายในอุปกรณ์
+
+ผู้ใช้เป็นผู้ใส่ชื่อเล่นเอง และชื่อเล่นจะแสดงเฉพาะบนอุปกรณ์ใกล้เคียงที่เข้าร่วมเกมเดียวกันระหว่างที่เล่นเท่านั้น หมายเลขระบุอุปกรณ์สร้างขึ้นแบบสุ่มและไม่สามารถใช้ระบุตัวบุคคลได้
+
+4. การใช้เครือข่ายเฉพาะที่ (การเชื่อมต่อกับอุปกรณ์ใกล้เคียง)
+แอปใช้สิทธิ์การเข้าถึงเครือข่ายเฉพาะที่เพื่อค้นหาอุปกรณ์ใกล้เคียงที่เล่นเกมเดียวกัน (ด้วยเทคโนโลยี MultipeerConnectivity ของ Apple) การเชื่อมต่อนี้เกิดขึ้นเฉพาะระหว่างอุปกรณ์ของผู้เล่นที่อยู่ใกล้กันเท่านั้น และรับส่งเฉพาะข้อมูลที่จำเป็นต่อการเล่นเกม (ชื่อเล่น สถานะเกม ฯลฯ) ข้อมูลเกมจะไม่ถูกส่งออกไปภายนอกผ่านอินเทอร์เน็ต
+
+5. สถิติการใช้งานแบบไม่ระบุตัวตน
+เพื่อให้ทราบว่ามีผู้ใช้แอปกี่คนและเพื่อแก้ไขข้อผิดพลาด ห้องเกมแสงจันทร์ จะส่งสถิติแบบไม่ระบุตัวตนต่อไปนี้ไปยัง iCloud (CloudKit) ของ Apple โดยมีเพียงผู้พัฒนาเท่านั้นที่ดูได้
+ID แบบสุ่มที่สร้างขึ้นตอนติดตั้ง (ไม่เชื่อมโยงกับตัวผู้ใช้ Apple ID อุปกรณ์ หรือแอปอื่น และจะเปลี่ยนไปเมื่อติดตั้งใหม่)
+เวอร์ชันแอป เวอร์ชัน iOS และการตั้งค่าภูมิภาคและภาษา
+จำนวนครั้งที่เปิดแอปและวันที่เปิดแอป วันที่ติดตั้ง และจำนวนวันนับตั้งแต่ติดตั้ง
+รายงานข้อผิดพลาดเมื่อแอปค้างหรือถูกบังคับปิด (เวอร์ชันแอป เวอร์ชัน iOS รุ่นอุปกรณ์ และข้อมูลทางเทคนิคของข้อผิดพลาด)
+
+ไม่มีชื่อ รายชื่อติดต่อ ตำแหน่งที่ตั้ง ชื่อเล่น หรือเนื้อหาในเกมรวมอยู่ด้วย และจะส่งเฉพาะเมื่อลงชื่อเข้า iCloud ไว้เท่านั้น
+
+6. การส่งความคิดเห็น
+เมื่อผู้ใช้ส่งความคิดเห็นเองที่ การตั้งค่า (รูปเฟือง) > ช่วยเหลือ ข้อมูลต่อไปนี้จะถูกส่งถึงผู้พัฒนาผ่านฐานข้อมูลสาธารณะของ iCloud (CloudKit) ของ Apple หากผู้ใช้ไม่แตะส่ง จะไม่มีข้อมูลใดถูกส่งออกไป
+รายการ: หมายเหตุ
+ประเภทและเนื้อหาของความคิดเห็น: ผู้ใช้เขียนเอง
+ชื่อ และอีเมลสำหรับตอบกลับ: ไม่บังคับ · ใช้เพื่อตอบกลับเท่านั้น
+ภาพหน้าจอที่แนบ: เฉพาะเมื่อผู้ใช้เลือกแนบ
+เวอร์ชันแอป รุ่นอุปกรณ์และเวอร์ชันระบบปฏิบัติการ การตั้งค่าภาษาและภูมิภาค: ส่งไปพร้อมกันโดยอัตโนมัติเพื่อใช้จำลองปัญหา
+
+ความคิดเห็นจะใช้เพื่อตอบคำถามและปรับปรุงแอปเท่านั้น หากต้องการให้ลบความคิดเห็นที่ส่งไปแล้ว โปรดแจ้งทางอีเมลด้านล่าง
+
+7. การเปิดเผยข้อมูลแก่บุคคลที่สามและบริการภายนอก
+แอปไม่ใช้บริการของบุคคลที่สามใดๆ เช่น เครือข่ายโฆษณา SDK วิเคราะห์ข้อมูลภายนอก หรือการเข้าสู่ระบบผ่านโซเชียลมีเดีย และไม่เปิดเผยหรือขายข้อมูลของผู้ใช้ให้แก่บุคคลที่สาม สำหรับสถิติแบบไม่ระบุตัวตนและการจัดเก็บความคิดเห็น แอปใช้เพียง iCloud (CloudKit) ของ Apple เท่านั้น
+
+8. ข้อมูลส่วนบุคคลของเด็ก
+เนื่องจากแอปไม่เก็บรวบรวมข้อมูลส่วนบุคคล จึงใช้งานได้อย่างปลอดภัยไม่ว่าผู้ใช้จะมีอายุเท่าใด ขอให้ผู้ปกครองช่วยแนะนำบุตรหลานไม่ให้เขียนข้อมูลส่วนบุคคลลงในความคิดเห็น
+
+9. การเปลี่ยนแปลงนโยบาย
+นโยบายนี้อาจมีการแก้ไขตามกฎหมายที่เกี่ยวข้องหรือการเปลี่ยนแปลงฟีเจอร์ของแอป เมื่อมีการเปลี่ยนแปลง เราจะประกาศเนื้อหาที่ปรับปรุงแล้วและวันที่มีผลบังคับใช้ไว้ในหน้านี้
+
+10. ติดต่อ
+หากมีคำถามเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ โปรดติดต่อ
+อีเมล: leeo@kakao.com
+
 ## vi
 
 ### 이름
@@ -881,6 +1791,76 @@ https://m1zz.github.io/MoonlitOrder/vi/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/vi/
+
+### 개인정보처리방침 본문
+
+Chính sách quyền riêng tư
+Phòng Game Ánh Trăng · Cập nhật lần cuối: ngày 16 tháng 10 năm 2026
+Tóm tắt: Phòng Game Ánh Trăng không có đăng ký tài khoản, đăng nhập, quảng cáo hay theo dõi, và mọi trò chơi đều diễn ra trực tiếp giữa các thiết bị mà không cần Internet. Ứng dụng gửi cho nhà phát triển số liệu sử dụng ẩn danh và báo cáo lỗi, chẳng hạn ứng dụng đang được dùng trên bao nhiêu thiết bị; ngoài ra, nội dung chỉ được chuyển đến nhà phát triển khi bạn tự gửi phản hồi trong ứng dụng.
+
+Thông tin được gửi đến nhà phát triển
+Để biết có bao nhiêu người dùng ứng dụng và để sửa lỗi, ứng dụng gửi các thông tin dưới đây đến bộ nhớ Apple iCloud (CloudKit) của nhà phát triển. Thông tin chỉ được gửi khi thiết bị đã đăng nhập iCloud và chỉ nhà phát triển đọc.
+Lượt mở ứng dụng (mỗi ngày một lần): thời điểm mở ứng dụng, phiên bản ứng dụng, loại thiết bị và một số ngẫu nhiên được tạo khi cài đặt
+Dữ liệu sử dụng: ngày cài đặt, số lần mở ứng dụng, những tính năng và màn hình đã dùng (kể cả màn hình mua) và số lần dùng, phiên bản hệ điều hành, cài đặt ngôn ngữ và khu vực
+Dữ liệu lỗi: thông tin kỹ thuật khi ứng dụng bị treo hoặc thoát đột ngột, loại thiết bị, phiên bản ứng dụng và hệ điều hành
+Góp ý bạn tự gửi: nội dung bạn viết, ảnh đính kèm, tên và email để phản hồi (chỉ khi bạn nhập), phiên bản ứng dụng và hệ điều hành, loại thiết bị và ngôn ngữ. Chỉ được gửi khi bạn chạm Gửi.
+Quà tặng và phiếu giảm giá (chỉ khi ứng dụng có tính năng này và bạn sử dụng): mã quà tặng hoặc phiếu giảm giá và số giao dịch App Store
+
+Ở các phiên bản có màn hình “Dữ liệu của tôi ở đâu” trong phần cài đặt của ứng dụng, bạn có thể dừng gửi dữ liệu sử dụng và dữ liệu lỗi bằng cách tắt “Gửi dữ liệu để cải thiện app”. Lượt mở ứng dụng vẫn được gửi.
+Số ngẫu nhiên thay đổi khi bạn cài lại ứng dụng. Một mã số ẩn danh do Apple gắn khi lưu vào iCloud cũng được giữ lại, nhờ đó có thể nối các góp ý của cùng một người, nhưng không cho biết tên hay Tài khoản Apple của bạn.
+Những gì bạn tạo trong ứng dụng không nằm trong dữ liệu được gửi tự động. Thông tin này không dùng cho quảng cáo hay theo dõi, cũng không được bán hoặc chuyển cho công ty khác.
+Lượt mở ứng dụng, dữ liệu sử dụng và dữ liệu lỗi sẽ bị xóa sau 2 năm.
+Góp ý bạn gửi được giữ cho đến khi bạn yêu cầu xóa. Để xóa, hãy viết cho địa chỉ liên hệ trong chính sách này.
+Trang web này đếm lượt truy cập mà không dùng cookie (GoatCounter). Liên kết dẫn đến, quốc gia và loại trình duyệt chỉ được xem dưới dạng tổng số, và địa chỉ IP không được lưu.
+
+1. Giới thiệu
+Chính sách này giải thích cách Phòng Game Ánh Trăng (sau đây gọi là “ứng dụng”) xử lý thông tin của bạn. Ứng dụng là bộ trò chơi tiệc offline kết nối trực tiếp các thiết bị ở gần nhau và hoạt động mà không cần máy chủ hay tài khoản riêng.
+
+2. Thông tin chúng tôi không thu thập
+Ứng dụng không thu thập bất kỳ thông tin nào có thể nhận dạng cá nhân, như họ tên, thông tin liên hệ, email, vị trí hay mã nhận dạng quảng cáo. Vì không có máy chủ trò chơi, dữ liệu trò chơi không bị gửi ra ngoài hay lưu trữ ở nơi khác. Số liệu sử dụng ẩn danh, không thể dùng để nhận ra bạn, được gửi như mô tả ở mục 5; phản hồi ở mục 6 chỉ được gửi khi bạn tự gửi.
+
+3. Thông tin chỉ lưu trên thiết bị
+Để trò chơi diễn ra suôn sẻ, các thông tin dưới đây chỉ được lưu trên thiết bị của bạn. Chúng không được gửi đến máy chủ bên ngoài và sẽ bị xóa cùng lúc khi bạn xóa ứng dụng.
+Mục: Mục đích: Nơi lưu
+Biệt danh: Tên hiển thị trong phòng chơi: Bộ nhớ cục bộ của thiết bị
+Mã ngẫu nhiên để nhận diện thiết bị (UUID): Để kết nối lại với tư cách cùng một người chơi khi bị mất kết nối: Bộ nhớ cục bộ của thiết bị
+
+Biệt danh do bạn tự nhập và chỉ hiển thị trên các thiết bị gần đó đang tham gia cùng ván chơi, trong lúc chơi. Mã nhận diện thiết bị được tạo ngẫu nhiên nên không thể dùng để xác định danh tính của bạn.
+
+4. Sử dụng mạng cục bộ (kết nối với thiết bị xung quanh)
+Ứng dụng dùng quyền truy cập mạng cục bộ để tìm các thiết bị xung quanh đang chơi cùng ván (sử dụng công nghệ Apple MultipeerConnectivity). Kết nối này chỉ diễn ra giữa thiết bị của những người chơi ở gần nhau, và chỉ trao đổi dữ liệu cần cho trò chơi (biệt danh, trạng thái ván chơi, v.v.). Dữ liệu trò chơi không được gửi ra ngoài qua Internet.
+
+5. Số liệu sử dụng ẩn danh
+Để biết có bao nhiêu người dùng ứng dụng và để sửa lỗi, Phòng Game Ánh Trăng gửi các số liệu ẩn danh dưới đây lên iCloud (CloudKit) của Apple. Chỉ nhà phát triển mới xem được.
+Một ID ngẫu nhiên được tạo khi cài đặt (không liên kết với bạn, Apple ID, thiết bị hay ứng dụng khác; ID sẽ thay đổi nếu bạn cài lại)
+Phiên bản ứng dụng, phiên bản iOS, cài đặt vùng và ngôn ngữ
+Số lần mở ứng dụng và những ngày bạn mở ứng dụng, ngày cài đặt và số ngày kể từ khi cài đặt
+Báo cáo lỗi khi ứng dụng bị treo hoặc bị buộc đóng (phiên bản ứng dụng, phiên bản iOS, loại thiết bị, thông tin kỹ thuật về lỗi)
+
+Số liệu này không bao gồm họ tên, thông tin liên hệ, vị trí, biệt danh hay nội dung trò chơi. Số liệu chỉ được gửi khi bạn đã đăng nhập iCloud.
+
+6. Gửi phản hồi
+Khi bạn tự gửi phản hồi trong Cài đặt (biểu tượng bánh răng) > Hỗ trợ, các thông tin dưới đây sẽ được chuyển đến nhà phát triển qua cơ sở dữ liệu công khai của iCloud (CloudKit) của Apple. Nếu bạn không nhấn gửi, sẽ không có gì được gửi đi.
+Mục: Ghi chú
+Loại và nội dung phản hồi: Do bạn tự viết
+Tên, email để nhận phản hồi: Không bắt buộc · chỉ dùng khi trả lời bạn
+Ảnh chụp màn hình đính kèm: Chỉ khi bạn chọn đính kèm
+Phiên bản ứng dụng, loại thiết bị, phiên bản hệ điều hành, cài đặt ngôn ngữ và vùng: Tự động gửi kèm để tái hiện sự cố
+
+Phản hồi chỉ được dùng để trả lời câu hỏi của bạn và cải thiện ứng dụng. Nếu muốn xóa phản hồi đã gửi, hãy báo cho chúng tôi qua email bên dưới.
+
+7. Chia sẻ với bên thứ ba và dịch vụ bên ngoài
+Ứng dụng không dùng bất kỳ dịch vụ bên thứ ba nào như mạng quảng cáo, SDK phân tích bên ngoài hay đăng nhập bằng mạng xã hội, và không cung cấp hay bán thông tin của bạn cho bên thứ ba. Chỉ iCloud (CloudKit) của Apple được dùng để lưu số liệu ẩn danh và phản hồi.
+
+8. Quyền riêng tư của trẻ em
+Vì ứng dụng không thu thập thông tin cá nhân, người dùng ở mọi lứa tuổi đều có thể sử dụng an toàn. Phụ huynh vui lòng hướng dẫn trẻ không ghi thông tin cá nhân vào phản hồi.
+
+9. Thay đổi chính sách
+Chính sách này có thể được sửa đổi khi luật liên quan hoặc tính năng của ứng dụng thay đổi. Khi có thay đổi, nội dung cập nhật và ngày có hiệu lực sẽ được đăng trên trang này.
+
+10. Liên hệ
+Nếu có câu hỏi về chính sách quyền riêng tư này, vui lòng liên hệ với chúng tôi.
+Email: leeo@kakao.com
 
 ## cs
 
@@ -945,6 +1925,76 @@ https://m1zz.github.io/MoonlitOrder/cs/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/cs/
 
+### 개인정보처리방침 본문
+
+Zásady ochrany osobních údajů
+Měsíční herna · Poslední aktualizace: 16. října 2026
+Shrnutí: Měsíční herna nemá registraci, přihlašování, reklamy ani sledování a všechny hry probíhají přímo mezi zařízeními bez internetu. Vývojáři posílá anonymní statistiky používání a hlášení chyb (například na kolika zařízeních se aplikace používá); kromě toho se vývojáři dostane obsah jen tehdy, když mu sami pošlete zpětnou vazbu z aplikace.
+
+Co se odesílá vývojáři
+Abychom věděli, kolik lidí aplikaci používá, a mohli opravovat chyby, odesílá aplikace níže uvedené informace do úložiště Apple iCloud (CloudKit) vývojáře. Odesílají se jen tehdy, když je zařízení přihlášené k iCloudu, a čte je pouze vývojář.
+Otevření aplikace (jednou denně): čas otevření, verze aplikace, typ zařízení a náhodné číslo vytvořené při instalaci
+Záznamy o používání: datum instalace, počet otevření, které funkce a obrazovky (včetně nákupní) byly použity a kolikrát, verze systému a nastavení jazyka a oblasti
+Záznamy o chybách: technické údaje při zamrznutí nebo pádu aplikace, typ zařízení, verze aplikace a systému
+Zpětná vazba, kterou pošlete: váš text, přiložené fotky, jméno a e-mail pro odpověď (jen pokud je vyplníte), verze aplikace a systému, typ zařízení a jazyk. Odesílá se, jen když klepnete na Odeslat.
+Dárky a kupony (jen pokud je aplikace nabízí a použijete je): kód dárku nebo kuponu a číslo transakce App Store
+
+Ve verzích, které mají v nastavení aplikace obrazovku „Kde jsou moje data“, můžete záznamy o používání a chybách zastavit vypnutím volby „Posílat data pro vylepšení aplikace“. Otevření aplikace se odesílá i nadále.
+Náhodné číslo se po přeinstalování aplikace změní. Uchovává se také anonymní číslo, které Apple připojuje při ukládání do iCloudu; umožňuje propojit zpětnou vazbu od téže osoby, ale neprozradí vaše jméno ani účet Apple.
+To, co v aplikaci vytvoříte, není součástí automaticky odesílaných záznamů. Tyto informace se nepoužívají k reklamě ani sledování a neprodávají se ani nepředávají jiným společnostem.
+Záznamy o otevření aplikace, o používání a o chybách se po 2 letech mažou.
+Odeslaná zpětná vazba se uchovává, dokud nepožádáte o její smazání. Napište na kontakt uvedený v těchto zásadách.
+Tento web počítá návštěvy bez souborů cookie (GoatCounter). Odkaz, ze kterého jste přišli, zemi a typ prohlížeče vidíme jen jako souhrnné počty a IP adresy se neukládají.
+
+1. Úvod
+Tyto zásady popisují, jak Měsíční herna (dále jen „aplikace“) zachází s vašimi údaji. Aplikace je sbírka offline párty her, které propojují blízká zařízení přímo mezi sebou, a funguje bez vlastního serveru i bez účtu.
+
+2. Údaje, které neshromažďujeme
+Aplikace neshromažďuje žádné údaje, podle kterých by bylo možné identifikovat konkrétní osobu, jako je jméno, kontaktní údaje, e-mail, poloha nebo reklamní identifikátor. Protože žádný herní server neexistuje, herní data se nikam neodesílají ani neukládají. Anonymní statistiky používání, ze kterých vás nelze poznat, se odesílají tak, jak popisuje bod 5; zpětná vazba podle bodu 6 se odesílá jen tehdy, když ji sami pošlete.
+
+3. Údaje uložené pouze v zařízení
+Pro hladký průběh hry se následující údaje ukládají pouze ve vašem zařízení. Neodesílají se na žádný externí server a po smazání aplikace se smažou spolu s ní.
+Položka: Účel: Místo uložení
+Přezdívka: Jméno zobrazené v herní místnosti: Místní úložiště zařízení
+Náhodné číslo k rozpoznání zařízení (UUID): Opětovné připojení jako tentýž hráč po přerušení spojení: Místní úložiště zařízení
+
+Přezdívku zadáváte sami a během hry se zobrazuje jen na zařízeních v okolí, která se účastní stejné hry. Číslo k rozpoznání zařízení se generuje náhodně, takže podle něj nelze určit konkrétní osobu.
+
+4. Používání místní sítě (propojení se zařízeními v okolí)
+Aplikace používá oprávnění k přístupu k místní síti, aby našla zařízení v okolí, která hrají stejnou hru (pomocí technologie Apple MultipeerConnectivity). Toto spojení probíhá výhradně mezi zařízeními hráčů v blízkosti a vyměňují se při něm jen data potřebná pro hru (přezdívka, stav hry apod.). Herní data se přes internet nikam neodesílají.
+
+5. Anonymní statistiky používání
+Abychom věděli, kolik lidí aplikaci používá, a mohli opravovat chyby, posílá Měsíční herna následující anonymní statistiky do služby iCloud (CloudKit) od Applu. Vidí je pouze vývojář.
+Náhodné ID vytvořené při instalaci (není propojené s vámi, Apple ID, zařízením ani jinými aplikacemi; po přeinstalaci se změní)
+Verze aplikace, verze iOS, nastavení oblasti a jazyka
+Počet spuštění aplikace a dny, kdy byla spuštěna, datum instalace a počet dní od instalace
+Hlášení chyb při zamrznutí nebo nuceném ukončení aplikace (verze aplikace, verze iOS, typ zařízení, technické údaje o chybě)
+
+Neobsahují jméno, kontaktní údaje, polohu, přezdívku ani obsah her. Odesílají se jen tehdy, když jste přihlášeni k iCloudu.
+
+6. Odesílání zpětné vazby
+Když sami odešlete zpětnou vazbu v Nastavení (ozubené kolečko) > Podpora, následující údaje se doručí vývojáři prostřednictvím veřejné databáze služby iCloud (CloudKit) od Applu. Dokud neklepnete na odeslání, neodešle se nic.
+Položka: Poznámka
+Typ a obsah zpětné vazby: Píšete sami
+Jméno, e-mail pro odpověď: Nepovinné · použije se jen k odpovědi
+Přiložený snímek obrazovky: Jen pokud ho vyberete
+Verze aplikace, typ zařízení a verze systému, nastavení jazyka a oblasti: Odesílá se automaticky, aby bylo možné problém zopakovat
+
+Zpětnou vazbu používáme jen k odpovědím na dotazy a ke zlepšování aplikace. Pokud chcete odeslanou zpětnou vazbu smazat, dejte nám vědět na e-mail níže.
+
+7. Poskytování třetím stranám a externí služby
+Aplikace nepoužívá žádné služby třetích stran, jako jsou reklamní sítě, externí analytické SDK nebo přihlášení přes sociální sítě, a vaše údaje třetím stranám neposkytuje ani neprodává. K ukládání anonymních statistik a zpětné vazby slouží pouze iCloud (CloudKit) od Applu.
+
+8. Osobní údaje dětí
+Aplikace neshromažďuje osobní údaje, a proto ji mohou bezpečně používat lidé jakéhokoli věku. Rodiče, prosím veďte děti k tomu, aby do zpětné vazby nepsaly osobní údaje.
+
+9. Změny zásad
+Tyto zásady se mohou změnit v souvislosti s příslušnými právními předpisy nebo změnami funkcí aplikace. Při změně zveřejníme na této stránce aktualizované znění a datum účinnosti.
+
+10. Kontakt
+S dotazy k těmto zásadám ochrany osobních údajů se na nás obraťte zde.
+E-mail: leeo@kakao.com
+
 ## da
 
 ### 이름
@@ -1007,6 +2057,76 @@ https://m1zz.github.io/MoonlitOrder/da/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/da/
+
+### 개인정보처리방침 본문
+
+Privatlivspolitik
+Månearkaden · Senest opdateret 16. oktober 2026
+Kort fortalt: Månearkaden har ingen oprettelse, login, reklamer eller sporing, og alle spil foregår direkte mellem enhederne uden internet. Anonym brugsstatistik og fejlrapporter – fx hvor mange enheder appen bruges på – sendes til udvikleren; ud over det når indhold kun frem til udvikleren, når du selv sender feedback fra appen.
+
+Hvad der sendes til udvikleren
+For at vide, hvor mange der bruger appen, og for at rette fejl sender appen oplysningerne nedenfor til udviklerens Apple iCloud-lager (CloudKit). De sendes kun, når enheden er logget ind på iCloud, og kun udvikleren læser dem.
+Åbning af appen (én gang om dagen): tidspunktet, appens version, enhedstypen og et tilfældigt nummer, der oprettes ved installationen
+Brugsdata: installationsdato, hvor mange gange appen er åbnet, hvilke funktioner og skærme (også købsskærmen) der er brugt og hvor ofte, systemversion samt sprog- og områdeindstillinger
+Fejldata: tekniske oplysninger, når appen fryser eller lukker ned, enhedstypen samt appens og systemets version
+Feedback, du sender: det, du skriver, vedhæftede fotos, navn og e-mail til svar (kun hvis du angiver dem), appens og systemets version, enhedstype og sprog. Den sendes kun, når du trykker på Send.
+Gaver og kuponer (kun hvis appen har dem, og du bruger dem): gave- eller kuponkoden og transaktionsnummeret fra App Store
+
+I versioner med skærmen “Hvor mine data er” i appens indstillinger kan du stoppe brugs- og fejldata ved at slå “Send data til at forbedre appen” fra. Åbning af appen sendes stadig.
+Det tilfældige nummer skifter, hvis du geninstallerer appen. Et anonymt nummer, som Apple tilføjer, når noget gemmes i iCloud, bevares også. Det gør det muligt at følge feedback fra samme person, men afslører ikke dit navn eller din Apple-konto.
+Det, du laver i appen, er ikke en del af de data, der sendes automatisk. Oplysningerne bruges ikke til reklamer eller sporing og sælges eller videregives ikke til andre virksomheder.
+Åbninger af appen, brugsdata og fejldata slettes efter 2 år.
+Feedback, du sender, gemmes, indtil du beder om at få det slettet. Skriv til kontakten i denne politik for at få det slettet.
+Dette websted tæller besøg uden cookies (GoatCounter). Henvisende link, land og browsertype vises kun som samlede tal, og IP-adresser gemmes ikke.
+
+1. Oversigt
+Denne politik forklarer, hvordan Månearkaden (herefter “appen”) behandler dine oplysninger. Appen er en samling offline festspil, der forbinder enheder i nærheden direkte med hinanden, og den fungerer uden egen server eller konto.
+
+2. Oplysninger, vi ikke indsamler
+Appen indsamler ingen oplysninger, der kan identificere dig personligt, såsom navn, kontaktoplysninger, e-mail, placering eller reklame-id. Da der ikke findes nogen spilserver, bliver spildata hverken sendt ud eller gemt eksternt. Anonym brugsstatistik, som ikke kan føres tilbage til dig, sendes som beskrevet i punkt 5, og feedback i punkt 6 sendes kun, når du selv sender den.
+
+3. Oplysninger, der kun gemmes på enheden
+For at spillet kan køre problemfrit, gemmes nedenstående oplysninger kun på din enhed. De sendes ikke til nogen ekstern server og slettes, når du sletter appen.
+Oplysning: Formål: Opbevaring
+Kaldenavn: Navnet, der vises i spillerummet: Lokalt lager på enheden
+Tilfældigt nummer til genkendelse af enheden (UUID): Så du kan komme tilbage som samme spiller, hvis forbindelsen afbrydes: Lokalt lager på enheden
+
+Kaldenavnet indtaster du selv, og det vises kun under spillet på enheder i nærheden, der deltager i samme spil. Nummeret til genkendelse af enheden dannes tilfældigt og kan ikke bruges til at identificere dig.
+
+4. Brug af lokalt netværk (forbindelse til enheder i nærheden)
+Appen bruger adgang til lokalt netværk til at finde enheder i nærheden, der spiller samme spil (via Apples MultipeerConnectivity-teknologi). Forbindelsen foregår udelukkende mellem deltagernes enheder i nærheden, og der udveksles kun de data, spillet kræver (kaldenavn, spillets status osv.). Spildata sendes ikke ud via internettet.
+
+5. Anonym brugsstatistik
+For at vide, hvor mange der bruger appen, og for at kunne rette fejl sender Månearkaden nedenstående anonyme statistik til Apples iCloud (CloudKit). Kun udvikleren kan se den.
+Et tilfældigt id, der oprettes ved installation (ikke knyttet til dig, dit Apple-id, din enhed eller andre apps; det skifter, hvis du geninstallerer)
+Appversion, iOS-version, indstillinger for område og sprog
+Hvor mange gange appen er åbnet og på hvilke dage, installationsdato og antal dage siden installation
+Fejlrapporter, når appen fryser eller lukkes ned (appversion, iOS-version, enhedstype, tekniske oplysninger om fejlen)
+
+Navn, kontaktoplysninger, placering, kaldenavn og spilindhold er ikke med. Statistikken sendes kun, når du er logget ind på iCloud.
+
+6. Send feedback
+Når du selv sender feedback under Indstillinger (tandhjulet) > Support, når nedenstående oplysninger frem til udvikleren via den offentlige database i Apples iCloud (CloudKit). Trykker du ikke på send, sendes der intet.
+Oplysning: Bemærkning
+Type og indhold af feedback: Skrives af dig
+Navn, e-mail til svar: Valgfrit · bruges kun til at svare dig
+Vedhæftet skærmbillede: Kun hvis du selv vælger det
+Appversion, enhedstype og systemversion, indstillinger for sprog og område: Sendes automatisk med, så problemet kan genskabes
+
+Feedback bruges kun til at besvare henvendelser og forbedre appen. Vil du have slettet feedback, du har sendt, så skriv til os på e-mailen nedenfor.
+
+7. Videregivelse til tredjeparter og eksterne tjenester
+Appen bruger ingen tredjepartstjenester som reklamenetværk, eksterne analyse-SDK’er eller login via sociale medier, og dine oplysninger bliver hverken videregivet eller solgt til tredjeparter. Til anonym statistik og opbevaring af feedback bruges kun Apples iCloud (CloudKit).
+
+8. Børns personoplysninger
+Da appen ikke indsamler personoplysninger, kan den bruges trygt uanset alder. Forældre bedes vejlede børn i ikke at skrive personoplysninger i deres feedback.
+
+9. Ændringer af politikken
+Denne politik kan blive ændret som følge af gældende lovgivning eller ændringer i appens funktioner. Ved ændringer offentliggør vi den opdaterede tekst og ikrafttrædelsesdatoen på denne side.
+
+10. Kontakt
+Har du spørgsmål til denne privatlivspolitik, er du velkommen til at kontakte os.
+E-mail: leeo@kakao.com
 
 ## el
 
@@ -1071,6 +2191,76 @@ https://m1zz.github.io/MoonlitOrder/el/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/el/
 
+### 개인정보처리방침 본문
+
+Πολιτική απορρήτου
+Φεγγαρένιο Παιχνιδάδικο · Τελευταία ενημέρωση: 16 Οκτωβρίου 2026
+Σε συντομία: Το Φεγγαρένιο Παιχνιδάδικο δεν έχει εγγραφή, σύνδεση σε λογαριασμό, διαφημίσεις ή παρακολούθηση, και όλα τα παιχνίδια γίνονται απευθείας μεταξύ των συσκευών χωρίς internet. Στον προγραμματιστή αποστέλλονται ανώνυμα στατιστικά χρήσης και αναφορές σφαλμάτων, όπως σε πόσες συσκευές χρησιμοποιείται η εφαρμογή· πέρα από αυτά, περιεχόμενο φτάνει στον προγραμματιστή μόνο όταν στέλνετε εσείς σχόλια από την εφαρμογή.
+
+Τι αποστέλλεται στον προγραμματιστή
+Για να γνωρίζουμε πόσοι χρησιμοποιούν την εφαρμογή και να διορθώνουμε σφάλματα, η εφαρμογή στέλνει τις παρακάτω πληροφορίες στον χώρο Apple iCloud (CloudKit) του προγραμματιστή. Αποστέλλονται μόνο όταν η συσκευή είναι συνδεδεμένη στο iCloud και τις διαβάζει μόνο ο προγραμματιστής.
+Άνοιγμα της εφαρμογής (μία φορά την ημέρα): η ώρα που ανοίξατε την εφαρμογή, η έκδοσή της, ο τύπος συσκευής και ένας τυχαίος αριθμός που δημιουργείται κατά την εγκατάσταση
+Στοιχεία χρήσης: ημερομηνία εγκατάστασης, πόσες φορές ανοίχτηκε η εφαρμογή, ποιες λειτουργίες και οθόνες (και η οθόνη αγοράς) χρησιμοποιήθηκαν και πόσες φορές, έκδοση συστήματος, ρυθμίσεις γλώσσας και περιοχής
+Στοιχεία σφαλμάτων: τεχνικές πληροφορίες όταν η εφαρμογή παγώνει ή κλείνει απότομα, τύπος συσκευής, εκδόσεις εφαρμογής και συστήματος
+Σχόλια που στέλνετε εσείς: το κείμενό σας, οι φωτογραφίες που επισυνάπτετε, όνομα και email για απάντηση (μόνο αν τα συμπληρώσετε), εκδόσεις εφαρμογής και συστήματος, τύπος συσκευής και γλώσσα. Αποστέλλονται μόνο όταν πατήσετε Αποστολή.
+Δώρα και κουπόνια (μόνο αν τα προσφέρει η εφαρμογή και τα χρησιμοποιήσετε): ο κωδικός του δώρου ή του κουπονιού και ο αριθμός συναλλαγής του App Store
+
+Στις εκδόσεις που έχουν την οθόνη «Πού είναι τα δεδομένα μου» στις ρυθμίσεις της εφαρμογής, μπορείτε να σταματήσετε τα στοιχεία χρήσης και σφαλμάτων απενεργοποιώντας το «Αποστολή δεδομένων για βελτίωση». Το άνοιγμα της εφαρμογής συνεχίζει να αποστέλλεται.
+Ο τυχαίος αριθμός αλλάζει αν εγκαταστήσετε ξανά την εφαρμογή. Διατηρείται επίσης ένας ανώνυμος αριθμός που προσθέτει η Apple κατά την αποθήκευση στο iCloud· επιτρέπει τη σύνδεση σχολίων του ίδιου ατόμου, αλλά δεν αποκαλύπτει το όνομα ή τον λογαριασμό Apple σας.
+Όσα δημιουργείτε στην εφαρμογή δεν περιλαμβάνονται στα στοιχεία που αποστέλλονται αυτόματα. Οι πληροφορίες αυτές δεν χρησιμοποιούνται για διαφήμιση ή παρακολούθηση και δεν πωλούνται ούτε δίνονται σε άλλες εταιρείες.
+Οι εγγραφές ανοίγματος, χρήσης και σφαλμάτων διαγράφονται μετά από 2 χρόνια.
+Τα σχόλια που στέλνετε διατηρούνται μέχρι να ζητήσετε τη διαγραφή τους. Για να διαγραφούν, γράψτε στα στοιχεία επικοινωνίας αυτής της πολιτικής.
+Αυτός ο ιστότοπος μετρά τις επισκέψεις χωρίς cookies (GoatCounter). Ο σύνδεσμος προέλευσης, η χώρα και ο τύπος προγράμματος περιήγησης φαίνονται μόνο ως σύνολα και οι διευθύνσεις IP δεν αποθηκεύονται.
+
+1. Επισκόπηση
+Η παρούσα πολιτική εξηγεί πώς το Φεγγαρένιο Παιχνιδάδικο (εφεξής «η εφαρμογή») χειρίζεται τις πληροφορίες σας. Η εφαρμογή είναι μια συλλογή από offline παιχνίδια για πάρτι που συνδέει απευθείας τις κοντινές συσκευές και λειτουργεί χωρίς δικό της διακομιστή ή λογαριασμό.
+
+2. Πληροφορίες που δεν συλλέγουμε
+Η εφαρμογή δεν συλλέγει καμία πληροφορία που μπορεί να σας ταυτοποιήσει, όπως όνομα, στοιχεία επικοινωνίας, email, τοποθεσία ή αναγνωριστικό διαφημίσεων. Επειδή δεν υπάρχει διακομιστής παιχνιδιού, τα δεδομένα του παιχνιδιού δεν αποστέλλονται ούτε αποθηκεύονται εξωτερικά. Τα ανώνυμα στατιστικά χρήσης, από τα οποία δεν μπορείτε να αναγνωριστείτε, αποστέλλονται όπως περιγράφεται στην ενότητα 5, και τα σχόλια της ενότητας 6 αποστέλλονται μόνο όταν τα στείλετε εσείς.
+
+3. Πληροφορίες που αποθηκεύονται μόνο στη συσκευή
+Για την ομαλή διεξαγωγή του παιχνιδιού, οι παρακάτω πληροφορίες αποθηκεύονται μόνο στη συσκευή σας. Δεν αποστέλλονται σε εξωτερικό διακομιστή και διαγράφονται μαζί με την εφαρμογή.
+Στοιχείο: Σκοπός: Θέση αποθήκευσης
+Ψευδώνυμο: Το όνομα που εμφανίζεται στο δωμάτιο του παιχνιδιού: Τοπικός χώρος αποθήκευσης της συσκευής
+Τυχαίος αριθμός αναγνώρισης συσκευής (UUID): Για επανασύνδεση ως ο ίδιος παίκτης όταν διακοπεί η σύνδεση: Τοπικός χώρος αποθήκευσης της συσκευής
+
+Το ψευδώνυμο το πληκτρολογείτε εσείς και εμφανίζεται, κατά τη διάρκεια του παιχνιδιού, μόνο στις κοντινές συσκευές που συμμετέχουν στο ίδιο παιχνίδι. Ο αριθμός αναγνώρισης συσκευής δημιουργείται τυχαία και δεν μπορεί να σας ταυτοποιήσει.
+
+4. Χρήση τοπικού δικτύου (σύνδεση με κοντινές συσκευές)
+Η εφαρμογή χρησιμοποιεί την άδεια πρόσβασης στο τοπικό δίκτυο για να βρει τις κοντινές συσκευές που παίζουν το ίδιο παιχνίδι (με την τεχνολογία MultipeerConnectivity της Apple). Η σύνδεση γίνεται αποκλειστικά μεταξύ των συσκευών των παικτών που βρίσκονται κοντά και ανταλλάσσονται μόνο τα δεδομένα που χρειάζεται το παιχνίδι (ψευδώνυμο, κατάσταση παιχνιδιού κ.λπ.). Τα δεδομένα του παιχνιδιού δεν αποστέλλονται εξωτερικά μέσω internet.
+
+5. Ανώνυμα στατιστικά χρήσης
+Για να ξέρουμε πόσοι χρησιμοποιούν την εφαρμογή και για να διορθώνουμε σφάλματα, το Φεγγαρένιο Παιχνιδάδικο στέλνει τα παρακάτω ανώνυμα στατιστικά στο iCloud (CloudKit) της Apple. Τα βλέπει μόνο ο προγραμματιστής.
+Ένα τυχαίο ID που δημιουργείται κατά την εγκατάσταση (δεν συνδέεται με εσάς, το Apple ID σας, τη συσκευή ή άλλες εφαρμογές· αλλάζει αν επανεγκαταστήσετε την εφαρμογή)
+Έκδοση εφαρμογής, έκδοση iOS, ρυθμίσεις περιοχής και γλώσσας
+Πόσες φορές και ποιες ημέρες ανοίξατε την εφαρμογή, ημερομηνία εγκατάστασης και ημέρες από την εγκατάσταση
+Αναφορές σφαλμάτων όταν η εφαρμογή παγώνει ή τερματίζεται αναγκαστικά (έκδοση εφαρμογής, έκδοση iOS, τύπος συσκευής, τεχνικές πληροφορίες σφάλματος)
+
+Δεν περιλαμβάνονται όνομα, στοιχεία επικοινωνίας, τοποθεσία, ψευδώνυμο ή περιεχόμενο παιχνιδιού. Αποστέλλονται μόνο όταν είστε συνδεδεμένοι στο iCloud.
+
+6. Αποστολή σχολίων
+Όταν στέλνετε εσείς σχόλια από τις Ρυθμίσεις (γρανάζι) > Υποστήριξη, οι παρακάτω πληροφορίες φτάνουν στον προγραμματιστή μέσω της δημόσιας βάσης δεδομένων του iCloud (CloudKit) της Apple. Αν δεν πατήσετε αποστολή, δεν αποστέλλεται τίποτα.
+Στοιχείο: Σημείωση
+Είδος και περιεχόμενο σχολίων: Τα γράφετε εσείς
+Όνομα, email για απάντηση: Προαιρετικά · χρησιμοποιούνται μόνο για να σας απαντήσουμε
+Συνημμένο στιγμιότυπο οθόνης: Μόνο αν το επιλέξετε
+Έκδοση εφαρμογής, τύπος συσκευής και έκδοση λειτουργικού, ρυθμίσεις γλώσσας και περιοχής: Αποστέλλονται αυτόματα για την αναπαραγωγή του προβλήματος
+
+Τα σχόλια χρησιμοποιούνται μόνο για να απαντήσουμε σε ερωτήματα και να βελτιώσουμε την εφαρμογή. Αν θέλετε να διαγραφούν σχόλια που στείλατε, ενημερώστε μας στο παρακάτω email.
+
+7. Κοινοποίηση σε τρίτους και εξωτερικές υπηρεσίες
+Η εφαρμογή δεν χρησιμοποιεί καμία υπηρεσία τρίτων, όπως δίκτυα διαφημίσεων, εξωτερικά SDK ανάλυσης ή σύνδεση μέσω κοινωνικών δικτύων, και δεν παραχωρεί ούτε πουλά τις πληροφορίες σας σε τρίτους. Για τα ανώνυμα στατιστικά και την αποθήκευση των σχολίων χρησιμοποιείται μόνο το iCloud (CloudKit) της Apple.
+
+8. Προσωπικά δεδομένα παιδιών
+Επειδή η εφαρμογή δεν συλλέγει προσωπικά δεδομένα, μπορεί να χρησιμοποιηθεί με ασφάλεια σε κάθε ηλικία. Παρακαλούμε τους γονείς να καθοδηγούν τα παιδιά ώστε να μη γράφουν προσωπικά στοιχεία στα σχόλια.
+
+9. Αλλαγές της πολιτικής
+Η παρούσα πολιτική μπορεί να αναθεωρηθεί λόγω αλλαγών στη σχετική νομοθεσία ή στις λειτουργίες της εφαρμογής. Σε περίπτωση αλλαγής, θα δημοσιεύουμε σε αυτή τη σελίδα το ενημερωμένο κείμενο και την ημερομηνία ισχύος.
+
+10. Επικοινωνία
+Για ερωτήσεις σχετικά με την πολιτική απορρήτου, επικοινωνήστε μαζί μας.
+Email: leeo@kakao.com
+
 ## fi
 
 ### 이름
@@ -1133,6 +2323,76 @@ https://m1zz.github.io/MoonlitOrder/fi/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/fi/
+
+### 개인정보처리방침 본문
+
+Tietosuojakäytäntö
+Kuupeliareena · Päivitetty viimeksi 16.10.2026
+Lyhyesti: Kuupeliareena ei vaadi rekisteröitymistä tai kirjautumista, eikä siinä ole mainoksia tai seurantaa. Kaikki pelit pelataan suoraan laitteiden välillä ilman internetiä. Kehittäjälle lähetetään anonyymejä käyttötilastoja ja virheraportteja, kuten tieto siitä, kuinka monella laitteella sovellusta käytetään. Muuta sisältöä kehittäjä saa vain silloin, kun itse lähetät palautetta sovelluksesta.
+
+Mitä kehittäjälle lähetetään
+Jotta tiedetään, kuinka moni käyttää appia, ja jotta virheet voidaan korjata, appi lähettää alla olevat tiedot kehittäjän Apple iCloud -tallennustilaan (CloudKit). Ne lähetetään vain, kun laite on kirjautunut iCloudiin, ja vain kehittäjä lukee ne.
+Apin avaaminen (kerran päivässä): avaamisen ajankohta, apin versio, laitteen tyyppi ja asennuksen yhteydessä luotu satunnainen numero
+Käyttötiedot: asennuspäivä, avauskerrat, mitä ominaisuuksia ja näkymiä (myös ostonäkymää) on käytetty ja kuinka usein, järjestelmäversio sekä kieli- ja alueasetukset
+Virhetiedot: tekniset tiedot apin jumiutuessa tai kaatuessa, laitteen tyyppi sekä apin ja järjestelmän versiot
+Itse lähettämäsi palaute: kirjoittamasi teksti, liittämäsi kuvat, nimi ja sähköposti vastausta varten (vain jos annat ne), apin ja järjestelmän versiot, laitteen tyyppi ja kieli. Se lähetetään vain, kun napautat Lähetä.
+Lahjat ja kupongit (vain jos appi tarjoaa niitä ja käytät niitä): lahjan tai kupongin koodi ja App Storen tapahtumanumero
+
+Versioissa, joissa apin asetuksissa on näkymä ”Missä tietoni ovat”, voit lopettaa käyttö- ja virhetietojen lähettämisen poistamalla käytöstä kohdan ”Lähetä tietoja apin parantamiseksi”. Apin avaaminen lähetetään edelleen.
+Satunnainen numero vaihtuu, jos asennat apin uudelleen. Myös Applen iCloud-tallennuksen yhteydessä lisäämä anonyymi numero säilyy: sen avulla saman henkilön palautteet voidaan yhdistää, mutta se ei paljasta nimeäsi tai Apple-tiliäsi.
+Apissa luomasi sisältö ei kuulu automaattisesti lähetettäviin tietoihin. Tietoja ei käytetä mainontaan tai seurantaan, eikä niitä myydä tai luovuteta muille yrityksille.
+Apin avaukset, käyttötiedot ja virhetiedot poistetaan 2 vuoden kuluttua.
+Lähettämäsi palaute säilytetään, kunnes pyydät sen poistamista. Pyydä poistoa tämän käytännön yhteystiedon kautta.
+Tämä sivusto laskee käynnit ilman evästeitä (GoatCounter). Tulolinkki, maa ja selaimen tyyppi näkyvät vain yhteismäärinä, eikä IP-osoitteita tallenneta.
+
+1. Yleistä
+Tässä käytännössä kerrotaan, miten Kuupeliareena (jäljempänä ”sovellus”) käsittelee tietojasi. Sovellus on kokoelma offline-bilepelejä, jotka yhdistävät lähellä olevat laitteet suoraan toisiinsa, ja se toimii ilman omaa palvelinta tai tiliä.
+
+2. Tiedot, joita emme kerää
+Sovellus ei kerää mitään tietoja, joista sinut voitaisiin tunnistaa, kuten nimeä, yhteystietoja, sähköpostiosoitetta, sijaintia tai mainostunnistetta. Koska pelipalvelinta ei ole, pelitietoja ei lähetetä minnekään eikä tallenneta sovelluksen ulkopuolelle. Anonyymit käyttötilastot, joista sinua ei voi tunnistaa, lähetetään kohdassa 5 kuvatulla tavalla, ja kohdan 6 palaute lähetetään vain, kun lähetät sen itse.
+
+3. Vain laitteelle tallennettavat tiedot
+Jotta pelaaminen sujuu, seuraavat tiedot tallennetaan vain laitteellesi. Niitä ei lähetetä ulkoiselle palvelimelle, ja ne poistetaan, kun poistat sovelluksen.
+Tieto: Käyttötarkoitus: Tallennuspaikka
+Nimimerkki: Pelihuoneessa näkyvä nimi: Laitteen paikallinen tallennustila
+Satunnainen laitetunniste (UUID): Jotta voit palata samana pelaajana, jos yhteys katkeaa: Laitteen paikallinen tallennustila
+
+Kirjoitat nimimerkin itse, ja se näkyy pelin aikana vain samaan peliin osallistuvilla lähellä olevilla laitteilla. Laitetunniste luodaan satunnaisesti, eikä sen perusteella voi tunnistaa sinua.
+
+4. Paikallisverkon käyttö (yhteys lähellä oleviin laitteisiin)
+Sovellus käyttää paikallisverkon käyttöoikeutta löytääkseen lähellä olevat laitteet, joilla pelataan samaa peliä (Applen MultipeerConnectivity-teknologian avulla). Yhteys muodostetaan vain lähellä olevien pelaajien laitteiden välille, ja niiden välillä vaihdetaan vain pelaamiseen tarvittavia tietoja (nimimerkki, pelin tila jne.). Pelitietoja ei lähetetä ulos internetin kautta.
+
+5. Anonyymit käyttötilastot
+Jotta tiedämme, kuinka moni sovellusta käyttää, ja voimme korjata virheitä, Kuupeliareena lähettää seuraavat anonyymit tilastot Applen iCloudiin (CloudKit). Vain kehittäjä näkee ne.
+Asennuksen yhteydessä luotu satunnainen tunniste (ei yhdistetä sinuun, Apple ID:hesi, laitteeseesi tai muihin sovelluksiin; vaihtuu, jos asennat sovelluksen uudelleen)
+Sovelluksen versio, iOS-versio, alue- ja kieliasetukset
+Sovelluksen avauskerrat ja avauspäivät, asennuspäivä ja asennuksesta kuluneet päivät
+Virheraportit, kun sovellus jumiutuu tai suljetaan pakolla (sovelluksen versio, iOS-versio, laitetyyppi, virheen tekniset tiedot)
+
+Tilastoihin ei sisälly nimeä, yhteystietoja, sijaintia, nimimerkkiä eikä pelien sisältöä. Ne lähetetään vain, kun olet kirjautunut iCloudiin.
+
+6. Palautteen lähettäminen
+Kun lähetät itse palautetta kohdasta Asetukset (rataskuvake) > Tuki, seuraavat tiedot välitetään kehittäjälle Applen iCloudin (CloudKit) julkisen tietokannan kautta. Mitään ei lähetetä, ellet napauta lähetä.
+Tieto: Huomautus
+Palautteen tyyppi ja sisältö: Kirjoitat itse
+Nimi ja sähköpostiosoite vastausta varten: Vapaaehtoinen · käytetään vain sinulle vastaamiseen
+Liitetty kuvakaappaus: Vain jos valitset sellaisen
+Sovelluksen versio, laitetyyppi ja käyttöjärjestelmän versio, kieli- ja alueasetukset: Lähetetään automaattisesti ongelman toistamiseksi
+
+Palautetta käytetään vain kysymyksiin vastaamiseen ja sovelluksen parantamiseen. Jos haluat lähettämäsi palautteen poistettavan, ilmoita siitä alla olevaan sähköpostiosoitteeseen.
+
+7. Tietojen luovuttaminen kolmansille osapuolille ja ulkoiset palvelut
+Sovellus ei käytä mitään kolmansien osapuolten palveluja, kuten mainosverkostoja, ulkoisia analytiikka-SDK:ita tai some-kirjautumista, eikä luovuta tai myy tietojasi kolmansille osapuolille. Anonyymien tilastojen ja palautteen tallentamiseen käytetään vain Applen iCloudia (CloudKit).
+
+8. Lasten tietosuoja
+Koska sovellus ei kerää henkilötietoja, sitä voi käyttää turvallisesti iästä riippumatta. Huoltajia pyydetään ohjaamaan lapsia, etteivät he kirjoita palautteeseen henkilötietoja.
+
+9. Käytännön muutokset
+Tätä käytäntöä voidaan muuttaa lainsäädännön tai sovelluksen ominaisuuksien muuttuessa. Muutoksista julkaistaan tällä sivulla päivitetty sisältö ja voimaantulopäivä.
+
+10. Yhteystiedot
+Tietosuojakäytäntöä koskevissa kysymyksissä voit ottaa meihin yhteyttä alla olevaan osoitteeseen.
+Sähköposti: leeo@kakao.com
 
 ## id
 
@@ -1197,6 +2457,76 @@ https://m1zz.github.io/MoonlitOrder/id/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/id/
 
+### 개인정보처리방침 본문
+
+Kebijakan Privasi
+Arena Game Cahaya Bulan · Terakhir diperbarui 16 Oktober 2026
+Ringkasan: Arena Game Cahaya Bulan tidak memiliki pendaftaran, login, iklan, maupun pelacakan, dan semua permainan berlangsung langsung antarperangkat tanpa internet. Statistik penggunaan anonim dan laporan kesalahan, misalnya di berapa perangkat aplikasi digunakan, dikirim ke pengembang; selain itu, konten hanya sampai ke pengembang ketika Anda sendiri mengirim masukan dari aplikasi.
+
+Yang dikirim ke pengembang
+Untuk mengetahui berapa orang yang memakai aplikasi dan memperbaiki kesalahan, aplikasi mengirim informasi di bawah ini ke penyimpanan Apple iCloud (CloudKit) milik pengembang. Informasi hanya dikirim saat perangkat masuk ke iCloud, dan hanya pengembang yang membacanya.
+Catatan membuka aplikasi (sekali sehari): waktu aplikasi dibuka, versi aplikasi, jenis perangkat, dan nomor acak yang dibuat saat pemasangan
+Catatan pemakaian: tanggal pemasangan, berapa kali aplikasi dibuka, fitur dan layar yang dipakai (termasuk layar pembelian) beserta jumlahnya, versi sistem, serta pengaturan bahasa dan wilayah
+Catatan kesalahan: detail teknis saat aplikasi macet atau tertutup sendiri, jenis perangkat, serta versi aplikasi dan sistem
+Masukan yang Anda kirim: tulisan Anda, foto yang dilampirkan, nama dan email untuk balasan (hanya jika diisi), versi aplikasi dan sistem, jenis perangkat, dan bahasa. Hanya dikirim saat Anda mengetuk Kirim.
+Hadiah dan kupon (hanya jika tersedia di aplikasi dan Anda memakainya): kode hadiah atau kupon dan nomor transaksi App Store
+
+Pada versi yang memiliki layar “Di mana data saya” di pengaturan aplikasi, Anda dapat menghentikan catatan pemakaian dan kesalahan dengan mematikan “Kirim data untuk menyempurnakan app”. Catatan membuka aplikasi tetap dikirim.
+Nomor acak berubah jika aplikasi dipasang ulang. Nomor anonim yang ditambahkan Apple saat menyimpan ke iCloud juga tersimpan, sehingga masukan dari orang yang sama dapat dihubungkan, tetapi nomor itu tidak mengungkap nama atau Akun Apple Anda.
+Apa yang Anda buat di aplikasi tidak termasuk dalam catatan yang dikirim otomatis. Informasi ini tidak dipakai untuk iklan atau pelacakan, dan tidak dijual atau diserahkan ke perusahaan lain.
+Catatan pembukaan aplikasi, catatan penggunaan, dan catatan error dihapus setelah 2 tahun.
+Masukan yang kamu kirim disimpan sampai kamu meminta agar dihapus. Untuk menghapusnya, hubungi kontak dalam kebijakan ini.
+Situs web ini menghitung kunjungan tanpa cookie (GoatCounter). Tautan asal, negara, dan jenis browser hanya terlihat sebagai total, dan alamat IP tidak disimpan.
+
+1. Ikhtisar
+Kebijakan ini menjelaskan bagaimana Arena Game Cahaya Bulan (selanjutnya disebut “aplikasi”) memperlakukan informasi Anda. Aplikasi ini adalah kumpulan game pesta offline yang menghubungkan perangkat di sekitar secara langsung, dan berjalan tanpa server atau akun tersendiri.
+
+2. Informasi yang tidak kami kumpulkan
+Aplikasi tidak mengumpulkan informasi apa pun yang dapat mengidentifikasi Anda secara pribadi, seperti nama, kontak, email, lokasi, atau ID iklan. Karena tidak ada server game, data permainan tidak dikirim ke luar maupun disimpan di tempat lain. Statistik penggunaan anonim yang tidak dapat mengenali Anda dikirim sebagaimana dijelaskan di bagian 5, dan masukan di bagian 6 hanya dikirim ketika Anda sendiri mengirimnya.
+
+3. Informasi yang hanya disimpan di perangkat
+Agar permainan berjalan lancar, informasi di bawah ini disimpan hanya di perangkat Anda. Informasi ini tidak dikirim ke server eksternal dan akan ikut terhapus saat aplikasi dihapus.
+Item: Kegunaan: Lokasi penyimpanan
+Nama panggilan: Nama yang ditampilkan di ruang permainan: Penyimpanan lokal perangkat
+Nomor acak untuk mengenali perangkat (UUID): Agar bisa tersambung kembali sebagai pemain yang sama saat koneksi terputus: Penyimpanan lokal perangkat
+
+Nama panggilan Anda masukkan sendiri dan hanya ditampilkan selama permainan di perangkat sekitar yang ikut dalam game yang sama. Nomor pengenal perangkat dibuat secara acak sehingga tidak dapat digunakan untuk mengidentifikasi Anda.
+
+4. Penggunaan jaringan lokal (koneksi dengan perangkat di sekitar)
+Aplikasi menggunakan izin akses jaringan lokal untuk menemukan perangkat di sekitar yang memainkan game yang sama (dengan teknologi Apple MultipeerConnectivity). Koneksi ini hanya terjadi di antara perangkat para pemain yang berada di dekat Anda, dan hanya bertukar data yang dibutuhkan untuk permainan (nama panggilan, status permainan, dan sebagainya). Data permainan tidak dikirim ke luar melalui internet.
+
+5. Statistik penggunaan anonim
+Untuk mengetahui berapa banyak orang yang memakai aplikasi dan untuk memperbaiki kesalahan, Arena Game Cahaya Bulan mengirim statistik anonim berikut ke iCloud (CloudKit) milik Apple. Hanya pengembang yang dapat melihatnya.
+ID acak yang dibuat saat pemasangan (tidak terhubung dengan Anda, Apple ID, perangkat, atau aplikasi lain; berubah jika aplikasi dipasang ulang)
+Versi aplikasi, versi iOS, pengaturan wilayah dan bahasa
+Berapa kali dan pada hari apa aplikasi dibuka, tanggal pemasangan, dan jumlah hari sejak dipasang
+Laporan kesalahan saat aplikasi macet atau ditutup paksa (versi aplikasi, versi iOS, jenis perangkat, informasi teknis kesalahan)
+
+Statistik ini tidak mencakup nama, kontak, lokasi, nama panggilan, atau isi permainan. Statistik hanya dikirim jika Anda masuk ke iCloud.
+
+6. Mengirim masukan
+Jika Anda sendiri mengirim masukan di Pengaturan (ikon roda gigi) > Dukungan, informasi di bawah ini disampaikan ke pengembang melalui database publik iCloud (CloudKit) milik Apple. Tidak ada yang dikirim jika Anda tidak mengetuk kirim.
+Item: Keterangan
+Jenis dan isi masukan: Ditulis sendiri oleh Anda
+Nama, email untuk balasan: Opsional · hanya digunakan untuk membalas Anda
+Tangkapan layar yang dilampirkan: Hanya jika Anda memilihnya
+Versi aplikasi, jenis perangkat dan versi sistem operasi, pengaturan bahasa dan wilayah: Dikirim otomatis untuk membantu mereproduksi masalah
+
+Masukan hanya digunakan untuk menjawab pertanyaan dan meningkatkan aplikasi. Jika Anda ingin masukan yang telah dikirim dihapus, beri tahu kami melalui email di bawah.
+
+7. Berbagi dengan pihak ketiga dan layanan eksternal
+Aplikasi tidak menggunakan layanan pihak ketiga apa pun, seperti jaringan iklan, SDK analitik eksternal, atau login media sosial, dan tidak memberikan atau menjual informasi Anda kepada pihak ketiga. Hanya iCloud (CloudKit) milik Apple yang digunakan untuk statistik anonim dan penyimpanan masukan.
+
+8. Privasi anak
+Karena aplikasi tidak mengumpulkan data pribadi, aplikasi ini aman digunakan oleh segala usia. Orang tua dimohon membimbing anak agar tidak menuliskan data pribadi dalam masukan.
+
+9. Perubahan kebijakan
+Kebijakan ini dapat direvisi mengikuti peraturan yang berlaku atau perubahan fitur aplikasi. Jika ada perubahan, isi terbaru dan tanggal berlakunya akan dimuat di halaman ini.
+
+10. Hubungi kami
+Jika ada pertanyaan tentang kebijakan privasi ini, silakan hubungi kami.
+Email: leeo@kakao.com
+
 ## nb
 
 ### 이름
@@ -1259,6 +2589,76 @@ https://m1zz.github.io/MoonlitOrder/nb/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/nb/
+
+### 개인정보처리방침 본문
+
+Personvernerklæring
+Månearkaden · Sist oppdatert 16. oktober 2026
+Kort fortalt: Månearkaden har ingen registrering, innlogging, reklame eller sporing, og alle spill foregår direkte mellom enhetene uten internett. Anonym bruksstatistikk og feilrapporter, for eksempel hvor mange enheter appen brukes på, sendes til utvikleren. Utover dette sendes innhold til utvikleren bare når du selv sender tilbakemelding fra appen.
+
+Dette sendes til utvikleren
+For å vite hvor mange som bruker appen og for å rette feil sender appen opplysningene nedenfor til utviklerens Apple iCloud-lagring (CloudKit). De sendes bare når enheten er logget på iCloud, og bare utvikleren leser dem.
+Åpning av appen (én gang om dagen): tidspunktet, appversjonen, enhetstypen og et tilfeldig nummer som lages ved installering
+Bruksdata: installasjonsdato, hvor mange ganger appen er åpnet, hvilke funksjoner og skjermer (også kjøpsskjermen) som er brukt og hvor ofte, systemversjon og innstillinger for språk og område
+Feildata: tekniske opplysninger når appen fryser eller krasjer, enhetstype og versjonen av appen og systemet
+Tilbakemeldinger du sender: det du skriver, bilder du legger ved, navn og e-post for svar (bare hvis du oppgir dem), versjonen av appen og systemet, enhetstype og språk. De sendes bare når du trykker på Send.
+Gaver og kuponger (bare hvis appen har dem og du bruker dem): gave- eller kupongkoden og transaksjonsnummeret fra App Store
+
+I versjoner som har skjermen «Hvor dataene mine er» i appens innstillinger, kan du stoppe bruks- og feildata ved å slå av «Send data for å forbedre appen». Åpning av appen sendes fortsatt.
+Det tilfeldige nummeret endres hvis du installerer appen på nytt. Et anonymt nummer som Apple legger til når noe lagres i iCloud, beholdes også. Det gjør at tilbakemeldinger fra samme person kan ses i sammenheng, men det avslører ikke navnet ditt eller Apple-kontoen din.
+Det du lager i appen, er ikke en del av dataene som sendes automatisk. Opplysningene brukes ikke til reklame eller sporing, og de selges ikke eller gis til andre selskaper.
+Åpninger av appen, bruksdata og feildata slettes etter 2 år.
+Tilbakemeldinger du sender, oppbevares til du ber om at de slettes. Skriv til kontakten i denne erklæringen for å få dem slettet.
+Dette nettstedet teller besøk uten informasjonskapsler (GoatCounter). Henvisende lenke, land og nettlesertype vises bare som totaler, og IP-adresser lagres ikke.
+
+1. Innledning
+Denne erklæringen forklarer hvordan Månearkaden («appen») behandler informasjonen din. Appen er en samling festspill uten nett som kobler enheter i nærheten direkte sammen, og den fungerer uten egen server eller konto.
+
+2. Informasjon vi ikke samler inn
+Appen samler ikke inn noen informasjon som kan identifisere deg, som navn, kontaktinformasjon, e-postadresse, posisjon eller reklame-ID. Siden det ikke finnes noen spillserver, blir spilldata verken sendt ut eller lagret eksternt. Anonym bruksstatistikk som ikke kan knyttes til deg, sendes som beskrevet i punkt 5, og tilbakemeldinger etter punkt 6 sendes bare når du selv sender dem.
+
+3. Informasjon som bare lagres på enheten
+For at spillet skal gå knirkefritt, lagres informasjonen nedenfor bare på din egen enhet. Den sendes ikke til noen ekstern server, og den slettes når du sletter appen.
+Opplysning: Formål: Lagringssted
+Kallenavn: Navnet som vises i spillrommet: Lokal lagring på enheten
+Tilfeldig enhetsnummer (UUID): Brukes til å koble deg til igjen som samme spiller hvis tilkoblingen brytes: Lokal lagring på enheten
+
+Kallenavnet skriver du inn selv, og det vises bare på enheter i nærheten som er med i samme spill, mens spillet pågår. Enhetsnummeret genereres tilfeldig og kan ikke knyttes til deg som person.
+
+4. Bruk av lokalt nettverk (tilkobling til enheter i nærheten)
+Appen bruker tilgang til lokalt nettverk for å finne enheter i nærheten som er med i samme spill (via Apples MultipeerConnectivity-teknologi). Tilkoblingen skjer bare mellom deltakernes enheter i nærheten, og det utveksles bare data som trengs for spillet (kallenavn, spillstatus og lignende). Spilldata sendes ikke ut via internett.
+
+5. Anonym bruksstatistikk
+For å vite hvor mange som bruker appen og for å rette feil, sender Månearkaden anonym statistikk som vist nedenfor til Apples iCloud (CloudKit). Bare utvikleren har tilgang til den.
+En tilfeldig ID som opprettes ved installasjon (den er ikke knyttet til deg, din Apple-ID, enheten eller andre apper, og den endres hvis du installerer appen på nytt)
+Appversjon, iOS-versjon og innstillinger for region og språk
+Hvor mange ganger og hvilke dager appen er åpnet, installasjonsdatoen og antall dager siden installasjon
+Feilrapporter når appen fryser eller blir tvunget til å avslutte (appversjon, iOS-versjon, enhetstype og tekniske detaljer om feilen)
+
+Navn, kontaktinformasjon, posisjon, kallenavn og spillinnhold er ikke med. Statistikken sendes bare når du er logget på iCloud.
+
+6. Sende tilbakemelding
+Når du selv sender tilbakemelding under Innstillinger (tannhjulet) > Støtte, går informasjonen nedenfor til utvikleren via den offentlige databasen i Apples iCloud (CloudKit). Ingenting sendes med mindre du trykker på send.
+Opplysning: Merknad
+Type tilbakemelding og innhold: Skrevet av deg
+Navn og e-postadresse for svar: Valgfritt · brukes bare til å svare deg
+Vedlagte skjermbilder: Bare hvis du velger å legge dem ved
+Appversjon, enhetstype og operativsystemversjon, innstillinger for språk og region: Sendes automatisk med for å kunne gjenskape problemet
+
+Tilbakemeldinger brukes bare til å svare på henvendelser og forbedre appen. Vil du at en tilbakemelding du har sendt skal slettes, kan du gi beskjed på e-postadressen nedenfor.
+
+7. Deling med tredjeparter og eksterne tjenester
+Appen bruker ingen tredjepartstjenester, som reklamenettverk, eksterne analyse-SDK-er eller innlogging via sosiale medier, og den verken deler eller selger informasjonen din til tredjeparter. Til anonym statistikk og lagring av tilbakemeldinger brukes bare Apples iCloud (CloudKit).
+
+8. Barns personvern
+Appen samler ikke inn personopplysninger, så den kan trygt brukes uansett alder. Vi ber foresatte veilede barn slik at de ikke skriver personopplysninger i tilbakemeldinger.
+
+9. Endringer i erklæringen
+Denne erklæringen kan bli endret som følge av endringer i lovverket eller i appens funksjoner. Ved endringer publiseres det oppdaterte innholdet og ikrafttredelsesdatoen på denne siden.
+
+10. Kontakt
+Har du spørsmål om personvernerklæringen, kan du kontakte oss her.
+E-post: leeo@kakao.com
 
 ## nl
 
@@ -1323,6 +2723,76 @@ https://m1zz.github.io/MoonlitOrder/nl/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/nl/
 
+### 개인정보처리방침 본문
+
+Privacybeleid
+Maanarcade · Laatst bijgewerkt op 16 oktober 2026
+Samenvatting: Maanarcade heeft geen registratie, inloggen, advertenties of tracking, en alle spellen worden zonder internet rechtstreeks tussen toestellen gespeeld. Anonieme gebruiksstatistieken en foutrapporten, zoals op hoeveel toestellen de app wordt gebruikt, worden naar de ontwikkelaar gestuurd. Verder komt er alleen iets bij de ontwikkelaar terecht als je zelf feedback verstuurt vanuit de app.
+
+Wat naar de ontwikkelaar wordt gestuurd
+Om te weten hoeveel mensen de app gebruiken en om fouten op te lossen, stuurt de app de onderstaande gegevens naar de Apple iCloud-opslag (CloudKit) van de ontwikkelaar. Dat gebeurt alleen als het apparaat bij iCloud is ingelogd, en alleen de ontwikkelaar leest ze.
+Openen van de app (één keer per dag): het tijdstip, de appversie, het type apparaat en een willekeurig nummer dat bij de installatie wordt gemaakt
+Gebruiksgegevens: installatiedatum, hoe vaak de app is geopend, welke functies en schermen (ook het aankoopscherm) zijn gebruikt en hoe vaak, systeemversie en taal- en regio-instellingen
+Foutgegevens: technische details als de app vastloopt of crasht, het type apparaat en de versies van de app en het systeem
+Feedback die je stuurt: wat je schrijft, foto’s die je toevoegt, naam en e-mailadres voor een antwoord (alleen als je die invult), de versies van de app en het systeem, het type apparaat en de taal. Dit wordt alleen verstuurd als je op Stuur tikt.
+Cadeaus en coupons (alleen als de app die heeft en je ze gebruikt): de cadeau- of couponcode en het transactienummer van de App Store
+
+In versies met het scherm ‘Waar mijn gegevens staan’ in de instellingen van de app kun je gebruiks- en foutgegevens stoppen door ‘Gegevens sturen om de app te verbeteren’ uit te zetten. Het openen van de app wordt nog wel gemeld.
+Het willekeurige nummer verandert als je de app opnieuw installeert. Ook een anoniem nummer dat Apple toevoegt bij het bewaren in iCloud blijft staan. Daarmee is feedback van dezelfde persoon te volgen, maar het verraadt je naam of Apple Account niet.
+Wat je in de app maakt, hoort niet bij de gegevens die automatisch worden verstuurd. Deze gegevens worden niet gebruikt voor reclame of tracking en worden niet verkocht of aan andere bedrijven gegeven.
+Gegevens over het openen van de app, gebruik en fouten worden na 2 jaar verwijderd.
+Feedback die je stuurt, wordt bewaard tot je vraagt om die te verwijderen. Schrijf daarvoor naar het contactadres in dit beleid.
+Deze website telt bezoeken zonder cookies (GoatCounter). De verwijzende link, het land en het type browser zijn alleen als totalen zichtbaar en IP-adressen worden niet opgeslagen.
+
+1. Inleiding
+Dit beleid legt uit hoe Maanarcade (‘de app’) met je gegevens omgaat. De app is een verzameling offline feestspellen die toestellen in de buurt rechtstreeks met elkaar verbindt en werkt zonder eigen server of account.
+
+2. Gegevens die we niet verzamelen
+De app verzamelt geen enkele gegevens waarmee je persoonlijk kunt worden geïdentificeerd, zoals je naam, contactgegevens, e-mailadres, locatie of advertentie-ID. Omdat er geen spelserver is, worden spelgegevens niet naar buiten verstuurd of extern opgeslagen. Anonieme gebruiksstatistieken die niet tot jou te herleiden zijn, worden verstuurd zoals beschreven in punt 5; feedback uit punt 6 wordt alleen verstuurd als je die zelf verstuurt.
+
+3. Gegevens die alleen op je toestel worden bewaard
+Voor een soepel spelverloop worden de onderstaande gegevens alleen op je eigen toestel bewaard. Ze worden niet naar een externe server gestuurd en worden verwijderd als je de app verwijdert.
+Gegeven: Doel: Opslaglocatie
+Bijnaam: Naam die in de spelkamer wordt getoond: Lokale opslag op het toestel
+Willekeurig toestelnummer (UUID): Om je na een verbroken verbinding weer als dezelfde speler te laten aansluiten: Lokale opslag op het toestel
+
+Je bijnaam vul je zelf in. Die is tijdens het spel alleen zichtbaar op toestellen in de buurt die aan hetzelfde spel meedoen. Het toestelnummer wordt willekeurig aangemaakt en is niet tot jou te herleiden.
+
+4. Gebruik van het lokale netwerk (verbinding met toestellen in de buurt)
+De app gebruikt toegang tot het lokale netwerk om toestellen in de buurt te vinden die aan hetzelfde spel meedoen (via Apples MultipeerConnectivity-technologie). Deze verbinding loopt uitsluitend tussen de toestellen van deelnemers in de buurt, en er worden alleen gegevens uitgewisseld die nodig zijn voor het spel (bijnaam, spelstatus en dergelijke). Spelgegevens worden niet via internet naar buiten verstuurd.
+
+5. Anonieme gebruiksstatistieken
+Om te weten hoeveel mensen de app gebruiken en om fouten op te lossen, stuurt Maanarcade de onderstaande anonieme statistieken naar Apples iCloud (CloudKit). Alleen de ontwikkelaar kan ze inzien.
+Een willekeurige ID die bij de installatie wordt aangemaakt (niet gekoppeld aan jou, je Apple ID, je toestel of andere apps; verandert als je de app opnieuw installeert)
+App-versie, iOS-versie en regio- en taalinstellingen
+Hoe vaak en op welke dagen de app is geopend, de installatiedatum en het aantal dagen sinds de installatie
+Foutrapporten als de app vastloopt of geforceerd wordt afgesloten (app-versie, iOS-versie, type toestel en technische gegevens over de fout)
+
+Naam, contactgegevens, locatie, bijnaam en spelinhoud worden niet meegestuurd. De statistieken worden alleen verstuurd als je bent ingelogd bij iCloud.
+
+6. Feedback versturen
+Als je zelf feedback verstuurt via Instellingen (tandwiel) > Ondersteuning, worden de onderstaande gegevens via de openbare database van Apples iCloud (CloudKit) naar de ontwikkelaar gestuurd. Zolang je niet op versturen tikt, wordt er niets verzonden.
+Gegeven: Opmerking
+Soort feedback en inhoud: Door jou geschreven
+Naam en e-mailadres voor een antwoord: Optioneel · alleen gebruikt om je te antwoorden
+Bijgevoegde screenshots: Alleen als je die zelf kiest
+App-versie, type toestel en besturingssysteemversie, taal- en regio-instellingen: Automatisch meegestuurd om het probleem te kunnen reproduceren
+
+Feedback wordt alleen gebruikt om vragen te beantwoorden en de app te verbeteren. Wil je dat verstuurde feedback wordt verwijderd, laat het ons dan weten via het e-mailadres hieronder.
+
+7. Delen met derden en externe diensten
+De app gebruikt geen diensten van derden, zoals advertentienetwerken, externe analyse-SDK’s of inloggen via sociale media, en deelt of verkoopt je gegevens niet aan derden. Voor anonieme statistieken en het opslaan van feedback wordt alleen Apples iCloud (CloudKit) gebruikt.
+
+8. Privacy van kinderen
+De app verzamelt geen persoonsgegevens en is dus voor alle leeftijden veilig te gebruiken. We vragen ouders en verzorgers om kinderen te helpen geen persoonsgegevens in hun feedback te zetten.
+
+9. Wijzigingen in dit beleid
+Dit beleid kan worden aangepast als de wetgeving of de functies van de app veranderen. Bij wijzigingen plaatsen we de bijgewerkte tekst en de ingangsdatum op deze pagina.
+
+10. Contact
+Heb je vragen over dit privacybeleid? Neem dan contact met ons op.
+E-mail: leeo@kakao.com
+
 ## pl
 
 ### 이름
@@ -1385,6 +2855,76 @@ https://m1zz.github.io/MoonlitOrder/pl/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/pl/
+
+### 개인정보처리방침 본문
+
+Polityka prywatności
+Księżycowa Arkada · Ostatnia aktualizacja: 16 października 2026 r.
+W skrócie: Księżycowa Arkada nie wymaga rejestracji ani logowania, nie wyświetla reklam i nie śledzi użytkowników, a wszystkie gry toczą się bezpośrednio między urządzeniami, bez internetu. Do dewelopera trafiają anonimowe statystyki użytkowania i raporty o błędach, np. na ilu urządzeniach używana jest aplikacja. Poza tym treści trafiają do dewelopera tylko wtedy, gdy sam wyślesz opinię z aplikacji.
+
+Co jest wysyłane do dewelopera
+Aby wiedzieć, ile osób korzysta z aplikacji, i naprawiać błędy, aplikacja wysyła poniższe informacje do pamięci Apple iCloud (CloudKit) dewelopera. Są one wysyłane tylko wtedy, gdy na urządzeniu zalogowano się do iCloud, i czyta je wyłącznie deweloper.
+Otwarcia aplikacji (raz dziennie): czas otwarcia, wersja aplikacji, typ urządzenia i losowy numer utworzony podczas instalacji
+Dane o użyciu: data instalacji, liczba otwarć, jakich funkcji i ekranów (w tym ekranu zakupu) użyto i ile razy, wersja systemu oraz ustawienia języka i regionu
+Dane o błędach: szczegóły techniczne, gdy aplikacja się zawiesi lub zamknie, typ urządzenia oraz wersje aplikacji i systemu
+Opinie, które wysyłasz: treść wiadomości, dołączone zdjęcia, imię i e-mail do odpowiedzi (tylko jeśli je podasz), wersje aplikacji i systemu, typ urządzenia i język. Są wysyłane tylko po stuknięciu Wyślij.
+Prezenty i kupony (tylko jeśli aplikacja je oferuje i z nich korzystasz): kod prezentu lub kuponu oraz numer transakcji App Store
+
+W wersjach, które mają w ustawieniach aplikacji ekran „Gdzie są moje dane”, możesz zatrzymać dane o użyciu i błędach, wyłączając „Wysyłaj dane, by ulepszać aplikację”. Otwarcia aplikacji nadal są wysyłane.
+Losowy numer zmienia się po ponownej instalacji aplikacji. Zachowywany jest też anonimowy numer, który Apple dodaje przy zapisie w iCloud; pozwala on powiązać opinie tej samej osoby, ale nie ujawnia Twojego imienia ani konta Apple.
+To, co tworzysz w aplikacji, nie wchodzi w skład danych wysyłanych automatycznie. Informacje te nie służą do reklam ani śledzenia i nie są sprzedawane ani przekazywane innym firmom.
+Dane o otwarciach aplikacji, korzystaniu i błędach są usuwane po 2 latach.
+Wysłane opinie są przechowywane, dopóki nie poprosisz o ich usunięcie. W tym celu napisz na adres podany w tej polityce.
+Ta strona liczy odwiedziny bez plików cookie (GoatCounter). Link źródłowy, kraj i typ przeglądarki widać tylko jako sumy, a adresy IP nie są zapisywane.
+
+1. Wprowadzenie
+Niniejsza polityka wyjaśnia, w jaki sposób Księżycowa Arkada („Aplikacja”) postępuje z informacjami o użytkownikach. Aplikacja to zbiór imprezowych gier offline, które łączą pobliskie urządzenia bezpośrednio, i działa bez własnego serwera ani konta.
+
+2. Informacje, których nie zbieramy
+Aplikacja nie zbiera żadnych informacji pozwalających zidentyfikować użytkownika, takich jak imię i nazwisko, dane kontaktowe, adres e-mail, lokalizacja czy identyfikator reklamowy. Ponieważ nie ma serwera gry, dane z gry nie są nigdzie wysyłane ani przechowywane na zewnątrz. Anonimowe statystyki użytkowania, które nie pozwalają nikogo zidentyfikować, są wysyłane w sposób opisany w punkcie 5, a opinie z punktu 6 – tylko wtedy, gdy wyślesz je samodzielnie.
+
+3. Informacje przechowywane wyłącznie na urządzeniu
+Aby rozgrywka przebiegała płynnie, poniższe informacje są przechowywane wyłącznie na Twoim urządzeniu. Nie są wysyłane na zewnętrzny serwer i zostają usunięte razem z aplikacją.
+Dane: Cel: Miejsce przechowywania
+Pseudonim: Nazwa wyświetlana w pokoju gry: Pamięć lokalna urządzenia
+Losowy numer urządzenia (UUID): Pozwala ponownie połączyć się jako ten sam gracz po zerwaniu połączenia: Pamięć lokalna urządzenia
+
+Pseudonim wpisujesz samodzielnie; jest on widoczny w trakcie gry tylko na pobliskich urządzeniach biorących udział w tej samej grze. Numer urządzenia jest generowany losowo i nie pozwala zidentyfikować osoby.
+
+4. Korzystanie z sieci lokalnej (łączenie z pobliskimi urządzeniami)
+Aplikacja korzysta z dostępu do sieci lokalnej, aby znaleźć pobliskie urządzenia biorące udział w tej samej grze (za pomocą technologii Apple MultipeerConnectivity). Połączenie odbywa się wyłącznie między urządzeniami uczestników znajdującymi się w pobliżu, a przesyłane są tylko dane potrzebne do gry (pseudonim, stan gry itp.). Dane z gry nie są wysyłane na zewnątrz przez internet.
+
+5. Anonimowe statystyki użytkowania
+Aby wiedzieć, ile osób korzysta z aplikacji, i aby naprawiać błędy, Księżycowa Arkada wysyła poniższe anonimowe statystyki do usługi Apple iCloud (CloudKit). Dostęp do nich ma tylko deweloper.
+Losowy identyfikator tworzony podczas instalacji (niepowiązany z Tobą, Twoim Apple ID, urządzeniem ani innymi aplikacjami; zmienia się po ponownej instalacji)
+Wersja aplikacji, wersja iOS oraz ustawienia regionu i języka
+Liczba uruchomień aplikacji i dni, w których była otwierana, data instalacji oraz liczba dni od instalacji
+Raporty o błędach, gdy aplikacja się zawiesi lub zostanie wymuszone jej zamknięcie (wersja aplikacji, wersja iOS, model urządzenia i techniczne informacje o błędzie)
+
+Nie obejmują one imienia i nazwiska, danych kontaktowych, lokalizacji, pseudonimu ani przebiegu gry. Są wysyłane tylko wtedy, gdy jesteś zalogowany(-a) do iCloud.
+
+6. Wysyłanie opinii
+Gdy samodzielnie wyślesz opinię w Ustawienia (koło zębate) > Pomoc, poniższe informacje trafią do dewelopera za pośrednictwem publicznej bazy danych Apple iCloud (CloudKit). Dopóki nie stukniesz „Wyślij”, nic nie jest przesyłane.
+Dane: Uwagi
+Rodzaj i treść opinii: Pisane przez Ciebie
+Imię i adres e-mail do odpowiedzi: Opcjonalne · używane tylko do udzielenia odpowiedzi
+Załączone zrzuty ekranu: Tylko jeśli je wybierzesz
+Wersja aplikacji, model urządzenia i wersja systemu, ustawienia języka i regionu: Wysyłane automatycznie, aby można było odtworzyć problem
+
+Opinie wykorzystujemy wyłącznie do odpowiadania na pytania i ulepszania aplikacji. Jeśli chcesz, aby wysłana opinia została usunięta, napisz na poniższy adres e-mail.
+
+7. Udostępnianie podmiotom trzecim i usługi zewnętrzne
+Aplikacja nie korzysta z żadnych usług podmiotów trzecich, takich jak sieci reklamowe, zewnętrzne SDK analityczne czy logowanie przez media społecznościowe, i nie udostępnia ani nie sprzedaje informacji o użytkownikach podmiotom trzecim. Do anonimowych statystyk i przechowywania opinii używana jest wyłącznie usługa Apple iCloud (CloudKit).
+
+8. Prywatność dzieci
+Aplikacja nie zbiera danych osobowych, dlatego mogą z niej bezpiecznie korzystać osoby w każdym wieku. Prosimy rodziców i opiekunów, aby dopilnowali, by dzieci nie wpisywały danych osobowych w opiniach.
+
+9. Zmiany polityki
+Niniejsza polityka może zostać zmieniona w związku ze zmianą przepisów lub funkcji aplikacji. W razie zmian zaktualizowana treść i data wejścia w życie zostaną opublikowane na tej stronie.
+
+10. Kontakt
+W sprawie polityki prywatności skontaktuj się z nami pod poniższym adresem.
+E-mail: leeo@kakao.com
 
 ## sv
 
@@ -1449,6 +2989,76 @@ https://m1zz.github.io/MoonlitOrder/sv/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/sv/
 
+### 개인정보처리방침 본문
+
+Integritetspolicy
+Månarkaden · Senast uppdaterad 16 oktober 2026
+Sammanfattning: Månarkaden har ingen registrering, inloggning, reklam eller spårning, och alla spel sker direkt mellan enheterna utan internet. Anonym användningsstatistik och felrapporter, till exempel hur många enheter appen används på, skickas till utvecklaren. Utöver det når innehåll utvecklaren bara när du själv skickar feedback från appen.
+
+Det här skickas till utvecklaren
+För att veta hur många som använder appen och för att rätta fel skickar appen uppgifterna nedan till utvecklarens Apple iCloud-lagring (CloudKit). De skickas bara när enheten är inloggad på iCloud, och bara utvecklaren läser dem.
+Öppning av appen (en gång om dagen): tidpunkten, appversionen, enhetstypen och ett slumpmässigt nummer som skapas vid installationen
+Användningsdata: installationsdatum, hur många gånger appen har öppnats, vilka funktioner och skärmar (även köpskärmen) som har använts och hur ofta, systemversion samt språk- och regioninställningar
+Feldata: tekniska uppgifter när appen låser sig eller kraschar, enhetstyp samt appens och systemets version
+Återkoppling som du skickar: det du skriver, bifogade bilder, namn och e-post för svar (bara om du anger dem), appens och systemets version, enhetstyp och språk. Den skickas bara när du trycker på Skicka.
+Presenter och kuponger (bara om appen har dem och du använder dem): present- eller kupongkoden och transaktionsnumret från App Store
+
+I versioner som har skärmen ”Var mina data finns” i appens inställningar kan du stoppa användnings- och feldata genom att stänga av ”Skicka data för att förbättra appen”. Öppning av appen skickas fortfarande.
+Det slumpmässiga numret ändras om du installerar om appen. Ett anonymt nummer som Apple lägger till när något sparas i iCloud finns också kvar. Det gör att återkoppling från samma person kan följas, men det avslöjar inte ditt namn eller ditt Apple-konto.
+Det du skapar i appen ingår inte i de data som skickas automatiskt. Uppgifterna används inte för reklam eller spårning, och de säljs inte eller lämnas till andra företag.
+Uppgifter om när appen öppnas, användning och fel raderas efter 2 år.
+Feedback du skickar sparas tills du ber om att få den raderad. Skriv i så fall till kontakten i den här policyn.
+Den här webbplatsen räknar besök utan kakor (GoatCounter). Hänvisande länk, land och webbläsartyp visas bara som totalsummor, och IP-adresser sparas inte.
+
+1. Inledning
+Den här policyn förklarar hur Månarkaden (”appen”) hanterar dina uppgifter. Appen är en samling offlinespel för fester som ansluter enheter i närheten direkt till varandra, och den fungerar utan egen server eller konto.
+
+2. Uppgifter som inte samlas in
+Appen samlar inte in några uppgifter som kan identifiera dig, som namn, kontaktuppgifter, e-postadress, plats eller annons-ID. Eftersom det inte finns någon spelserver skickas eller lagras inga speldata externt. Anonym användningsstatistik som inte kan kopplas till dig skickas enligt punkt 5, och feedback enligt punkt 6 skickas bara när du själv skickar den.
+
+3. Uppgifter som bara sparas på enheten
+För att spelet ska fungera smidigt sparas uppgifterna nedan bara på din egen enhet. De skickas inte till någon extern server och raderas när du raderar appen.
+Uppgift: Syfte: Lagringsplats
+Smeknamn: Namnet som visas i spelrummet: Lokal lagring på enheten
+Slumpmässigt enhetsnummer (UUID): Används för att återansluta dig som samma spelare om anslutningen bryts: Lokal lagring på enheten
+
+Smeknamnet anger du själv, och det visas under spelets gång bara på enheter i närheten som deltar i samma spel. Enhetsnumret skapas slumpmässigt och kan inte kopplas till dig som person.
+
+4. Användning av lokalt nätverk (anslutning till enheter i närheten)
+Appen använder åtkomst till lokalt nätverk för att hitta enheter i närheten som deltar i samma spel (med Apples MultipeerConnectivity-teknik). Anslutningen sker enbart mellan deltagarnas enheter i närheten, och endast data som behövs för spelet (smeknamn, spelstatus och liknande) utväxlas. Speldata skickas inte ut via internet.
+
+5. Anonym användningsstatistik
+För att veta hur många som använder appen och för att kunna åtgärda fel skickar Månarkaden anonym statistik enligt nedan till Apples iCloud (CloudKit). Endast utvecklaren kan se den.
+Ett slumpmässigt ID som skapas vid installationen (inte kopplat till dig, ditt Apple-ID, enheten eller andra appar; ändras om du installerar om appen)
+Appversion, iOS-version samt inställningar för region och språk
+Hur många gånger och vilka dagar appen har öppnats, installationsdatum och antal dagar sedan installationen
+Felrapporter när appen hänger sig eller tvångsavslutas (appversion, iOS-version, enhetstyp och teknisk information om felet)
+
+Namn, kontaktuppgifter, plats, smeknamn och spelinnehåll ingår inte. Statistiken skickas bara när du är inloggad på iCloud.
+
+6. Skicka feedback
+När du själv skickar feedback under Inställningar (kugghjulet) > Support skickas uppgifterna nedan till utvecklaren via den offentliga databasen i Apples iCloud (CloudKit). Ingenting skickas om du inte trycker på skicka.
+Uppgift: Kommentar
+Typ av feedback och innehåll: Skrivs av dig
+Namn och e-postadress för svar: Valfritt · används bara för att svara dig
+Bifogade skärmbilder: Bara om du väljer att bifoga dem
+Appversion, enhetstyp och operativsystemversion, inställningar för språk och region: Skickas automatiskt med för att problemet ska kunna återskapas
+
+Feedback används bara för att besvara frågor och förbättra appen. Vill du att feedback du har skickat ska raderas kan du meddela det via e-postadressen nedan.
+
+7. Delning med tredje part och externa tjänster
+Appen använder inga tredjepartstjänster, som annonsnätverk, externa analys-SDK:er eller inloggning via sociala medier, och den varken delar eller säljer dina uppgifter till tredje part. För anonym statistik och lagring av feedback används enbart Apples iCloud (CloudKit).
+
+8. Barns integritet
+Appen samlar inte in personuppgifter och kan därför användas tryggt oavsett ålder. Vi ber vårdnadshavare hjälpa barn att inte skriva personuppgifter i sin feedback.
+
+9. Ändringar av policyn
+Den här policyn kan komma att ändras till följd av ändrad lagstiftning eller ändrade funktioner i appen. Vid ändringar publiceras det uppdaterade innehållet och datumet då det börjar gälla på den här sidan.
+
+10. Kontakt
+Har du frågor om integritetspolicyn är du välkommen att kontakta oss.
+E-post: leeo@kakao.com
+
 ## tr
 
 ### 이름
@@ -1512,6 +3122,76 @@ https://m1zz.github.io/MoonlitOrder/tr/privacy.html
 
 https://m1zz.github.io/MoonlitOrder/tr/
 
+### 개인정보처리방침 본문
+
+Gizlilik Politikası
+Ay Oyun Salonu · Son güncelleme: 16 Ekim 2026
+Özet: Ay Oyun Salonu’nda üyelik, giriş, reklam ve izleme yoktur; tüm oyunlar internet olmadan doğrudan cihazlar arasında oynanır. Uygulamanın kaç cihazda kullanıldığı gibi anonim kullanım istatistikleri ve hata raporları geliştiriciye gönderilir. Bunun dışında içerik, yalnızca siz uygulamadan geri bildirim gönderdiğinizde geliştiriciye ulaşır.
+
+Geliştiriciye gönderilen bilgiler
+Uygulamayı kaç kişinin kullandığını bilmek ve hataları düzeltmek için uygulama, aşağıdaki bilgileri geliştiricinin Apple iCloud (CloudKit) alanına gönderir. Bilgiler yalnızca cihazda iCloud oturumu açıkken gönderilir ve yalnızca geliştirici okur.
+Uygulamayı açma kaydı (günde bir kez): açılış zamanı, uygulama sürümü, cihaz türü ve yükleme sırasında oluşturulan rastgele bir numara
+Kullanım kayıtları: yükleme tarihi, uygulamanın kaç kez açıldığı, hangi özellik ve ekranların (satın alma ekranı dahil) kaç kez kullanıldığı, sistem sürümü, dil ve bölge ayarları
+Hata kayıtları: uygulama donduğunda veya çöktüğünde teknik ayrıntılar, cihaz türü, uygulama ve sistem sürümleri
+Gönderdiğiniz geri bildirim: yazdıklarınız, eklediğiniz fotoğraflar, yanıt için ad ve e-posta (yalnızca girerseniz), uygulama ve sistem sürümleri, cihaz türü ve dil. Yalnızca Gönder’e dokunduğunuzda gönderilir.
+Hediyeler ve kuponlar (yalnızca uygulamada varsa ve kullanırsanız): hediye veya kupon kodu ve App Store işlem numarası
+
+Uygulama ayarlarında “Verilerim nerede” ekranı bulunan sürümlerde “Uygulamayı geliştirmek için veri gönder” seçeneğini kapatarak kullanım ve hata kayıtlarını durdurabilirsiniz. Uygulamayı açma kaydı gönderilmeye devam eder.
+Uygulamayı yeniden yüklerseniz rastgele numara değişir. iCloud’a kaydedilirken Apple’ın eklediği anonim bir numara da saklanır; bu, aynı kişiden gelen geri bildirimleri ilişkilendirmeyi sağlar ancak adınızı veya Apple Hesabınızı göstermez.
+Uygulamada oluşturduklarınız otomatik gönderilen kayıtlara dahil değildir. Bu bilgiler reklam veya izleme için kullanılmaz, satılmaz ve başka şirketlere verilmez.
+Uygulama açılışları, kullanım kayıtları ve hata kayıtları 2 yıl sonra silinir.
+Gönderdiğiniz geri bildirimler, silinmesini isteyene kadar saklanır. Silinmesi için bu politikadaki iletişim adresine yazın.
+Bu web sitesi ziyaretleri çerez kullanmadan sayar (GoatCounter). Gelinen bağlantı, ülke ve tarayıcı türü yalnızca toplam olarak görülür, IP adresleri saklanmaz.
+
+1. Genel bakış
+Bu politika, Ay Oyun Salonu’nun (bundan sonra “Uygulama”) kullanıcı bilgilerini nasıl ele aldığını açıklar. Uygulama, yakındaki cihazları doğrudan birbirine bağlayan çevrim dışı bir parti oyunları koleksiyonudur ve ayrı bir sunucu ya da hesap olmadan çalışır.
+
+2. Toplanmayan bilgiler
+Uygulama; ad, iletişim bilgileri, e-posta, konum, reklam kimliği gibi sizi tanımlayabilecek hiçbir bilgiyi toplamaz. Oyun için bir sunucu bulunmadığından oyun verileri dışarıya gönderilmez veya dışarıda saklanmaz. Kimliğinizi ortaya koymayan anonim kullanım istatistikleri aşağıda 5. maddede belirtildiği şekilde gönderilir; 6. maddedeki geri bildirim ise yalnızca siz gönderdiğinizde iletilir.
+
+3. Yalnızca cihazda saklanan bilgiler
+Oyunun sorunsuz işlemesi için aşağıdaki bilgiler yalnızca sizin cihazınızda saklanır. Bu bilgiler harici bir sunucuya gönderilmez ve uygulamayı sildiğinizde onlar da silinir.
+Bilgi: Amaç: Saklama yeri
+Takma ad: Oyun odasında gösterilecek ad: Cihazın yerel depolama alanı
+Cihazı tanımak için rastgele numara (UUID): Bağlantı koptuğunda aynı oyuncu olarak yeniden bağlanmak için: Cihazın yerel depolama alanı
+
+Takma adı kendiniz girersiniz ve yalnızca oyun sırasında aynı oyuna katılan yakındaki cihazlarda gösterilir. Cihaz numarası rastgele oluşturulur ve kişiyi belirlemek için kullanılamaz.
+
+4. Yerel ağ kullanımı (yakındaki cihazlarla bağlantı)
+Uygulama, aynı oyunu birlikte oynayan yakındaki cihazları bulmak için yerel ağ erişim iznini kullanır (Apple MultipeerConnectivity teknolojisiyle). Bu bağlantı yalnızca yakındaki katılımcıların cihazları arasında kurulur ve yalnızca oyun için gereken veriler (takma ad, oyun durumu vb.) paylaşılır. Oyun verileri internet üzerinden dışarıya gönderilmez.
+
+5. Anonim kullanım istatistikleri
+Uygulamayı kaç kişinin kullandığını öğrenmek ve hataları düzeltmek için Ay Oyun Salonu aşağıdaki anonim istatistikleri Apple’ın iCloud (CloudKit) hizmetine gönderir. Bu istatistikleri yalnızca geliştirici görebilir.
+Kurulum sırasında oluşturulan rastgele bir kimlik (sizinle, Apple Kimliğinizle, cihazınızla veya başka uygulamalarla ilişkilendirilmez; uygulamayı yeniden yüklediğinizde değişir)
+Uygulama sürümü, iOS sürümü, bölge ve dil ayarları
+Uygulamanın kaç kez ve hangi günlerde açıldığı, kurulum tarihi ve kurulumdan bu yana geçen gün sayısı
+Uygulama donduğunda veya zorla kapandığında oluşan hata raporları (uygulama sürümü, iOS sürümü, cihaz türü, hatanın teknik bilgileri)
+
+Ad, iletişim bilgileri, konum, takma ad veya oyun içeriği dâhil edilmez. Yalnızca iCloud’a giriş yapmışsanız gönderilir.
+
+6. Geri bildirim gönderme
+Ayarlar (dişli simgesi) > Destek bölümünden kendiniz geri bildirim gönderdiğinizde, aşağıdaki bilgiler Apple’ın iCloud (CloudKit) genel veritabanı aracılığıyla geliştiriciye iletilir. Gönder düğmesine dokunmadığınız sürece hiçbir şey gönderilmez.
+Bilgi: Not
+Geri bildirimin türü ve içeriği: Sizin tarafınızdan yazılır
+Ad ve yanıt için e-posta adresi: İsteğe bağlı · yalnızca size yanıt vermek için kullanılır
+Eklenen ekran görüntüleri: Yalnızca siz seçerseniz
+Uygulama sürümü, cihaz türü ve işletim sistemi sürümü, dil ve bölge ayarları: Sorunu yeniden oluşturabilmek için otomatik olarak birlikte gönderilir
+
+Geri bildirimler yalnızca sorularınızı yanıtlamak ve uygulamayı geliştirmek için kullanılır. Gönderdiğiniz bir geri bildirimin silinmesini isterseniz aşağıdaki e-posta adresinden bize bildirin.
+
+7. Üçüncü taraflarla paylaşım ve harici hizmetler
+Uygulama reklam ağları, harici analiz SDK’ları, sosyal medya ile giriş gibi hiçbir üçüncü taraf hizmeti kullanmaz ve kullanıcı bilgilerini üçüncü taraflarla paylaşmaz ya da satmaz. Anonim istatistikler ve geri bildirimlerin saklanması için yalnızca Apple’ın iCloud (CloudKit) hizmeti kullanılır.
+
+8. Çocukların gizliliği
+Uygulama kişisel veri toplamadığından her yaştan kişi tarafından güvenle kullanılabilir. Çocukların geri bildirimlere kişisel bilgi yazmaması için ebeveynlerin onlara rehberlik etmesini rica ederiz.
+
+9. Politikadaki değişiklikler
+Bu politika, ilgili mevzuattaki veya uygulama özelliklerindeki değişikliklere bağlı olarak güncellenebilir. Değişiklik olduğunda güncellenmiş içerik ve yürürlük tarihi bu sayfada yayımlanır.
+
+10. İletişim
+Gizlilik politikasıyla ilgili sorularınız için aşağıdaki adresten bize ulaşabilirsiniz.
+E-posta: leeo@kakao.com
+
 ## ar
 
 ### 이름
@@ -1574,6 +3254,76 @@ https://m1zz.github.io/MoonlitOrder/ar/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/MoonlitOrder/ar/
+
+### 개인정보처리방침 본문
+
+سياسة الخصوصية
+صالة ألعاب القمر · آخر تحديث: 16 أكتوبر 2026
+باختصار: لا تسجيل ولا دخول ولا إعلانات ولا تتبّع في صالة ألعاب القمر، وكل الألعاب تجري مباشرة بين الأجهزة دون إنترنت. يرسل التطبيق إلى المطوّر إحصاءات استخدام وتقارير أخطاء مجهولة الهوية، مثل عدد الأجهزة التي يُستخدم عليها. وفيما عدا ذلك لا يصل أي محتوى إلى المطوّر إلا حين تختار أنت إرسال ملاحظة من داخل التطبيق.
+
+ما يُرسَل إلى المطوّر
+لمعرفة عدد من يستخدمون التطبيق ولإصلاح الأخطاء، يرسل التطبيق المعلومات أدناه إلى مساحة Apple iCloud (CloudKit) الخاصة بالمطوّر. لا تُرسَل إلا عندما يكون الجهاز مسجّلًا الدخول إلى iCloud، ولا يقرؤها إلا المطوّر.
+سجل فتح التطبيق (مرة في اليوم): وقت فتح التطبيق، وإصدار التطبيق، ونوع الجهاز، ورقم عشوائي يُنشأ عند التثبيت
+سجلات الاستخدام: تاريخ التثبيت، وعدد مرات فتح التطبيق، والميزات والشاشات المستخدمة (بما فيها شاشة الشراء) وعدد مرات استخدامها، وإصدار النظام، وإعدادات اللغة والمنطقة
+سجلات الأخطاء: معلومات تقنية عند تجمّد التطبيق أو توقفه، ونوع الجهاز، وإصدارا التطبيق والنظام
+الملاحظات التي ترسلها بنفسك: ما تكتبه، والصور التي ترفقها، والاسم والبريد الإلكتروني للرد (فقط إذا أدخلتهما)، وإصدارا التطبيق والنظام، ونوع الجهاز، واللغة. لا تُرسَل إلا عند الضغط على إرسال.
+الهدايا والقسائم (فقط إذا كانت متوفرة في التطبيق واستخدمتها): رمز الهدية أو القسيمة ورقم معاملة App Store
+
+في الإصدارات التي تحتوي على شاشة «أين تُحفظ بياناتي» في إعدادات التطبيق، يمكنك إيقاف سجلات الاستخدام والأخطاء بإيقاف تشغيل «ساعد في تحسين التطبيق». ويستمر إرسال سجل فتح التطبيق.
+يتغيّر الرقم العشوائي عند إعادة تثبيت التطبيق. ويُحفَظ أيضًا رقم مجهول تضيفه Apple عند الحفظ في iCloud، وهو يتيح ربط ملاحظات الشخص نفسه، لكنه لا يكشف اسمك أو حساب Apple الخاص بك.
+ما تنشئه في التطبيق ليس جزءًا من السجلات المُرسَلة تلقائيًا. لا تُستخدَم هذه المعلومات للإعلانات أو التتبّع، ولا تُباع أو تُسلَّم إلى شركات أخرى.
+تُحذف سجلات فتح التطبيق والاستخدام والأخطاء بعد سنتين.
+تُحفظ الملاحظات التي ترسلها إلى أن تطلب حذفها. لحذفها، راسل جهة الاتصال المذكورة في هذه السياسة.
+يحصي هذا الموقع الزيارات دون ملفات تعريف الارتباط (GoatCounter). لا يظهر الرابط الذي أتى منه الزائر والبلد ونوع المتصفح إلا كمجاميع، ولا تُحفظ عناوين IP.
+
+1. نظرة عامة
+توضح هذه السياسة كيف يتعامل تطبيق صالة ألعاب القمر (”التطبيق“) مع معلوماتك. التطبيق مجموعة ألعاب جماعية تعمل دون إنترنت وتربط الأجهزة القريبة مباشرة، ولا يحتاج إلى خادم خاص ولا إلى حساب.
+
+2. معلومات لا نجمعها
+لا يجمع التطبيق أي معلومات يمكن أن تحدد هويتك، مثل اسمك أو بيانات الاتصال بك أو بريدك الإلكتروني أو موقعك أو معرّف الإعلانات. ولأنه لا يوجد خادم للعبة، لا تُرسل بيانات اللعب ولا تُخزَّن في أي مكان خارج أجهزتكم. تُرسل إحصاءات استخدام مجهولة لا تحدد هويتك كما هو موضح في البند 5 أدناه، ولا تُرسل الملاحظات (البند 6) إلا حين ترسلها بنفسك.
+
+3. معلومات تُحفظ على جهازك فقط
+لتسير اللعبة بسلاسة تُحفظ المعلومات التالية على جهازك فقط. لا تُرسل أبدًا إلى خادم خارجي، وتُحذف عند حذف التطبيق.
+العنصر: الغرض: مكان الحفظ
+الاسم المستعار: الاسم الذي يظهر في غرف اللعب: التخزين المحلي على الجهاز
+معرّف عشوائي للجهاز (UUID): يتيح لك العودة بصفتك اللاعب نفسه إن انقطع الاتصال: التخزين المحلي على الجهاز
+
+تكتب اسمك المستعار بنفسك، ولا يظهر إلا للأجهزة القريبة المشاركة في اللعبة نفسها أثناء اللعب. أما معرّف الجهاز فيُنشأ عشوائيًا ولا يمكن استخدامه لتحديد هويتك.
+
+4. استخدام الشبكة المحلية (ربط الأجهزة القريبة)
+يستخدم التطبيق الوصول إلى الشبكة المحلية ليجد الأجهزة القريبة التي تلعب اللعبة نفسها (بتقنية MultipeerConnectivity من Apple). تقتصر هذه الاتصالات على أجهزة اللاعبين القريبين، ولا يُتبادل إلا ما يلزم لتشغيل اللعبة (مثل الأسماء المستعارة وحالة اللعبة). ولا تُرسل بيانات اللعب عبر الإنترنت أبدًا.
+
+5. إحصاءات استخدام مجهولة الهوية
+لمعرفة عدد من يستخدمون التطبيق وإصلاح الأخطاء، ترسل صالة ألعاب القمر الإحصاءات المجهولة التالية إلى iCloud (CloudKit) من Apple. ولا يطّلع عليها إلا المطوّر.
+معرّف عشوائي يُنشأ عند التثبيت (غير مرتبط بك ولا بحساب Apple ولا بجهازك ولا بتطبيقات أخرى، ويتغير إن أعدت التثبيت)
+إصدار التطبيق وإصدار iOS وإعدادات المنطقة واللغة
+عدد مرات فتح التطبيق وفي أي أيام، وتاريخ التثبيت، وعدد الأيام منذ التثبيت
+تقارير الأخطاء حين يتجمد التطبيق أو يُغلق فجأة (إصدار التطبيق وإصدار iOS وطراز الجهاز والتفاصيل التقنية للخطأ)
+
+لا تتضمن أبدًا اسمك أو بيانات الاتصال بك أو موقعك أو اسمك المستعار أو محتوى اللعب. ولا تُرسل إلا حين تكون مسجّل الدخول إلى iCloud.
+
+6. إرسال الملاحظات
+حين ترسل ملاحظة بنفسك من الإعدادات (رمز الترس) > الدعم، تصل المعلومات التالية إلى المطوّر عبر قاعدة البيانات العامة في iCloud (CloudKit) من Apple. لا يُرسل شيء ما لم تضغط إرسال.
+العنصر: ملاحظات
+نوع الملاحظة ونصها: تكتبه أنت
+الاسم والبريد الإلكتروني للرد: اختياري · يُستخدم للرد عليك فقط
+لقطات الشاشة المرفقة: فقط إن اخترت إرفاقها
+إصدار التطبيق وطراز الجهاز وإصدار النظام وإعدادات اللغة والمنطقة: تُرسل تلقائيًا للمساعدة على تكرار المشكلة
+
+تُستخدم الملاحظات فقط للإجابة عن أسئلتك وتحسين التطبيق. إن أردت حذف أي ملاحظة أرسلتها، أخبرنا على البريد الإلكتروني أدناه.
+
+7. الأطراف الثالثة والخدمات الخارجية
+لا يستخدم التطبيق أي خدمات من أطراف ثالثة، مثل شبكات الإعلانات أو أدوات التحليل الخارجية أو تسجيل الدخول عبر الشبكات الاجتماعية، ولا يشارك معلوماتك مع أي طرف ثالث ولا يبيعها أبدًا. لا يُستخدم إلا iCloud (CloudKit) من Apple لحفظ الإحصاءات المجهولة والملاحظات.
+
+8. خصوصية الأطفال
+لأن التطبيق لا يجمع معلومات شخصية، فهو آمن للاستخدام في أي عمر. ونرجو من الآباء والأوصياء مساعدة الأطفال على عدم ذكر معلومات شخصية في الملاحظات.
+
+9. التغييرات على هذه السياسة
+قد تُعدَّل هذه السياسة وفق القوانين المعمول بها أو تغيّر ميزات التطبيق. وعند تغييرها تُنشر السياسة المحدّثة وتاريخ سريانها في هذه الصفحة.
+
+10. التواصل
+إن كانت لديك أي أسئلة عن سياسة الخصوصية هذه، فتواصل معنا.
+البريد الإلكتروني: leeo@kakao.com
 
 ## 손쉬운 사용
 

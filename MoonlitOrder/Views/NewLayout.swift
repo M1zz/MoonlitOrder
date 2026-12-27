@@ -124,7 +124,9 @@ struct NewHomeView: View {
                 }
             }
             .moonlitList()
+            #if !os(visionOS)
             .scrollDismissesKeyboard(.interactively)
+            #endif
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {

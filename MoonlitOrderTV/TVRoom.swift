@@ -12,8 +12,6 @@ final class TVRoom: ObservableObject {
 
     private var service: MultipeerService?
 
-    init() { search() }
-
     func watch(_ room: MultipeerService.DiscoveredHost) {
         isWatching = true
         UIApplication.shared.isIdleTimerDisabled = true   // 보는 동안 화면 보호기가 끼어들지 않게
@@ -29,7 +27,13 @@ final class TVRoom: ObservableObject {
         search()
     }
 
-    func refresh() { service?.refreshAfterForeground() }
+    /// 화면이 앞에 섰다 — 처음 켰거나, 다른 앱에 갔다 돌아왔다.
+    func refresh() {
+        #if DEBUG
+        if let scene = TVRoom.screenshotState { isWatching = true; state = scene; return }
+        #endif
+        if isWatching { service?.refreshAfterForeground() } else { search() }
+    }
 
     private func search() {
         service?.stop()
@@ -44,7 +48,12 @@ final class TVRoom: ObservableObject {
             }
         }
         service.onHostsChanged = { hosts in
-            now { $0.rooms = hosts.filter { TVRoom.isSketch($0.gameName) } }
+            now { room in
+                room.rooms = hosts.filter { TVRoom.isSketch($0.gameName) }
+                // 시연 · 스크린샷용 실행 인자: 처음 보이는 방에 바로 들어간다 (아이폰 앱의 -autoJoin 과 같다)
+                if !room.isWatching, let first = room.rooms.first,
+                   ProcessInfo.processInfo.arguments.contains("-autoWatch") { room.watch(first) }
+            }
         }
         service.onPeerConnected = { _ in now { $0.connectionLost = false } }
         service.onConnectionLost = { now { $0.connectionLost = true } }
@@ -87,3 +96,51 @@ final class TVRoom: ObservableObject {
         return id
     }()
 }
+
+#if DEBUG
+extension TVRoom {
+    /// `-screenshotScene lobby|draw|result|over` — 방 없이 견본 판을 띄운다. 스토어 스크린샷용 (아이폰 앱의 같은 인자와 짝).
+    static var screenshotState: SketchGameState? {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-screenshotScene"), args.indices.contains(i + 1) else { return nil }
+        let names = [String(localized: "달토끼"), String(localized: "밤바람"), String(localized: "은하수"),
+                     String(localized: "그믐달"), String(localized: "별지기")]
+        let players = names.enumerated().map {
+            PlayerPublic(id: UUID(), name: $1, isHost: $0 == 0, isConnected: true, hasActed: false)
+        }
+        let word = String(localized: "자동차")
+        var state = SketchGameState()
+        state.players = players
+        guard args[i + 1] != "lobby" else { return state }
+
+        state.round = 3
+        state.totalRounds = 5
+        state.drawerID = players[0].id
+        state.scores = Dictionary(uniqueKeysWithValues: zip(players.map(\.id.uuidString), [175, 230, 160, 145, 85]))
+        state.strokes = SketchStroke.sampleCar
+        state.category = SketchRules.category(of: word)
+        state.wordLength = word.count
+        state.chat = [
+            SketchChat(name: names[3], text: String(localized: "강아지?"), correct: false),
+            SketchChat(name: names[1], text: String(localized: "정답을 맞혔어요! 🎉"), correct: true),
+            SketchChat(name: names[4], text: String(localized: "모르겠다 ㅋㅋ"), correct: false),
+        ]
+        state.solvedIDs = [players[1].id]
+        switch args[i + 1] {
+        case "over":
+            state.phase = .gameOver
+        case "result":
+            state.phase = .roundResult
+            state.revealedWord = word
+            state.solvedIDs = players.dropFirst().map(\.id)
+            state.chat = [1, 2, 3, 4].map { SketchChat(name: names[$0], text: String(localized: "정답을 맞혔어요! 🎉"), correct: true) }
+            state.lastRoundGains = Dictionary(uniqueKeysWithValues: zip(players.map(\.id.uuidString), [90, 100, 85, 70, 55]))
+        default:
+            state.phase = .drawing
+            state.phaseSeconds = SketchRules.phaseSeconds(for: .drawing)
+            state.phaseStartedAt = Date().addingTimeInterval(-26)
+        }
+        return state
+    }
+}
+#endif

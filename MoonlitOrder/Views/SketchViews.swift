@@ -382,7 +382,9 @@ struct SketchDrawingView: View {
             .frame(height: 84)
             .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.06)))
             .padding(.horizontal, 16)
+            #if !os(visionOS)
             .scrollDismissesKeyboard(.immediately)
+            #endif
             .onTapGesture { guessFocused = false }
             .onChange(of: state.chat.count) { _, _ in
                 if let last = state.chat.last { withAnimation { proxy.scrollTo(last.id, anchor: .bottom) } }
@@ -477,6 +479,7 @@ struct SketchDrawingView: View {
                     .focused($guessFocused)
                     .submitLabel(.send)
                     .onSubmit(submitGuess)
+                    #if !os(visionOS)
                     .toolbar {
                         ToolbarItemGroup(placement: .keyboard) {
                             Spacer()
@@ -489,6 +492,7 @@ struct SketchDrawingView: View {
                             }
                         }
                     }
+                    #endif
 
                 Button(action: submitGuess) {
                     Image(systemName: "paperplane.fill")

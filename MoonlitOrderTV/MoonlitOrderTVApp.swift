@@ -37,7 +37,8 @@ struct TVRootView: View {
                 TVRoomList()
             }
         }
-        .onChange(of: scenePhase) { _, phase in
+        // 찾기는 여기서만 시작한다. 켤 때 따로 또 시작하면 곧바로 멈췄다 다시 찾게 되는데, 그러면 방을 영영 못 찾을 때가 있다.
+        .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active { room.refresh() }
         }
     }
@@ -73,7 +74,7 @@ private struct TVRoomList: View {
     var body: some View {
         VStack(spacing: 48) {
             VStack(spacing: 12) {
-                Text("달빛 화실").font(.system(size: 96, weight: .heavy))
+                Text("달빛 화실").font(.system(size: 96, weight: .heavy)).foregroundColor(.white)
                 Text("한 명이 그리고 나머지가 맞히는 그림 놀이")
                     .font(.title3).foregroundColor(.white.opacity(0.75))
             }
@@ -97,6 +98,5 @@ private struct TVRoomList: View {
                 }
             }
         }
-        .foregroundColor(.white)
     }
 }

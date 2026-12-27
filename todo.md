@@ -1,5 +1,13 @@
 # TODO
 
+### 모든 플랫폼 — Mac(Catalyst) · Vision Pro · Apple TV (2026-12-27)
+- [x] 앱 타겟 하나로 아이폰 · 아이패드 · Mac · Vision Pro, Apple TV 는 `MoonlitOrderTV`. 배포 전 게이트가 넷을 모두 빌드한다
+- [x] 스토어 글: Mac · Vision Pro 는 `APPSTORE.md`, TV 는 `APPSTORE-tvOS.md`(`python3 scripts/make_tv_store.py` 가 만든다). 방침 본문도 이 스크립트가 채운다
+- [ ] 스크린샷 25개 언어: `scripts/capture_platforms.sh tv|vision|mac`
+- [ ] 스크린샷이 다 차면 `deploy.env` 의 `PLATFORM=ios,macos,visionos,tvos`
+- [ ] 사람: 실제 Mac · Vision Pro 에서 아이폰과 한 방에서 한 판 (이 Mac 에서는 iCloud 권한 없는 임시 서명으로 화면만 봤다)
+- [ ] 사람: App Store Connect 에서 플랫폼마다 수출 규정 · 연령 등급 · 개인정보 라벨 확인
+
 ### Apple TV 앱 (2026-12-27, 타겟 `MoonlitOrderTV` · 스킴 같은 이름 · tvOS 17)
 - [x] 근처의 달빛 화실 방을 골라 게임판을 띄운다. 연결만 하고 참가를 청하지 않아 자리 · 차례 · 제시어를 받지 않는다. 이미 나간 아이폰 앱과도 통한다
 - [x] TV 가 판 도중에 끊기면 방장이 다시 광고해 돌아온다 (이 판의 아이폰 앱부터)
@@ -7,7 +15,6 @@
 - [ ] 실제 Apple TV 와 아이폰으로 확인
 - [ ] 처음 들어가는 것은 대기실일 때만 된다(판이 시작되면 방장이 방을 알리지 않는다)
 - [ ] LeeoKit 은 tvOS 를 지원하지 않아 뺐다(통계 · 의견 보내기 없음)
-- [ ] 배포: DeployBar 가 tvOS 를 모른다. App Store Connect 에 tvOS 플랫폼 추가, TV 스크린샷과 스토어 글도 남았다
 - 아이콘 다시 만들기: `python3 scripts/make_tv_icon.py`
 
 ### TV로 함께 보기 — 달빛 화실 (2026-12-27, 미리 써 보기 `tv.board`, 기본 꺼짐 → `Views/TVBoard.swift`)

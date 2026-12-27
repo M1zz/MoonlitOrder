@@ -38,13 +38,19 @@ extension View {
     /// 외부 화면이 이어지면 게임판을 내준다. iOS 26 까지는 아래 `TVSceneDelegate` 가 같은 일을 한다.
     @ViewBuilder
     func tvBoard(_ game: GameViewModel) -> some View {
+        #if os(iOS) && !targetEnvironment(macCatalyst)
         if #available(iOS 27.0, *) {
             modifier(TVBoardAccessory(game: game))
         } else {
             self
         }
+        #else
+        self   // Mac · Vision Pro 는 화면이 이미 크거나 스스로 비춘다
+        #endif
     }
 }
+
+#if os(iOS) && !targetEnvironment(macCatalyst)
 
 @available(iOS 27.0, *)
 private struct TVBoardAccessory: ViewModifier {
@@ -134,3 +140,4 @@ private struct TVBoardRoot: View {
         .environment(\.locale, .app)
     }
 }
+#endif
