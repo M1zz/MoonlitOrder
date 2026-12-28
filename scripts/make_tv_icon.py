@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Apple TV 앱 아이콘(하늘 · 달 · 별 세 겹)과 톱 셸프 그림을 만든다. 모양은 MoonlitOrder/AppIcon.icon 의 SVG 와 같다."""
+"""Apple TV · Vision Pro 앱 아이콘(하늘 · 달 · 별 세 겹)과 톱 셸프 그림을 만든다. 모양은 MoonlitOrder/AppIcon.icon 의 SVG 와 같다."""
 import json, math, os, shutil
 from PIL import Image, ImageDraw
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "MoonlitOrderTV", "Assets.xcassets")
 BRAND = os.path.join(ROOT, "TVIcon.brandassets")
 INFO = {"author": "xcode", "version": 1}
+ZOOM = 1.05  # 그림에서 달과 별이 차지하는 크기
 SS = 3  # 크게 그려 줄여 가장자리를 매끈하게
 
 def write(path, data):
@@ -21,7 +22,7 @@ def center(p, q, r, side):
 
 def place(w, h):
     """1024 좌표를 그림 가운데로. 돌려주는 값은 (배율, 옮김)."""
-    k = h * SS / 1024 * 1.05
+    k = h * SS / 1024 * ZOOM
     return k, w * SS / 2 - 505 * k, h * SS / 2 - 505 * k
 
 def moon(w, h):
@@ -101,3 +102,15 @@ write(BRAND, {"assets": [
     {"filename": "ShelfWide.imageset", "idiom": "tv", "role": "top-shelf-image-wide", "size": "2320x720"},
     {"filename": "Shelf.imageset", "idiom": "tv", "role": "top-shelf-image", "size": "1920x720"},
 ], "info": INFO})
+
+# Vision Pro 아이콘은 동그랗게 잘린다 — 달과 별을 원 안에 들어오게 줄인다
+ZOOM = 0.88
+VISION = os.path.join(ROOT, "..", "..", "MoonlitOrder", "Assets.xcassets", "VisionIcon.solidimagestack")
+for layer, draw in (("Front", stars), ("Middle", moon), ("Back", sky)):
+    p = os.path.join(VISION, layer + ".solidimagestacklayer")
+    write(p, {"info": INFO})
+    c = os.path.join(p, "Content.imageset")
+    os.makedirs(c, exist_ok=True)
+    draw(1024, 1024).save(os.path.join(c, "icon.png"))
+    write(c, {"images": [{"filename": "icon.png", "idiom": "vision", "scale": "2x"}], "info": INFO})
+write(VISION, {"info": INFO, "layers": [{"filename": n + ".solidimagestacklayer"} for n in ("Front", "Middle", "Back")]})
