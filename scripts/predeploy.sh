@@ -15,6 +15,8 @@ build() {   # 스킴 · 목적지
 }
 build MoonlitOrder "iOS Simulator"
 build MoonlitOrder "visionOS Simulator"
+# TV 의 스토어용 빌드는 서명 없이 만들고 내보낼 때 스토어 서명을 붙인다 (Release 의 CODE_SIGNING_ALLOWED).
+# 계정에 등록된 Apple TV 가 없으면 Xcode 가 개발용 서명을 만들지 못해 아카이브가 막힌다.
 build MoonlitOrderTV "tvOS Simulator"
 # Mac 은 시뮬레이터가 없어 서명을 묻는다. 서명은 바로 뒤의 아카이브가 확인한다.
 build MoonlitOrder "macOS,variant=Mac Catalyst" CODE_SIGNING_ALLOWED=NO
