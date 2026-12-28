@@ -6,10 +6,8 @@
 - [x] 스크린샷 25개 언어: `scripts/capture_platforms.sh tv|vision|mac`
 - [x] `deploy.env` 의 `PLATFORM=ios,macos,visionos,tvos`
 - [x] 실물 아이폰이 연 방에 Mac 앱과 Vision Pro(시뮬레이터)가 함께 들어간다
-- [x] Apple TV 2026.52.4 (빌드 21) 심사 제출 (2026-12-28)
-- [ ] 사람: App Store Connect 에서 macOS · visionOS 2026.52.4 의 Game Center 켜기, visionOS 움직임 정보 답하기
-- [ ] Mac(빌드 22) · Vision Pro(빌드 19) 심사 제출: 위 답 뒤에 `DeployBar --submit "달빛 오락실" --platform macos|visionos`. 다시 빌드하지 않는다
-- [ ] 아이폰 2026.52.4: Mac · Vision Pro 를 심사에 낸 뒤 (릴리즈노트가 두 앱을 알린다)
+- [x] 2026.52.4 심사 제출: 아이폰(빌드 23) · Mac(22) · Apple TV(21) · Vision Pro(19) (2026-12-28)
+- [ ] 검색 결과 영상이 없는 언어: 독일어 · 스페인어 · 프랑스어 · 네덜란드어 (지금은 그림이 나간다)
 - [ ] 사람: 실물 Apple TV · Vision Pro 에서 한 판
 - [x] App Store Connect: 연령 등급 · 개인정보 라벨 · 수출 규정 채워져 있음 (2026-12-27 확인)
 
