@@ -20,6 +20,8 @@ struct ProPaywallView: View {
     var lockedKind: GameViewModel.GameKind? = nil
     /// 설정의 '평생으로 바꾸기' 처럼 평생을 먼저 골라 둘 때.
     var startsWithLifetime = false
+    /// 어디서 열렸는지 통계에 남길 이름. 비우면 막힌 게임의 열쇠말(host.<게임>), 그것도 없으면 설정이다.
+    var source: String? = nil
 
     @ObservedObject private var pro = MoonlitPro.shared
     @Environment(\.dismiss) private var dismiss
@@ -59,6 +61,10 @@ struct ProPaywallView: View {
         }
         .preferredColorScheme(.dark)
         .task {
+            // 어느 문턱에서 열렸는지 남긴다 (허브의 페이월 퍼널). 이미 Pro 인 사람이 요금제를 다시 본 것은 세지 않는다.
+            if !pro.hasPro {
+                LeeoAnalyticsCenter.track(.paywallShown(reason: source ?? lockedKind?.hostGateKey ?? "settings"))
+            }
             if startsWithLifetime { selectedID = MoonlitProduct.lifetime }
             await pro.store.loadProducts()
             introEligible = await pro.product(MoonlitProduct.yearly)?.subscription?.isEligibleForIntroOffer ?? false
@@ -441,13 +447,21 @@ struct ProNudgeCard: View {
         .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Theme.gold.opacity(0.12)))
         .padding(.top, 8)
         .sheet(isPresented: $showsPaywall) {
-            ProPaywallView(lockedKind: lockedKind)
+            ProPaywallView(lockedKind: lockedKind, source: source)
         }
     }
 
     private var lockedKind: GameViewModel.GameKind? {
         if case .practiceDone(let kind) = moment { return kind }
         return nil
+    }
+
+    /// 결과 화면의 권유 카드에서 열린 것은 잠긴 방 만들기에서 열린 것과 따로 센다.
+    private var source: String {
+        switch moment {
+        case .practiceDone: "practiceDone"
+        case .hostedFreeGames: "hostedFreeGames"
+        }
     }
 
     private var title: String {

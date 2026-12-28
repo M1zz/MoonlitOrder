@@ -185,7 +185,7 @@ struct RootView: View {
         // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 Pro 요금제를 연다 (LeeoKit).
         .leeoSaleBanner { showSalePaywall = true }
         .sheet(isPresented: $showSalePaywall) {
-            ProPaywallView()
+            ProPaywallView(source: "sale")
         }
         // 구독 6개월째 · 갱신 7일 전에 한 번씩, 홈에서만
         .sheet(isPresented: $showGraduation) {
