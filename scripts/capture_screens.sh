@@ -7,6 +7,7 @@
 #   - APP=<Debug 시뮬레이터 빌드 .app>  -screenshotScene 은 DEBUG 전용이다.
 #   - 일부만: ONLY="02-liar-vote 04-draw" zsh scripts/capture_screens.sh ipad <UDID> de
 # 첫 장(01-liar)은 화면이 아니라 그림이라 여기서 찍지 않는다.
+source "${0:A:h}/alone.sh"
 set -u
 cd "$(dirname "$0")/.."
 

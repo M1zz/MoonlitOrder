@@ -16,10 +16,20 @@ import SwiftUI
 import LeeoKit
 
 extension MoonlitOrderSpec {
-    static var roadmap: [LeeoRoadmapItem] {[
+    /// TV 항목은 TV 를 이은 적이 있는 기기에서만 보인다 (→ Views/TVBoard.swift).
+    static var roadmap: [LeeoRoadmapItem] {
+        TVBoard.hasSeenTV() ? allRoadmap : allRoadmap.filter { $0.id != TVBoard.previewID }
+    }
+
+    private static var allRoadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐). 모두에게 낼 때 이 줄과 옛 화면을 지운다 (→ Views/NewLayout.swift).
         .newDesign(),
         // MARK: 만들고 있어요
+        // 달빛 화실만 먼저. 정식으로 낼 때 방장 Pro 로 (→ Views/TVBoard.swift).
+        .init(id: TVBoard.previewID, status: .building,
+              title: NSLocalizedString("TV로 함께 보기", comment: "Roadmap item: game board on a TV"),
+              detail: NSLocalizedString("방장이 화면 미러링으로 TV를 연결하면 달빛 화실의 그림과 점수가 크게 떠요. 고른 제시어는 화가의 화면에만 보여요.", comment: "Roadmap item detail: game board on a TV via Screen Mirroring; the secret word stays on the drawer's own device"),
+              preview: true),
         .init(id: "invite.clip", status: .shipped("2026.52.2"),
               title: NSLocalizedString("친구에게 링크로 라이어 게임 카드 보내기", comment: "Roadmap item: play a Liar round by link (App Clip)"),
               detail: NSLocalizedString("앱이 없는 친구도 링크를 열면 바로 자기 카드를 받아 한 판 할 수 있어요.", comment: "Roadmap item detail: play a Liar round by link (App Clip)")),

@@ -138,7 +138,9 @@ struct HomeView: View {
             .padding(.bottom, 24)
             }
         }
+        #if !os(visionOS)
         .scrollDismissesKeyboard(.interactively)
+        #endif
         .sheet(item: $selectedGame) { kind in
             GameMenuView(kind: kind)
                 .presentationDetents([.medium])

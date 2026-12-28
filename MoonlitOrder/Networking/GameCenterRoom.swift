@@ -69,7 +69,7 @@ enum GameCenterAuth {
     private static func topViewController() -> UIViewController? {
         let scene = UIApplication.shared.connectedScenes
             .compactMap { $0 as? UIWindowScene }
-            .first { $0.activationState == .foregroundActive }
+            .first { $0.activationState == .foregroundActive && $0.session.role == .windowApplication }   // TV 화면은 빼고
         var top = scene?.keyWindow?.rootViewController
         while let presented = top?.presentedViewController { top = presented }
         return top

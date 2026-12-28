@@ -4,7 +4,10 @@ import LeeoKit
 
 @main
 struct MoonlitOrderApp: App {
-    @StateObject private var game = GameViewModel()
+    #if os(iOS) && !targetEnvironment(macCatalyst)
+    @UIApplicationDelegateAdaptor(MoonlitOrderAppDelegate.self) private var appDelegate
+    #endif
+    @StateObject private var game = GameViewModel.shared
 
     init() {
         // 백업 금고 — 예약된 복원 적용 · 매일/업데이트 직전 백업. 아래가 기록을 읽고 쓰기 전에 먼저.
@@ -31,6 +34,8 @@ struct MoonlitOrderApp: App {
         WindowGroup {
             RootView()
                 .environmentObject(game)
+                // 방장이 TV 를 이으면 달빛 화실 게임판을 띄운다 (→ Views/TVBoard.swift)
+                .tvBoard(game)
                 .preferredColorScheme(.dark)
                 .leeoSatisfactionCheck(MoonlitOrderSpec.self)
                 // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
@@ -42,6 +47,8 @@ struct MoonlitOrderApp: App {
                 // 숫자는 0-9 로 (아랍어에서 ١٢٣ 과 섞이지 않게 → Locale.app)
                 .environment(\.locale, .app)
         }
+        // Mac · Vision Pro 창의 처음 크기 — 두 쪽이 나란히 서는 넓이
+        .defaultSize(width: 1100, height: 780)
     }
 }
 
@@ -51,6 +58,12 @@ struct RootView: View {
     @State private var showGMPreview = false
     @Environment(\.foldLayout) private var fold
     @Environment(\.horizontalSizeClass) private var sizeClass
+    #if os(visionOS)
+    /// LeeoKit 은 접히는 기기가 있는 iOS 에서만 창을 잰다.
+    @State private var windowSize = CGSize.zero
+    #else
+    private var windowSize: CGSize { fold.windowSize }
+    #endif
     @State private var showSupport = false
     @State private var showGraduation = false
     @State private var showSalePaywall = false
@@ -84,12 +97,12 @@ struct RootView: View {
         LeeoAnalyticsCenter.track(.custom(name: "onboarding_completed", parameters: [:]))
     }
 
-    /// 두 쪽으로 나눌 자리. 넓은 아이패드는 접히지 않지만 가로로 편 화면과 같은 짝을 세운다.
+    /// 두 쪽으로 나눌 자리. 넓은 아이패드 · Mac · Vision Pro 는 접히지 않지만 가로로 편 화면과 같은 짝을 세운다.
     /// Slide Over · 좁은 분할(compact)은 아이폰처럼 한 쪽만.
     private var paneLayout: FoldLayout {
-        guard UIDevice.current.userInterfaceIdiom == .pad, sizeClass == .regular,
-              fold.windowSize != .zero else { return fold }
-        return FoldLayout(posture: .innerLandscape, windowSize: fold.windowSize)
+        guard UIDevice.current.userInterfaceIdiom != .phone, sizeClass == .regular,
+              windowSize != .zero else { return fold }
+        return FoldLayout(posture: .innerLandscape, windowSize: windowSize)
     }
 
     var body: some View {
@@ -157,6 +170,10 @@ struct RootView: View {
         }
         // 넓은 아이패드(모임 탁자 가운데)도 펼친 화면처럼 두 쪽으로 — 왼쪽은 고르기 · 게임, 오른쪽은 소개 · 방의 현황.
         .environment(\.foldLayout, paneLayout)
+        #if os(visionOS)
+        .onGeometryChange(for: CGSize.self) { $0.size } action: { windowSize = $0 }
+        .buttonStyle(.plain)   // 단추마다 제 바탕을 그리므로 시스템 바탕을 겹치지 않는다
+        #endif
         .background(Theme.background.ignoresSafeArea())
         .sheet(isPresented: $showSupport) {
             MoonlitOrderSupportView()
