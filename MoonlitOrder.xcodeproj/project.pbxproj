@@ -378,7 +378,7 @@
 			};
 			buildConfigurationList = D0B000000000000000000C01 /* Build configuration list for PBXProject "MoonlitOrder" */;
 			compatibilityVersion = "Xcode 15.0";
-			developmentRegion = ko;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				ko,
