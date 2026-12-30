@@ -577,11 +577,13 @@ struct WolfGameOverView: View {
                 .font(.system(size: 44))
                 .accessibilityHidden(true)
                 .foregroundColor(state.villageWins == true ? Theme.moonlit : Theme.shadow)
+                .leeoStagger(0)
 
             Text(state.villageWins == true ? String(localized: "마을의 승리!") : String(localized: "도깨비의 승리!"))
                 .font(.title.weight(.heavy))
                 .accessibilityAddTraits(.isHeader)
                 .foregroundColor(state.villageWins == true ? Theme.moonlit : Theme.shadow)
+                .leeoStagger(1)
 
             if let reason = state.winReason {
                 Text(reason)
@@ -589,6 +591,7 @@ struct WolfGameOverView: View {
                     .multilineTextAlignment(.center)
                     .foregroundColor(.white.opacity(0.85))
                     .padding(.horizontal, 24)
+                    .leeoStagger(2)
             }
 
             ScrollView {
@@ -607,6 +610,7 @@ struct WolfGameOverView: View {
                 }
                 .padding(.horizontal, 20)
             }
+            .leeoStagger(3)
 
             if game.isHost {
                 HStack(spacing: 12) {

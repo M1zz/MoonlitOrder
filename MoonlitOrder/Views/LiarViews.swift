@@ -529,11 +529,13 @@ struct LiarGameOverView: View {
                 .font(.system(size: 48))
                 .accessibilityHidden(true)
                 .foregroundColor(state.liarWins == true ? Theme.shadow : Theme.moonlit)
+                .leeoStagger(0)
 
             Text(state.liarWins == true ? String(localized: "라이어 승리!") : String(localized: "시민 승리!"))
                 .font(.largeTitle.weight(.heavy))
                 .accessibilityAddTraits(.isHeader)
                 .foregroundColor(state.liarWins == true ? Theme.shadow : Theme.moonlit)
+                .leeoStagger(1)
 
             if let reason = state.winReason {
                 Text(reason)
@@ -541,6 +543,7 @@ struct LiarGameOverView: View {
                     .multilineTextAlignment(.center)
                     .foregroundColor(.white.opacity(0.85))
                     .padding(.horizontal, 24)
+                    .leeoStagger(2)
             }
 
             VStack(spacing: 8) {
@@ -552,6 +555,7 @@ struct LiarGameOverView: View {
                 }
             }
             .padding(.horizontal, 24)
+            .leeoStagger(3)
 
             ScrollView {
                 VStack(spacing: 6) {
@@ -571,6 +575,7 @@ struct LiarGameOverView: View {
                 }
                 .padding(.horizontal, 20)
             }
+            .leeoStagger(4)
 
             if game.isHost {
                 HStack(spacing: 12) {

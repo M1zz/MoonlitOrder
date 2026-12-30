@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 // MARK: - 루트
 
@@ -576,10 +577,12 @@ struct SketchGameOverView: View {
             Image(systemName: "trophy.fill")
                 .font(.system(size: 48)).foregroundColor(Theme.gold)
                 .accessibilityHidden(true)
+                .leeoStagger(0)
             Text(winners.isEmpty ? String(localized: "게임 종료") : String(localized: "\(winners.joined(separator: ", ")) 승리!"))
                 .font(.largeTitle.weight(.heavy))
                 .foregroundColor(Theme.gold)
                 .multilineTextAlignment(.center)
+                .leeoStagger(1)
 
             ScrollView {
                 VStack(spacing: 8) {
@@ -600,6 +603,7 @@ struct SketchGameOverView: View {
                 }
                 .padding(.horizontal, 20)
             }
+            .leeoStagger(2)
 
             if game.isHost {
                 HStack(spacing: 12) {

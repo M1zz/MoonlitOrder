@@ -141,6 +141,8 @@ struct HomeView: View {
         #if !os(visionOS)
         .scrollDismissesKeyboard(.interactively)
         #endif
+        // 피사계 심도: 게임 소개 시트가 뜬 동안 선반이 뒤로 물러난다
+        .leeoDepth(selectedGame != nil)
         .sheet(item: $selectedGame) { kind in
             GameMenuView(kind: kind)
                 .presentationDetents([.medium])
@@ -280,6 +282,8 @@ struct GameMenuView: View {
                 .padding(.horizontal, 24)
                 .padding(.bottom, 24)
             }
+            // 피사계 심도: 요금제 · 링크 한 판 시트가 뜬 동안 소개가 뒤로 물러난다
+            .leeoDepth(showsPaywall || showsLinkRound)
         }
         .sheet(isPresented: $showsPaywall) {
             ProPaywallView(lockedKind: kind)
