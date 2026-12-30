@@ -80,6 +80,8 @@ struct NewHomeView: View {
     @ObservedObject private var pro = MoonlitPro.shared
     @FocusState private var nameFocused: Bool
     @State private var path: [GameViewModel.GameKind] = []
+    /// 다가가기: 선반에서 꺼낸 상자가 그대로 그 게임 화면이 된다.
+    @Namespace private var shelf
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -139,6 +141,7 @@ struct NewHomeView: View {
             }
             .navigationDestination(for: GameViewModel.GameKind.self) { kind in
                 NewGameMenuView(kind: kind)
+                    .leeoPushIn(id: kind, in: shelf)
             }
         }
     }
@@ -191,7 +194,7 @@ struct NewHomeView: View {
                 }
                 .accessibilityAddTraits(foldMenuKind == kind ? .isSelected : [])
             } else {
-                NavigationLink(value: kind) { label }
+                NavigationLink(value: kind) { label.leeoPushInSource(id: kind, in: shelf) }
             }
         }
         .disabled(!enabled)

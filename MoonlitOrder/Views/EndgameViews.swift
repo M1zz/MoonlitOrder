@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 // MARK: - 암살 단계
 
@@ -110,11 +111,13 @@ struct GameOverView: View {
                     .font(.system(size: 56))
                     .accessibilityHidden(true)
                     .foregroundColor(Theme.teamColor(winner))
+                    .leeoStagger(0)
 
                 Text("\(winner.displayName) 승리!")
                     .font(.largeTitle.weight(.heavy))
                     .accessibilityAddTraits(.isHeader)
                     .foregroundColor(Theme.teamColor(winner))
+                    .leeoStagger(1)
 
                 if let reason = state.winReason {
                     Text(reason)
@@ -122,6 +125,7 @@ struct GameOverView: View {
                         .multilineTextAlignment(.center)
                         .foregroundColor(.white.opacity(0.8))
                         .padding(.horizontal, 24)
+                        .leeoStagger(2)
                 }
             }
 
@@ -156,6 +160,7 @@ struct GameOverView: View {
                 }
                 .padding(.horizontal, 20)
             }
+            .leeoStagger(3)
 
             if game.isHost {
                 Button {
